@@ -1,0 +1,15 @@
+{
+"type": "FeatureCollection",
+"name": "FUENTE_DE_ABASTO",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{ "type": "Feature", "properties": { "DESC_FA": "M-25" }, "geometry": { "type": "Point", "coordinates": [ -100.292999, 25.649917 ] } },
+{ "type": "Feature", "properties": { "DESC_FA": "LAMOSA" }, "geometry": { "type": "Point", "coordinates": [ -100.275555, 25.650551 ] } },
+{ "type": "Feature", "properties": { "DESC_FA": "LAMOSA" }, "geometry": { "type": "Point", "coordinates": [ -100.275861, 25.652248 ] } },
+{ "type": "Feature", "properties": { "DESC_FA": "LA PRIMAVERA (P- 31)" }, "geometry": { "type": "Point", "coordinates": [ -100.281844, 25.652362 ] } },
+{ "type": "Feature", "properties": { "DESC_FA": "ROMA" }, "geometry": { "type": "Point", "coordinates": [ -100.296635, 25.654886 ] } },
+{ "type": "Feature", "properties": { "DESC_FA": "FLORIDA I (N-2 )" }, "geometry": { "type": "Point", "coordinates": [ -100.294205, 25.661363 ] } },
+{ "type": "Feature", "properties": { "DESC_FA": "N-12 JARDIN ESPAÑOL" }, "geometry": { "type": "Point", "coordinates": [ -100.28008, 25.663555 ] } }
+]
+}

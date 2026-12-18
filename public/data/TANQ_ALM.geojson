@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "TANQ_ALM",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{ "type": "Feature", "properties": { "NOM_TANQUE": "MELENDEZ", "CAP_TQ": 5.0 }, "geometry": { "type": "Point", "coordinates": [ -100.307016, 25.644914 ] } },
+{ "type": "Feature", "properties": { "NOM_TANQUE": "ALTAMIRA II", "CAP_TQ": 78000.0 }, "geometry": { "type": "Point", "coordinates": [ -100.303581, 25.646004 ] } },
+{ "type": "Feature", "properties": { "NOM_TANQUE": "ALTAMIRA I", "CAP_TQ": 55000.0 }, "geometry": { "type": "Point", "coordinates": [ -100.303845, 25.646684 ] } }
+]
+}

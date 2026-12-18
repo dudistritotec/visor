@@ -1,0 +1,12 @@
+{
+"type": "FeatureCollection",
+"name": "TRANS_MAS",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{ "type": "Feature", "properties": { "id": null, "NOMBRE": "Linea 5 - Propuesta" }, "geometry": { "type": "LineString", "coordinates": [ [ -100.298515, 25.668431 ], [ -100.297177, 25.666453 ], [ -100.297215, 25.659789 ], [ -100.281601, 25.634313 ] ] } },
+{ "type": "Feature", "properties": { "id": null, "NOMBRE": "Linea 6 - Propuesta" }, "geometry": { "type": "LineString", "coordinates": [ [ -100.298516, 25.66853 ], [ -100.298106, 25.668689 ] ] } },
+{ "type": "Feature", "properties": { "id": null, "NOMBRE": "Linea 4 - Propuesta" }, "geometry": { "type": "LineString", "coordinates": [ [ -100.308434, 25.663113 ], [ -100.307786, 25.663076 ], [ -100.305059, 25.664593 ], [ -100.302007, 25.66651 ], [ -100.299498, 25.667925 ], [ -100.298513, 25.668232 ] ] } },
+{ "type": "Feature", "properties": { "id": null, "NOMBRE": "Linea 3 - Metro" }, "geometry": { "type": "LineString", "coordinates": [ [ -100.308434, 25.667355 ], [ -100.307389, 25.667168 ], [ -100.30649, 25.666994 ], [ -100.304128, 25.666561 ], [ -100.303419, 25.666463 ], [ -100.303275, 25.666464 ], [ -100.302896, 25.66661 ], [ -100.302137, 25.666981 ], [ -100.301113, 25.667538 ], [ -100.300221, 25.667994 ], [ -100.299984, 25.668123 ], [ -100.299807, 25.668227 ], [ -100.29962, 25.66836 ], [ -100.29947, 25.668481 ], [ -100.299334, 25.668614 ], [ -100.299268, 25.668689 ] ] } }
+]
+}

@@ -1,0 +1,8725 @@
+{
+ "origen": "..\\shapes",
+ "capas": [
+  {
+   "archivo": "01_mapa_base.gpkg",
+   "capa": "AV_DT",
+   "en_excel": true,
+   "categoria_excel": "06",
+   "geometria_excel": "poligono",
+   "objetos": 93,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiPolygon": 93
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.29781,
+    25.64082,
+    -100.26898,
+    25.66261
+   ],
+   "objetos_en_distritotec": 88,
+   "area_m2_mediana": 508.1,
+   "tamano_mb_aprox": 0.09,
+   "campos": {
+    "FID_Munici": {
+     "tipo": "int64",
+     "nulos_pct": 0.0,
+     "min": 2.0,
+     "mediana": 2.0,
+     "max": 14.0,
+     "distintos": 2,
+     "enteros": true,
+     "valores": {
+      "2": 91,
+      "14": 2
+     }
+    },
+    "CVE_ENT": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "19": 93
+     },
+     "parece_numero": true
+    },
+    "CVE_MUN": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "039": 83,
+      "036": 8,
+      "026": 2
+     },
+     "parece_numero": true
+    },
+    "NOM_MUN": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 2,
+     "valores": {
+      "Monterrey": 91,
+      "Guadalupe": 2
+     }
+    },
+    "Area": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 1.59560235141,
+     "mediana": 680.140773326,
+     "max": 1437545.5832499997,
+     "distintos": 91,
+     "enteros": false
+    },
+    "NOM_ABREV": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 2,
+     "valores": {
+      "Mty": 91,
+      "Guadalupe": 2
+     }
+    },
+    "FID_AreasV": {
+     "tipo": "float64",
+     "nulos_pct": 8.6,
+     "min": 1871.0,
+     "mediana": 9844.0,
+     "max": 15519.0,
+     "distintos": 80,
+     "enteros": true
+    },
+    "Uso2019": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "Camellón": 57,
+      "Parque": 33,
+      "Área Natural Protegida": 2,
+      "Jardin": 1
+     }
+    },
+    "Nombre": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 25,
+     "valores": {
+      "Nulo": 64,
+      "Parque Fraccionamiento Florida 1er Sector\n": 3,
+      "Parque Altavista\n": 2,
+      "Nuevo Parque Ecológico La Pastora": 2,
+      "Parque Ancón del Huajuco\n": 2,
+      "Parque Estadio 2do Sector\n": 1,
+      "Parque Estadio 1er Sector\n": 1,
+      "Parque Punta del Este\n": 1,
+      "Parque LTH\n": 1,
+      "Parque \"Tecnológico\"": 1,
+      "Parque de Residencial Florida\n": 1,
+      "Parque calle América del Sur\n": 1,
+      "Parque Roma\n": 1,
+      "Parque Roma": 1,
+      "Parque la Primavera": 1,
+      "Parque Valle Primavera\n": 1,
+      "Rotonda de Altavista\n": 1,
+      "Parque Central": 1,
+      "Parque Residencial Florida\n": 1,
+      "Parque México\n": 1,
+      "Parque Narvarte": 1,
+      "Parque de bolsillo Luis Elizondo\n": 1,
+      "Parque Bolsillo CDT": 1,
+      "Parque de bolsillo Junco de la Vega\n": 1,
+      "Parque Villa Florida": 1
+     }
+    },
+    "ParqueCat": {
+     "tipo": "float64",
+     "nulos_pct": 8.6,
+     "min": 2.0,
+     "mediana": 9.0,
+     "max": 9.0,
+     "distintos": 5,
+     "enteros": true,
+     "valores": {
+      "2.0": 15,
+      "3.0": 10,
+      "4.0": 1,
+      "8.0": 2,
+      "9.0": 57
+     }
+    },
+    "ParqueID": {
+     "tipo": "object",
+     "nulos_pct": 8.6,
+     "distintos": 80,
+     "mas_comunes": {
+      "PVMe0265": 2,
+      "ANP-0006": 2,
+      "PVMe0487": 2,
+      "PVMe0299": 2,
+      "Ca-10864": 2,
+      "PVMi1427": 1,
+      "PVMi1429": 1,
+      "PVMi1476": 1
+     },
+     "ejemplos": [
+      "Ca-06333",
+      "Ca-06955",
+      "Ca-03373"
+     ]
+    },
+    "area_2": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.8587646484375,
+     "mediana": 508.078857421875,
+     "max": 32469.205749511715,
+     "distintos": 91,
+     "enteros": false
+    },
+    "perimeter": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 5.80048408442813,
+     "mediana": 174.9375748178223,
+     "max": 901.5311911308203,
+     "distintos": 91,
+     "enteros": false
+    }
+   }
+  },
+  {
+   "archivo": "01_mapa_base.gpkg",
+   "capa": "COL_DT_2023",
+   "en_excel": true,
+   "categoria_excel": "01",
+   "geometria_excel": "poligono",
+   "objetos": 25,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiPolygon": 25
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.3,
+    25.64065,
+    -100.26896,
+    25.6626
+   ],
+   "objetos_en_distritotec": 25,
+   "area_m2_mediana": 104159.6,
+   "tamano_mb_aprox": 0.04,
+   "campos": {
+    "ID": {
+     "tipo": "float64",
+     "nulos_pct": 4.0,
+     "min": 0.0,
+     "mediana": 150.0,
+     "max": 191.0,
+     "distintos": 16,
+     "enteros": true,
+     "valores": {
+      "0.0": 3,
+      "68.0": 1,
+      "72.0": 1,
+      "79.0": 3,
+      "81.0": 1,
+      "128.0": 2,
+      "133.0": 1,
+      "167.0": 1,
+      "169.0": 2,
+      "171.0": 2,
+      "177.0": 1,
+      "179.0": 1,
+      "181.0": 1,
+      "184.0": 1,
+      "186.0": 1,
+      "191.0": 2
+     }
+    },
+    "ENTIDAD": {
+     "tipo": "float64",
+     "nulos_pct": 4.0,
+     "min": 0.0,
+     "mediana": 19.0,
+     "max": 19.0,
+     "distintos": 2,
+     "enteros": true,
+     "valores": {
+      "0.0": 3,
+      "19.0": 21
+     }
+    },
+    "MUNICIPIO": {
+     "tipo": "int64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 40.0,
+     "max": 40.0,
+     "distintos": 3,
+     "enteros": true,
+     "valores": {
+      "0": 3,
+      "19": 1,
+      "40": 21
+     }
+    },
+    "NOMBRE": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 24,
+     "valores": {
+      "ALTAVISTA": 2,
+      "BUENOS AIRES": 1,
+      "VILLA FLORIDA": 1,
+      "ANCON DEL HUAJUCO": 1,
+      "SIN NOMBRE 35": 1,
+      "ROMA": 1,
+      "MEXICO": 1,
+      "SIN NOMBRE 34": 1,
+      "VALLE PRIMAVERA": 1,
+      "NARVARTE": 1,
+      "FRACCIONAMIENTO ESTADIO": 1,
+      "LTH": 1,
+      "PRIMAVERA 1ER SECTOR": 1,
+      "FRACCIONAMIENTO FLORIDA": 1,
+      "RESIDENCIAL FLORIDA": 1,
+      "VILLA ESTADIO": 1,
+      "LADRILLERA": 1,
+      "PLAZA REVOLUCION": 1,
+      "PRIMAVERA 3ER SECTOR": 1,
+      "JARDINES DE ALTAVISTA": 1,
+      "NUEVA ESPANA": 1,
+      "TECNOLOGICO": 1,
+      "CERRO DE LA SILLA": 1,
+      "NUEVO SUR": 1
+     }
+    },
+    "CLASIFICAC": {
+     "tipo": "float64",
+     "nulos_pct": 4.0,
+     "min": 0.0,
+     "mediana": 1.0,
+     "max": 2.0,
+     "distintos": 3,
+     "enteros": true,
+     "valores": {
+      "0.0": 3,
+      "1.0": 20,
+      "2.0": 1
+     }
+    },
+    "CP": {
+     "tipo": "float64",
+     "nulos_pct": 4.0,
+     "min": 0.0,
+     "mediana": 64815.0,
+     "max": 64840.0,
+     "distintos": 8,
+     "enteros": true,
+     "valores": {
+      "0.0": 3,
+      "64700.0": 3,
+      "64740.0": 1,
+      "64800.0": 1,
+      "64810.0": 4,
+      "64820.0": 1,
+      "64830.0": 8,
+      "64840.0": 3
+     }
+    },
+    "OTROS_CP": {
+     "tipo": "object",
+     "nulos_pct": 96.0,
+     "distintos": 1,
+     "valores": {
+      "64846": 1
+     },
+     "parece_numero": true
+    },
+    "CONTROL": {
+     "tipo": "float64",
+     "nulos_pct": 4.0,
+     "min": 0.0,
+     "mediana": 156.0,
+     "max": 197.0,
+     "distintos": 16,
+     "enteros": true,
+     "valores": {
+      "0.0": 3,
+      "72.0": 1,
+      "76.0": 1,
+      "83.0": 3,
+      "85.0": 1,
+      "134.0": 2,
+      "139.0": 1,
+      "173.0": 1,
+      "175.0": 2,
+      "177.0": 2,
+      "183.0": 1,
+      "185.0": 1,
+      "187.0": 1,
+      "190.0": 1,
+      "192.0": 1,
+      "197.0": 2
+     }
+    },
+    "GEOMETRY1_": {
+     "tipo": "object",
+     "nulos_pct": 16.0,
+     "distintos": 5,
+     "valores": {
+      "1=X+h\\": 9,
+      "1=X+h\\a": 7,
+      "1=X+h\\>": 3,
+      "1=X+h\\d": 1,
+      "1=X+h\\c>": 1
+     }
+    },
+    "OID_1": {
+     "tipo": "float64",
+     "nulos_pct": 4.0,
+     "min": 0.0,
+     "mediana": 150.0,
+     "max": 191.0,
+     "distintos": 16,
+     "enteros": true,
+     "valores": {
+      "0.0": 3,
+      "68.0": 1,
+      "72.0": 1,
+      "79.0": 3,
+      "81.0": 1,
+      "128.0": 2,
+      "133.0": 1,
+      "167.0": 1,
+      "169.0": 2,
+      "171.0": 2,
+      "177.0": 1,
+      "179.0": 1,
+      "181.0": 1,
+      "184.0": 1,
+      "186.0": 1,
+      "191.0": 2
+     }
+    },
+    "AREA": {
+     "tipo": "float64",
+     "nulos_pct": 4.0,
+     "min": 0.0,
+     "mediana": 0.0,
+     "max": 0.0,
+     "distintos": 1,
+     "enteros": true,
+     "valores": {
+      "0.0": 24
+     }
+    },
+    "AREA M2": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 18046.541,
+     "mediana": 104200.232,
+     "max": 724426.732,
+     "distintos": 25,
+     "enteros": false,
+     "valores": {
+      "18046.541": 1,
+      "23794.558": 1,
+      "37110.721": 1,
+      "40633.232": 1,
+      "47252.435": 1,
+      "58652.102": 1,
+      "72227.179": 1,
+      "80851.886": 1,
+      "89580.15": 1,
+      "95691.541": 1,
+      "97319.703": 1,
+      "103959.042": 1,
+      "104200.232": 1,
+      "123172.187": 1,
+      "126856.057": 1,
+      "132954.645": 1,
+      "178330.074": 1,
+      "202882.638": 1,
+      "223407.333": 1,
+      "294159.403": 1,
+      "302737.182": 1,
+      "328721.64": 1,
+      "486208.315": 1,
+      "512622.4": 1,
+      "724426.732": 1
+     }
+    }
+   }
+  },
+  {
+   "archivo": "01_mapa_base.gpkg",
+   "capa": "eje_vial",
+   "en_excel": false,
+   "categoria_excel": null,
+   "geometria_excel": null,
+   "objetos": 209112,
+   "crs": "EPSG:6372",
+   "tipos_geometria": {
+    "MultiLineString": 209112
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.6393,
+    23.41455,
+    -99.16939,
+    27.25854
+   ],
+   "objetos_en_distritotec": 2829,
+   "longitud_total_km": 18409.53,
+   "tamano_mb_aprox": 71.58,
+   "campos": {
+    "CVEGEO": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 104,
+     "mas_comunes": {
+      "190390001": 41937,
+      "190260001": 20469,
+      "190060001": 16189,
+      "190210001": 13516,
+      "190460001": 13509,
+      "190480001": 9568,
+      "190310001": 9230,
+      "190180001": 5828
+     },
+     "ejemplos": [
+      "190250134",
+      "190390001",
+      "190460001"
+     ],
+     "parece_numero": true
+    },
+    "CVEVIAL": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 15456,
+     "mas_comunes": {
+      "00032": 391,
+      "00028": 381,
+      "00040": 372,
+      "00001": 355,
+      "00025": 354,
+      "00022": 352,
+      "00049": 350,
+      "00003": 350
+     },
+     "ejemplos": [
+      "00078",
+      "11734",
+      "02134"
+     ],
+     "parece_numero": true
+    },
+    "NOMVIAL": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 25165,
+     "mas_comunes": {
+      "Ninguno": 14007,
+      "Benito Juárez": 972,
+      "5 de Mayo": 647,
+      "Francisco I. Madero": 599,
+      "Vicente Guerrero": 554,
+      "Miguel Hidalgo y Costilla": 537,
+      "Hidalgo": 466,
+      "Emiliano Zapata": 465
+     },
+     "ejemplos": [
+      "Magnolia",
+      "Cristal de Lamour",
+      "Profesor Abraham Z. Garza"
+     ]
+    },
+    "TIPOVIAL": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 20,
+     "valores": {
+      "Calle": 169107,
+      "Avenida": 18808,
+      "Privada": 10028,
+      "Callejón": 3846,
+      "Andador": 2514,
+      "Boulevard": 1335,
+      "Carretera": 815,
+      "Circuito": 609,
+      "Retorno": 561,
+      "Prolongación": 403,
+      "Cerrada": 341,
+      "Peatonal": 316,
+      "Calzada": 290,
+      "Circunvalació": 55,
+      "Autopista": 45,
+      "Periférico": 20,
+      "Ampliación": 11,
+      "Continuación": 4,
+      "Pasaje": 3,
+      "Corredor": 1
+     }
+    },
+    "SENTIDO": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "Dos sentidos": 185596,
+      "Un sentido": 22759,
+      "Peatonal": 757
+     }
+    },
+    "OID": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": 1.0,
+     "mediana": 104556.5,
+     "max": 209112.0,
+     "distintos": 209112,
+     "enteros": true
+    }
+   }
+  },
+  {
+   "archivo": "01_mapa_base.gpkg",
+   "capa": "manzanas_DT",
+   "en_excel": false,
+   "categoria_excel": null,
+   "geometria_excel": null,
+   "objetos": 291,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiPolygon": 291
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.29993,
+    25.64058,
+    -100.26901,
+    25.66258
+   ],
+   "objetos_en_distritotec": 291,
+   "area_m2_mediana": 6316.4,
+   "tamano_mb_aprox": 0.8,
+   "campos": {
+    "CVEGEO": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 291,
+     "mas_comunes": {
+      "190390001192A025": 1,
+      "1903900012025055": 1,
+      "190390001445A011": 1,
+      "1903900012097024": 1,
+      "1903900012097023": 1,
+      "1903900012097018": 1,
+      "1903900012097017": 1,
+      "1903900012097029": 1
+     },
+     "ejemplos": [
+      "1903900012025054",
+      "1903900012097010",
+      "1903900012097030"
+     ]
+    },
+    "POB1": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 48.0,
+     "max": 415.0,
+     "distintos": 122,
+     "enteros": true
+    },
+    "POB2": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 19.0,
+     "distintos": 9,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 119,
+      "0": 130,
+      "3": 28,
+      "4": 7,
+      "5": 3,
+      "6": 1,
+      "11": 1,
+      "19": 1
+     }
+    },
+    "POB2_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": -6.0,
+     "max": 10.0,
+     "distintos": 36,
+     "enteros": false
+    },
+    "POB3": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 29.0,
+     "distintos": 13,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 118,
+      "0": 100,
+      "3": 26,
+      "4": 18,
+      "5": 7,
+      "6": 6,
+      "7": 6,
+      "8": 5,
+      "9": 1,
+      "16": 1,
+      "18": 1,
+      "29": 1
+     }
+    },
+    "POB3_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": -6.0,
+     "max": 20.0,
+     "distintos": 55,
+     "enteros": false
+    },
+    "POB4": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 18.0,
+     "distintos": 10,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 105,
+      "0": 139,
+      "3": 24,
+      "4": 13,
+      "6": 5,
+      "9": 1,
+      "10": 1,
+      "12": 1,
+      "18": 1
+     }
+    },
+    "POB4_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 10.0,
+     "distintos": 35,
+     "enteros": false
+    },
+    "POB5": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 44.0,
+     "distintos": 17,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 97,
+      "0": 92,
+      "3": 21,
+      "4": 20,
+      "5": 16,
+      "6": 13,
+      "7": 8,
+      "8": 6,
+      "9": 3,
+      "10": 5,
+      "11": 1,
+      "12": 4,
+      "13": 1,
+      "15": 1,
+      "26": 1,
+      "44": 1
+     }
+    },
+    "POB5_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 22.2,
+     "distintos": 71,
+     "enteros": false
+    },
+    "POB6": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 44.0,
+     "distintos": 20,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 79,
+      "0": 89,
+      "3": 26,
+      "4": 22,
+      "5": 21,
+      "6": 13,
+      "7": 11,
+      "8": 4,
+      "9": 5,
+      "10": 5,
+      "11": 1,
+      "12": 4,
+      "13": 2,
+      "14": 1,
+      "15": 2,
+      "16": 1,
+      "17": 2,
+      "41": 1,
+      "44": 1
+     }
+    },
+    "POB6_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 20.7,
+     "distintos": 79,
+     "enteros": false
+    },
+    "POB7": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 23.0,
+     "distintos": 12,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 112,
+      "0": 126,
+      "3": 22,
+      "4": 12,
+      "5": 6,
+      "6": 5,
+      "7": 1,
+      "8": 2,
+      "9": 2,
+      "16": 1,
+      "23": 1
+     }
+    },
+    "POB7_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": -6.0,
+     "max": 12.9,
+     "distintos": 41,
+     "enteros": false
+    },
+    "POB8": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 4.0,
+     "max": 97.0,
+     "distintos": 29,
+     "enteros": true
+    },
+    "POB8_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 7.1,
+     "max": 42.5,
+     "distintos": 118,
+     "enteros": false
+    },
+    "POB9": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 23.0,
+     "distintos": 14,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 118,
+      "0": 116,
+      "3": 19,
+      "4": 12,
+      "5": 9,
+      "6": 4,
+      "7": 6,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "13": 1,
+      "15": 1,
+      "23": 1
+     }
+    },
+    "POB9_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": -6.0,
+     "max": 9.4,
+     "distintos": 41,
+     "enteros": false
+    },
+    "POB10": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 8.0,
+     "max": 118.0,
+     "distintos": 55,
+     "enteros": true
+    },
+    "POB10_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 16.1,
+     "max": 81.4,
+     "distintos": 170,
+     "enteros": false
+    },
+    "POB11": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 14.0,
+     "max": 144.0,
+     "distintos": 64,
+     "enteros": true
+    },
+    "POB11_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 25.4,
+     "max": 100.0,
+     "distintos": 181,
+     "enteros": false
+    },
+    "POB12": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 33.0,
+     "max": 260.0,
+     "distintos": 101,
+     "enteros": true
+    },
+    "POB12_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 67.7,
+     "max": 100.0,
+     "distintos": 175,
+     "enteros": false
+    },
+    "POB13": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 7.0,
+     "max": 113.0,
+     "distintos": 54,
+     "enteros": true
+    },
+    "POB13_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 12.7,
+     "max": 81.4,
+     "distintos": 161,
+     "enteros": false
+    },
+    "POB14": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 10.0,
+     "max": 103.0,
+     "distintos": 47,
+     "enteros": true
+    },
+    "POB14_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 20.0,
+     "max": 50.0,
+     "distintos": 149,
+     "enteros": false
+    },
+    "POB15": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 4.0,
+     "max": 49.0,
+     "distintos": 25,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 52,
+      "0": 54,
+      "3": 24,
+      "4": 26,
+      "5": 24,
+      "6": 26,
+      "7": 11,
+      "8": 15,
+      "9": 10,
+      "10": 6,
+      "11": 6,
+      "12": 7,
+      "13": 3,
+      "14": 5,
+      "15": 1,
+      "16": 2,
+      "17": 3,
+      "18": 3,
+      "19": 4,
+      "22": 3,
+      "23": 2,
+      "28": 1,
+      "34": 1,
+      "49": 1
+     }
+    },
+    "POB15_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 6.9,
+     "max": 28.6,
+     "distintos": 114,
+     "enteros": false
+    },
+    "POB16": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 21.0,
+     "distintos": 18,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 74,
+      "0": 86,
+      "3": 33,
+      "4": 26,
+      "5": 24,
+      "6": 9,
+      "7": 7,
+      "8": 3,
+      "9": 6,
+      "10": 6,
+      "11": 4,
+      "12": 2,
+      "13": 2,
+      "14": 4,
+      "15": 1,
+      "17": 2,
+      "21": 1
+     }
+    },
+    "POB16_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 26.7,
+     "distintos": 85,
+     "enteros": false
+    },
+    "POB17": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 46.0,
+     "max": 397.0,
+     "distintos": 121,
+     "enteros": true
+    },
+    "POB17_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 97.2,
+     "max": 100.0,
+     "distintos": 80,
+     "enteros": false
+    },
+    "POB18": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 45.0,
+     "max": 391.0,
+     "distintos": 114,
+     "enteros": true
+    },
+    "POB18_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 95.7,
+     "max": 100.0,
+     "distintos": 95,
+     "enteros": false
+    },
+    "POB19": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 43.0,
+     "max": 361.0,
+     "distintos": 114,
+     "enteros": true
+    },
+    "POB19_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 89.7,
+     "max": 100.0,
+     "distintos": 128,
+     "enteros": false
+    },
+    "POB20": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 42.0,
+     "max": 338.0,
+     "distintos": 111,
+     "enteros": true
+    },
+    "POB20_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 87.0,
+     "max": 100.0,
+     "distintos": 141,
+     "enteros": false
+    },
+    "POB21": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 41.0,
+     "max": 323.0,
+     "distintos": 108,
+     "enteros": true
+    },
+    "POB21_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 84.7,
+     "max": 100.0,
+     "distintos": 154,
+     "enteros": false
+    },
+    "POB22": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 31.0,
+     "max": 283.0,
+     "distintos": 90,
+     "enteros": true
+    },
+    "POB22_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 63.6,
+     "max": 100.0,
+     "distintos": 182,
+     "enteros": false
+    },
+    "POB23": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 9.0,
+     "max": 95.0,
+     "distintos": 46,
+     "enteros": true
+    },
+    "POB23_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 17.2,
+     "max": 68.4,
+     "distintos": 164,
+     "enteros": false
+    },
+    "POB24": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 7.0,
+     "max": 78.0,
+     "distintos": 37,
+     "enteros": true
+    },
+    "POB24_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 12.6,
+     "max": 55.6,
+     "distintos": 148,
+     "enteros": false
+    },
+    "POB25": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 5.0,
+     "max": 62.0,
+     "distintos": 26,
+     "enteros": true
+    },
+    "POB25_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 7.7,
+     "max": 47.4,
+     "distintos": 128,
+     "enteros": false
+    },
+    "POB26_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 93.7,
+     "max": 800.0,
+     "distintos": 175,
+     "enteros": false
+    },
+    "POB27_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 31.3,
+     "max": 142.9,
+     "distintos": 186,
+     "enteros": false
+    },
+    "POB28_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 10.3,
+     "max": 73.9,
+     "distintos": 151,
+     "enteros": false
+    },
+    "POB29_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 17.5,
+     "max": 142.9,
+     "distintos": 176,
+     "enteros": false
+    },
+    "POB30_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 31.0,
+     "max": 65.0,
+     "distintos": 45,
+     "enteros": true
+    },
+    "POB31": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 23.0,
+     "max": 235.0,
+     "distintos": 78,
+     "enteros": true
+    },
+    "POB31_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 48.7,
+     "max": 83.3,
+     "distintos": 146,
+     "enteros": false
+    },
+    "POB32": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 8.0,
+     "distintos": 7,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 102,
+      "0": 173,
+      "3": 11,
+      "4": 2,
+      "5": 1,
+      "8": 1
+     }
+    },
+    "POB32_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 14.3,
+     "distintos": 18,
+     "enteros": false,
+     "valores": {
+      "-9.0": 1,
+      "-8.0": 39,
+      "-6.0": 102,
+      "0.0": 134,
+      "2.4": 1,
+      "2.6": 1,
+      "4.8": 1,
+      "4.9": 1,
+      "5.2": 1,
+      "5.6": 2,
+      "6.3": 1,
+      "6.4": 1,
+      "7.0": 1,
+      "7.7": 1,
+      "7.9": 1,
+      "8.3": 1,
+      "12.5": 1,
+      "14.3": 1
+     }
+    },
+    "POB33": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 13.0,
+     "distintos": 11,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 113,
+      "0": 147,
+      "3": 14,
+      "4": 8,
+      "5": 3,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "13": 1
+     }
+    },
+    "POB33_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": -6.0,
+     "max": 20.8,
+     "distintos": 32,
+     "enteros": false
+    },
+    "POB34": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 11.0,
+     "distintos": 7,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 86,
+      "0": 191,
+      "3": 8,
+      "4": 3,
+      "5": 1,
+      "11": 1
+     }
+    },
+    "POB34_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 10.7,
+     "distintos": 16,
+     "enteros": false,
+     "valores": {
+      "-9.0": 1,
+      "-8.0": 39,
+      "-6.0": 86,
+      "0.0": 152,
+      "2.1": 1,
+      "3.3": 1,
+      "3.5": 1,
+      "4.1": 1,
+      "4.5": 1,
+      "4.9": 1,
+      "5.5": 2,
+      "6.0": 1,
+      "6.3": 1,
+      "6.6": 1,
+      "9.1": 1,
+      "10.7": 1
+     }
+    },
+    "POB35": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 23.0,
+     "distintos": 11,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 100,
+      "0": 139,
+      "3": 19,
+      "4": 11,
+      "5": 13,
+      "6": 3,
+      "7": 2,
+      "8": 1,
+      "16": 1,
+      "23": 1
+     }
+    },
+    "POB35_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 27.3,
+     "distintos": 44,
+     "enteros": false
+    },
+    "POB36": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 27.0,
+     "distintos": 13,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 101,
+      "0": 128,
+      "3": 28,
+      "4": 14,
+      "5": 5,
+      "6": 2,
+      "7": 5,
+      "9": 1,
+      "10": 3,
+      "11": 1,
+      "20": 1,
+      "27": 1
+     }
+    },
+    "POB36_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 25.0,
+     "distintos": 52,
+     "enteros": false
+    },
+    "POB37": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 15.0,
+     "distintos": 9,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 97,
+      "0": 172,
+      "3": 13,
+      "4": 2,
+      "5": 2,
+      "6": 2,
+      "7": 1,
+      "15": 1
+     }
+    },
+    "POB37_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 17.6,
+     "distintos": 24,
+     "enteros": false,
+     "valores": {
+      "-9.0": 1,
+      "-8.0": 39,
+      "-6.0": 97,
+      "0.0": 133,
+      "2.3": 1,
+      "3.5": 2,
+      "3.6": 1,
+      "3.7": 1,
+      "4.1": 1,
+      "4.2": 1,
+      "5.1": 1,
+      "5.5": 1,
+      "5.6": 1,
+      "6.0": 1,
+      "6.4": 1,
+      "7.1": 1,
+      "7.4": 1,
+      "7.8": 1,
+      "8.8": 1,
+      "9.1": 1,
+      "10.5": 1,
+      "12.5": 1,
+      "12.8": 1,
+      "17.6": 1
+     }
+    },
+    "POB38": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 49.0,
+     "distintos": 20,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 95,
+      "0": 82,
+      "3": 27,
+      "4": 30,
+      "5": 11,
+      "6": 6,
+      "7": 11,
+      "8": 7,
+      "9": 5,
+      "10": 5,
+      "11": 2,
+      "12": 1,
+      "13": 1,
+      "14": 1,
+      "15": 2,
+      "16": 1,
+      "21": 1,
+      "38": 1,
+      "49": 1
+     }
+    },
+    "POB38_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 38.1,
+     "distintos": 85,
+     "enteros": false
+    },
+    "POB39": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 10.0,
+     "distintos": 9,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 102,
+      "0": 164,
+      "3": 12,
+      "4": 5,
+      "5": 1,
+      "6": 4,
+      "7": 1,
+      "10": 1
+     }
+    },
+    "POB39_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 12.5,
+     "distintos": 26,
+     "enteros": false
+    },
+    "POB40": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 4.0,
+     "max": 46.0,
+     "distintos": 33,
+     "enteros": true
+    },
+    "POB40_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 12.5,
+     "max": 85.7,
+     "distintos": 125,
+     "enteros": false
+    },
+    "POB41": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 6.0,
+     "max": 58.0,
+     "distintos": 38,
+     "enteros": true
+    },
+    "POB41_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 21.4,
+     "max": 94.3,
+     "distintos": 161,
+     "enteros": false
+    },
+    "POB42": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 12.0,
+     "max": 93.0,
+     "distintos": 52,
+     "enteros": true
+    },
+    "POB42_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 47.4,
+     "max": 100.0,
+     "distintos": 156,
+     "enteros": false
+    },
+    "POB43": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 16.0,
+     "max": 139.0,
+     "distintos": 59,
+     "enteros": true
+    },
+    "POB43_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 65.9,
+     "max": 100.0,
+     "distintos": 150,
+     "enteros": false
+    },
+    "POB44": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 3.0,
+     "max": 44.0,
+     "distintos": 28,
+     "enteros": true
+    },
+    "POB44_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 9.6,
+     "max": 85.7,
+     "distintos": 126,
+     "enteros": false
+    },
+    "POB45": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 5.0,
+     "max": 49.0,
+     "distintos": 29,
+     "enteros": true
+    },
+    "POB45_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 19.0,
+     "max": 60.0,
+     "distintos": 110,
+     "enteros": false
+    },
+    "POB46": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 34.0,
+     "distintos": 20,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 99,
+      "0": 62,
+      "3": 29,
+      "4": 32,
+      "5": 19,
+      "6": 16,
+      "7": 5,
+      "8": 4,
+      "9": 7,
+      "10": 4,
+      "11": 2,
+      "12": 4,
+      "13": 1,
+      "14": 1,
+      "15": 1,
+      "16": 1,
+      "17": 1,
+      "22": 1,
+      "34": 1
+     }
+    },
+    "POB46_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 34.4,
+     "distintos": 84,
+     "enteros": false
+    },
+    "POB47": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 13.0,
+     "distintos": 13,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 100,
+      "0": 109,
+      "3": 35,
+      "4": 17,
+      "5": 8,
+      "6": 8,
+      "7": 2,
+      "8": 3,
+      "9": 3,
+      "10": 2,
+      "12": 1,
+      "13": 2
+     }
+    },
+    "POB47_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 36.4,
+     "distintos": 63,
+     "enteros": false
+    },
+    "POB48": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 22.0,
+     "max": 226.0,
+     "distintos": 77,
+     "enteros": true
+    },
+    "POB48_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 96.8,
+     "max": 100.0,
+     "distintos": 75,
+     "enteros": false
+    },
+    "POB49": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 22.0,
+     "max": 222.0,
+     "distintos": 71,
+     "enteros": true
+    },
+    "POB49_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 95.7,
+     "max": 100.0,
+     "distintos": 84,
+     "enteros": false
+    },
+    "POB50": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 21.0,
+     "max": 205.0,
+     "distintos": 72,
+     "enteros": true
+    },
+    "POB50_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 89.7,
+     "max": 100.0,
+     "distintos": 111,
+     "enteros": false
+    },
+    "POB51": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 21.0,
+     "max": 190.0,
+     "distintos": 66,
+     "enteros": true
+    },
+    "POB51_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 87.5,
+     "max": 100.0,
+     "distintos": 114,
+     "enteros": false
+    },
+    "POB52": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 20.0,
+     "max": 184.0,
+     "distintos": 66,
+     "enteros": true
+    },
+    "POB52_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 85.2,
+     "max": 100.0,
+     "distintos": 114,
+     "enteros": false
+    },
+    "POB53": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 16.0,
+     "max": 166.0,
+     "distintos": 60,
+     "enteros": true
+    },
+    "POB53_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 66.3,
+     "max": 100.0,
+     "distintos": 150,
+     "enteros": false
+    },
+    "POB54": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 6.0,
+     "max": 63.0,
+     "distintos": 31,
+     "enteros": true
+    },
+    "POB54_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 18.8,
+     "max": 70.0,
+     "distintos": 133,
+     "enteros": false
+    },
+    "POB55": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 4.0,
+     "max": 51.0,
+     "distintos": 26,
+     "enteros": true
+    },
+    "POB55_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 12.5,
+     "max": 60.0,
+     "distintos": 116,
+     "enteros": false
+    },
+    "POB56": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 3.0,
+     "max": 40.0,
+     "distintos": 19,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 75,
+      "0": 65,
+      "3": 28,
+      "4": 26,
+      "5": 33,
+      "6": 20,
+      "7": 14,
+      "8": 8,
+      "9": 7,
+      "10": 1,
+      "11": 4,
+      "13": 2,
+      "14": 1,
+      "15": 2,
+      "16": 1,
+      "24": 1,
+      "28": 1,
+      "40": 1
+     }
+    },
+    "POB56_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 5.8,
+     "max": 60.0,
+     "distintos": 96,
+     "enteros": false
+    },
+    "POB57": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 23.0,
+     "max": 180.0,
+     "distintos": 81,
+     "enteros": true
+    },
+    "POB57_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 48.4,
+     "max": 88.9,
+     "distintos": 147,
+     "enteros": false
+    },
+    "POB58": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 11.0,
+     "distintos": 7,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 104,
+      "0": 180,
+      "3": 3,
+      "4": 1,
+      "6": 1,
+      "11": 1
+     }
+    },
+    "POB58_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 10.0,
+     "distintos": 10,
+     "enteros": false,
+     "valores": {
+      "-9.0": 1,
+      "-8.0": 39,
+      "-6.0": 104,
+      "0.0": 141,
+      "2.5": 1,
+      "4.8": 1,
+      "5.0": 1,
+      "6.8": 1,
+      "7.1": 1,
+      "10.0": 1
+     }
+    },
+    "POB59": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 16.0,
+     "distintos": 9,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 113,
+      "0": 147,
+      "3": 17,
+      "4": 7,
+      "5": 3,
+      "8": 1,
+      "9": 1,
+      "16": 1
+     }
+    },
+    "POB59_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": -6.0,
+     "max": 25.0,
+     "distintos": 31,
+     "enteros": false
+    },
+    "POB60": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 8.0,
+     "distintos": 8,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 106,
+      "0": 168,
+      "3": 11,
+      "4": 1,
+      "5": 2,
+      "7": 1,
+      "8": 1
+     }
+    },
+    "POB60_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": -6.0,
+     "max": 15.8,
+     "distintos": 18,
+     "enteros": false,
+     "valores": {
+      "-9.0": 1,
+      "-8.0": 39,
+      "-6.0": 106,
+      "0.0": 129,
+      "2.0": 1,
+      "2.8": 1,
+      "4.1": 2,
+      "4.3": 1,
+      "4.8": 1,
+      "4.9": 1,
+      "6.0": 1,
+      "6.1": 1,
+      "6.7": 1,
+      "7.7": 2,
+      "10.8": 1,
+      "12.0": 1,
+      "13.0": 1,
+      "15.8": 1
+     }
+    },
+    "POB61": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 21.0,
+     "distintos": 11,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 101,
+      "0": 129,
+      "3": 27,
+      "4": 8,
+      "5": 11,
+      "6": 5,
+      "7": 4,
+      "8": 3,
+      "10": 1,
+      "21": 1
+     }
+    },
+    "POB61_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 21.1,
+     "distintos": 50,
+     "enteros": false
+    },
+    "POB62": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 24.0,
+     "distintos": 12,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 95,
+      "0": 120,
+      "3": 31,
+      "4": 10,
+      "5": 15,
+      "6": 9,
+      "7": 6,
+      "8": 1,
+      "9": 1,
+      "14": 1,
+      "24": 1
+     }
+    },
+    "POB62_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 26.7,
+     "distintos": 58,
+     "enteros": false
+    },
+    "POB63": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 9.0,
+     "distintos": 8,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 96,
+      "0": 172,
+      "3": 13,
+      "4": 6,
+      "5": 1,
+      "8": 1,
+      "9": 1
+     }
+    },
+    "POB63_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 17.9,
+     "distintos": 25,
+     "enteros": false,
+     "valores": {
+      "-9.0": 1,
+      "-8.0": 39,
+      "-6.0": 96,
+      "0.0": 133,
+      "3.3": 1,
+      "3.6": 1,
+      "3.8": 1,
+      "4.1": 1,
+      "4.2": 1,
+      "4.4": 1,
+      "5.6": 2,
+      "5.9": 1,
+      "6.1": 1,
+      "6.3": 1,
+      "6.4": 1,
+      "6.5": 1,
+      "6.6": 1,
+      "6.7": 1,
+      "7.0": 1,
+      "8.2": 1,
+      "8.5": 1,
+      "9.4": 1,
+      "10.0": 1,
+      "12.5": 1,
+      "17.9": 1
+     }
+    },
+    "POB64": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 48.0,
+     "distintos": 20,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 78,
+      "0": 81,
+      "3": 36,
+      "4": 23,
+      "5": 13,
+      "6": 16,
+      "7": 8,
+      "8": 11,
+      "9": 5,
+      "10": 7,
+      "11": 2,
+      "12": 1,
+      "13": 1,
+      "14": 3,
+      "15": 1,
+      "19": 1,
+      "20": 1,
+      "24": 1,
+      "48": 1
+     }
+    },
+    "POB64_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 47.4,
+     "distintos": 88,
+     "enteros": false
+    },
+    "POB65": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 13.0,
+     "distintos": 9,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 95,
+      "0": 167,
+      "3": 16,
+      "4": 5,
+      "5": 4,
+      "6": 1,
+      "9": 1,
+      "13": 1
+     }
+    },
+    "POB65_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 18.5,
+     "distintos": 30,
+     "enteros": false
+    },
+    "POB66": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 4.0,
+     "max": 72.0,
+     "distintos": 39,
+     "enteros": true
+    },
+    "POB66_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 16.4,
+     "max": 100.0,
+     "distintos": 129,
+     "enteros": false
+    },
+    "POB67": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 7.0,
+     "max": 95.0,
+     "distintos": 48,
+     "enteros": true
+    },
+    "POB67_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 28.6,
+     "max": 100.0,
+     "distintos": 149,
+     "enteros": false
+    },
+    "POB68": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 17.0,
+     "max": 122.0,
+     "distintos": 68,
+     "enteros": true
+    },
+    "POB68_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 69.0,
+     "max": 100.0,
+     "distintos": 138,
+     "enteros": false
+    },
+    "POB69": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 4.0,
+     "max": 69.0,
+     "distintos": 37,
+     "enteros": true
+    },
+    "POB69_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 11.8,
+     "max": 100.0,
+     "distintos": 127,
+     "enteros": false
+    },
+    "POB70": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 5.0,
+     "max": 54.0,
+     "distintos": 27,
+     "enteros": true
+    },
+    "POB70_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 18.8,
+     "max": 66.7,
+     "distintos": 113,
+     "enteros": false
+    },
+    "POB71": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 15.0,
+     "distintos": 15,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 116,
+      "0": 79,
+      "3": 28,
+      "4": 19,
+      "5": 16,
+      "6": 10,
+      "7": 6,
+      "8": 4,
+      "9": 5,
+      "10": 3,
+      "11": 1,
+      "12": 1,
+      "14": 1,
+      "15": 1
+     }
+    },
+    "POB71_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": -6.0,
+     "max": 33.3,
+     "distintos": 72,
+     "enteros": false
+    },
+    "POB72": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 10.0,
+     "distintos": 10,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 110,
+      "0": 126,
+      "3": 24,
+      "4": 18,
+      "5": 4,
+      "6": 4,
+      "7": 1,
+      "8": 2,
+      "10": 1
+     }
+    },
+    "POB72_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": -6.0,
+     "max": 27.3,
+     "distintos": 45,
+     "enteros": false
+    },
+    "POB73": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 22.0,
+     "max": 171.0,
+     "distintos": 76,
+     "enteros": true
+    },
+    "POB73_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 97.3,
+     "max": 100.0,
+     "distintos": 69,
+     "enteros": false
+    },
+    "POB74": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 22.0,
+     "max": 169.0,
+     "distintos": 74,
+     "enteros": true
+    },
+    "POB74_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 95.0,
+     "max": 100.0,
+     "distintos": 85,
+     "enteros": false
+    },
+    "POB75": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 20.0,
+     "max": 156.0,
+     "distintos": 73,
+     "enteros": true
+    },
+    "POB75_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 89.1,
+     "max": 100.0,
+     "distintos": 111,
+     "enteros": false
+    },
+    "POB76": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 20.0,
+     "max": 148.0,
+     "distintos": 74,
+     "enteros": true
+    },
+    "POB76_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 87.0,
+     "max": 100.0,
+     "distintos": 112,
+     "enteros": false
+    },
+    "POB77": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 20.0,
+     "max": 139.0,
+     "distintos": 68,
+     "enteros": true
+    },
+    "POB77_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 83.3,
+     "max": 100.0,
+     "distintos": 123,
+     "enteros": false
+    },
+    "POB78": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 15.0,
+     "max": 117.0,
+     "distintos": 55,
+     "enteros": true
+    },
+    "POB78_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 59.3,
+     "max": 100.0,
+     "distintos": 153,
+     "enteros": false
+    },
+    "POB79": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 3.0,
+     "max": 32.0,
+     "distintos": 24,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 72,
+      "0": 56,
+      "3": 19,
+      "4": 12,
+      "5": 23,
+      "6": 21,
+      "7": 15,
+      "8": 15,
+      "9": 15,
+      "10": 7,
+      "11": 7,
+      "12": 4,
+      "13": 2,
+      "14": 7,
+      "15": 3,
+      "16": 1,
+      "17": 3,
+      "18": 2,
+      "19": 2,
+      "23": 1,
+      "26": 1,
+      "29": 1,
+      "32": 1
+     }
+    },
+    "POB79_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 9.5,
+     "max": 75.0,
+     "distintos": 124,
+     "enteros": false
+    },
+    "POB80": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 3.0,
+     "max": 27.0,
+     "distintos": 19,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 77,
+      "0": 62,
+      "3": 33,
+      "4": 27,
+      "5": 18,
+      "6": 22,
+      "7": 8,
+      "8": 10,
+      "9": 9,
+      "10": 7,
+      "11": 3,
+      "12": 3,
+      "13": 3,
+      "14": 2,
+      "15": 2,
+      "17": 1,
+      "21": 2,
+      "27": 1
+     }
+    },
+    "POB80_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 4.8,
+     "max": 62.5,
+     "distintos": 101,
+     "enteros": false
+    },
+    "POB81": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 22.0,
+     "distintos": 16,
+     "enteros": true,
+     "valores": {
+      "-9": 1,
+      "-6": 105,
+      "0": 75,
+      "3": 34,
+      "4": 25,
+      "5": 16,
+      "6": 12,
+      "7": 8,
+      "8": 6,
+      "9": 3,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "18": 1,
+      "19": 1,
+      "22": 1
+     }
+    },
+    "POB81_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -9.0,
+     "mediana": 0.0,
+     "max": 50.0,
+     "distintos": 81,
+     "enteros": false
+    },
+    "OID_1": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": 43480.0,
+     "mediana": 45906.0,
+     "max": 47761.0,
+     "distintos": 291,
+     "enteros": true
+    }
+   }
+  },
+  {
+   "archivo": "01_mapa_base.gpkg",
+   "capa": "MZA_AMM",
+   "en_excel": true,
+   "categoria_excel": "01",
+   "geometria_excel": "poligono",
+   "objetos": 64673,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiPolygon": 64673
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.63926,
+    25.34667,
+    -99.92368,
+    25.99879
+   ],
+   "objetos_en_distritotec": 1065,
+   "area_m2_mediana": 5092.8,
+   "tamano_mb_aprox": 39.13,
+   "campos": {}
+  },
+  {
+   "archivo": "01_mapa_base.gpkg",
+   "capa": "parques de bolsillo_dt",
+   "en_excel": false,
+   "categoria_excel": null,
+   "geometria_excel": null,
+   "objetos": 9,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiPolygon": 9
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.29212,
+    25.64802,
+    -100.2846,
+    25.65522
+   ],
+   "objetos_en_distritotec": 9,
+   "area_m2_mediana": 929.5,
+   "tamano_mb_aprox": 0.02,
+   "campos": {
+    "FID_Munici": {
+     "tipo": "int64",
+     "nulos_pct": 0.0,
+     "min": 2.0,
+     "mediana": 2.0,
+     "max": 2.0,
+     "distintos": 1,
+     "enteros": true,
+     "valores": {
+      "2": 9
+     }
+    },
+    "CVE_ENT": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "19": 9
+     },
+     "parece_numero": true
+    },
+    "CVE_MUN": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "039": 9
+     },
+     "parece_numero": true
+    },
+    "NOM_MUN": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "Monterrey": 9
+     }
+    },
+    "Area": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 329.1835514008999,
+     "mediana": 929.8169302474707,
+     "max": 2093.0476578857088,
+     "distintos": 9,
+     "enteros": false,
+     "valores": {
+      "329.1835514008999": 1,
+      "380.82648666758905": 1,
+      "610.0517855380166": 1,
+      "690.1055151360342": 1,
+      "929.8169302474707": 1,
+      "1145.085472532679": 1,
+      "1237.3037315905094": 1,
+      "1762.012090989272": 1,
+      "2093.0476578857088": 1
+     }
+    },
+    "NOM_ABREV": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "Mty": 9
+     }
+    },
+    "FID_AreasV": {
+     "tipo": "float64",
+     "nulos_pct": 100.0
+    },
+    "Uso2019": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "Parque": 9
+     }
+    },
+    "Nombre": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 8,
+     "valores": {
+      "Sin nombre": 2,
+      "Parque de bolsillo Dover": 1,
+      "Parque Bolsillo CDT": 1,
+      "Parque de bolsillo CIAP\n": 1,
+      "Parque de bolsillo A6": 1,
+      "Parque de bolsillo Nodo Cultural": 1,
+      "Parque de bolsillo E3": 1,
+      "Parque de bolsillo E2": 1
+     }
+    },
+    "ParqueCat": {
+     "tipo": "float64",
+     "nulos_pct": 100.0
+    },
+    "ParqueID": {
+     "tipo": "object",
+     "nulos_pct": 100.0
+    },
+    "area_2": {
+     "tipo": "float64",
+     "nulos_pct": 66.7,
+     "min": 329.055419921875,
+     "mediana": 650.2711181640625,
+     "max": 1236.8236694335938,
+     "distintos": 3,
+     "enteros": false,
+     "valores": {
+      "329.055419921875": 1,
+      "650.2711181640625": 1,
+      "1236.8236694335938": 1
+     }
+    },
+    "perimeter": {
+     "tipo": "float64",
+     "nulos_pct": 66.7,
+     "min": 88.27904410607192,
+     "mediana": 116.08362516356317,
+     "max": 171.8021023747305,
+     "distintos": 3,
+     "enteros": false,
+     "valores": {
+      "88.27904410607192": 1,
+      "116.08362516356317": 1,
+      "171.8021023747305": 1
+     }
+    }
+   }
+  },
+  {
+   "archivo": "01_mapa_base.gpkg",
+   "capa": "poligono_dt",
+   "en_excel": false,
+   "categoria_excel": null,
+   "geometria_excel": null,
+   "objetos": 1,
+   "crs": "EPSG:4326",
+   "tipos_geometria": {
+    "MultiPolygon": 1
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.29999,
+    25.64072,
+    -100.26898,
+    25.6626
+   ],
+   "objetos_en_distritotec": 1,
+   "area_m2_mediana": 4496828.0,
+   "tamano_mb_aprox": 0.0,
+   "campos": {
+    "id": {
+     "tipo": "float64",
+     "nulos_pct": 100.0
+    },
+    "AREA": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 4498572.463,
+     "mediana": 4498572.463,
+     "max": 4498572.463,
+     "distintos": 1,
+     "enteros": false,
+     "valores": {
+      "4498572.463": 1
+     }
+    }
+   }
+  },
+  {
+   "archivo": "01_mapa_base.gpkg",
+   "capa": "Ríos",
+   "en_excel": false,
+   "categoria_excel": null,
+   "geometria_excel": null,
+   "objetos": 1383,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiLineString": 1383
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.87722,
+    25.24012,
+    -99.85818,
+    26.10377
+   ],
+   "objetos_en_distritotec": 2,
+   "longitud_total_km": 1922.98,
+   "tamano_mb_aprox": 1.99,
+   "campos": {
+    "osm_id": {
+     "tipo": "object",
+     "nulos_pct": 0.1,
+     "distintos": 1382,
+     "mas_comunes": {
+      "1022040601": 1,
+      "31007751": 1,
+      "92158484": 1,
+      "92158508": 1,
+      "98234181": 1,
+      "98234185": 1,
+      "1010360576": 1,
+      "994259472": 1
+     },
+     "ejemplos": [
+      "817425368",
+      "820009940",
+      "830012451"
+     ],
+     "parece_numero": true
+    },
+    "code": {
+     "tipo": "float64",
+     "nulos_pct": 0.1,
+     "min": 8101.0,
+     "mediana": 8102.0,
+     "max": 8104.0,
+     "distintos": 4,
+     "enteros": true,
+     "valores": {
+      "8101.0": 93,
+      "8102.0": 832,
+      "8103.0": 323,
+      "8104.0": 134
+     }
+    },
+    "fclass": {
+     "tipo": "object",
+     "nulos_pct": 0.1,
+     "distintos": 4,
+     "valores": {
+      "stream": 832,
+      "canal": 323,
+      "drain": 134,
+      "river": 93
+     }
+    },
+    "width": {
+     "tipo": "float64",
+     "nulos_pct": 0.1,
+     "min": 0.0,
+     "mediana": 0.0,
+     "max": 200.0,
+     "distintos": 15,
+     "enteros": true,
+     "valores": {
+      "0.0": 1289,
+      "1.0": 16,
+      "2.0": 16,
+      "3.0": 6,
+      "4.0": 10,
+      "5.0": 9,
+      "6.0": 6,
+      "7.0": 2,
+      "8.0": 2,
+      "9.0": 3,
+      "10.0": 14,
+      "15.0": 2,
+      "20.0": 5,
+      "170.0": 1,
+      "200.0": 1
+     }
+    },
+    "name": {
+     "tipo": "object",
+     "nulos_pct": 78.3,
+     "distintos": 108,
+     "mas_comunes": {
+      "Arroyo": 21,
+      "Arroyo las Lajitas del Durazno": 21,
+      "Arroyo San Miguel": 18,
+      "Arroyo Lomas La Espía": 16,
+      "Arroyo La Carbonera": 11,
+      "Arroyo El Piojo": 9,
+      "Arroyo Topo Chico": 9,
+      "Arroyo Talaverna": 8
+     },
+     "ejemplos": [
+      "Arroyo San Miguel",
+      "Arroyo Chupadero",
+      "Arroyo San Miguel"
+     ]
+    }
+   }
+  },
+  {
+   "archivo": "02_zonificacion.gpkg",
+   "capa": "ALT_MAX",
+   "en_excel": true,
+   "categoria_excel": "02",
+   "geometria_excel": "poligono",
+   "objetos": 5656,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiPolygon": 5656
+   },
+   "vacias": 2,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.29987,
+    25.64072,
+    -100.26898,
+    25.66253
+   ],
+   "objetos_en_distritotec": 5653,
+   "area_m2_mediana": 220.1,
+   "tamano_mb_aprox": 8.93,
+   "campos": {
+    "LAYER": {
+     "tipo": "object",
+     "nulos_pct": 0.9,
+     "distintos": 1,
+     "valores": {
+      "Unknown Area Type": 5603
+     }
+    },
+    "AREA": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 220.07375,
+     "max": 168891.82517,
+     "distintos": 5640,
+     "enteros": false
+    },
+    "PERIMETER": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 64.75191,
+     "max": 1647.86442,
+     "distintos": 5633,
+     "enteros": false
+    },
+    "COLONIA": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 32,
+     "mas_comunes": {
+      "PRIMAVERA PORCIÓN DISTRITO TEC": 778,
+      "ROMA": 655,
+      "FRACCIONAMIENTO FLORIDA": 506,
+      "TECNOLÓGICO": 471,
+      "ALTAVISTA": 430,
+      "FRACCIONAMIENTO ESTADIO": 429,
+      "RESIDENCIAL FLORIDA": 356,
+      "MÉXICO": 322
+     },
+     "ejemplos": [
+      "TECNOLÓGICO",
+      "FRACCIONAMIENTO FLORIDA",
+      "ROMA"
+     ]
+    },
+    "D_TENENCIA": {
+     "tipo": "object",
+     "nulos_pct": 29.7,
+     "distintos": 5,
+     "valores": {
+      "Propiedad Privada": 3937,
+      "Asentamiento irregular": 20,
+      "Gobierno Municipal": 11,
+      "Gobierno Federal": 8,
+      "Gobierno Estatal": 2
+     }
+    },
+    "CLAVE_LOTE": {
+     "tipo": "object",
+     "nulos_pct": 1.0,
+     "distintos": 5527,
+     "mas_comunes": {
+      "7015": 22,
+      "7031159001": 5,
+      "7031075032": 4,
+      "7031095008": 3,
+      "7015001006": 3,
+      "7031196006": 3,
+      "7031223002": 3,
+      "7043077001": 3
+     },
+     "ejemplos": [
+      "7015066003",
+      "7015579031",
+      "7015481022"
+     ],
+     "parece_numero": true
+    },
+    "USOS_ALUMT": {
+     "tipo": "object",
+     "nulos_pct": 0.9,
+     "distintos": 18,
+     "valores": {
+      "Residencial unifamiliar": 3308,
+      "nada": 592,
+      "Comercio": 372,
+      "Residencial unifamiliar con unidades en renta": 352,
+      "Residencial multifamiliar": 332,
+      "Vacíos urbanos": 149,
+      "Usos mixtos": 133,
+      "Servicios": 100,
+      "Residencial estudiantil": 49,
+      "Estacionamiento": 48,
+      "En construcción": 37,
+      "Parques y áreas verdes": 35,
+      "Educación": 30,
+      "Industria": 25,
+      "Instalaciones religiosas": 17,
+      "Salud": 16,
+      "Instalaciones deportivas": 9,
+      "Instalaciones culturales": 2
+     }
+    },
+    "CALLE": {
+     "tipo": "object",
+     "nulos_pct": 1.3,
+     "distintos": 191,
+     "mas_comunes": {
+      "Junco de la Vega": 139,
+      "Eugenio Garza Sada": 122,
+      "Marsella": 120,
+      "José Alvarado": 116,
+      "Playa Punta del Este": 88,
+      "Pirineos": 87,
+      "Helechos": 86,
+      "Río Pánuco": 86
+     },
+     "ejemplos": [
+      "Berel",
+      "Ignacio Mora Villamil",
+      "Físicos"
+     ]
+    },
+    "USO_SUELO": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 10,
+     "valores": {
+      "Uso mixto": 1582,
+      "Aumento de Densidad de Baja Intensidad": 1317,
+      "Habitacional unifamiliar": 1150,
+      "Habitacional multifamiliar": 703,
+      "Multifamiliar de Baja Densidad": 524,
+      "Comercio y servicios": 228,
+      "Áreas verdes": 90,
+      "Educativo": 55,
+      "Equipamiento": 4,
+      "Espacio abierto": 1
+     }
+    },
+    "DESCR": {
+     "tipo": "object",
+     "nulos_pct": 0.9,
+     "distintos": 284,
+     "mas_comunes": {
+      "N/A": 4761,
+      "-": 181,
+      "Locales comerciales": 47,
+      "Estética": 42,
+      "Tienda de abarrotes": 26,
+      "Restaurante": 25,
+      "Taller automotriz": 21,
+      "Restaurant": 20
+     },
+     "ejemplos": [
+      "N/A",
+      "N/A",
+      "N/A"
+     ]
+    },
+    "NOMBRE": {
+     "tipo": "object",
+     "nulos_pct": 1.0,
+     "distintos": 38,
+     "mas_comunes": {
+      "N/A": 5197,
+      "-": 307,
+      "Instituto Tecnológico y de Estudios Superiores de Monterrey": 26,
+      "Torres Tec": 7,
+      "Plaza 8": 6,
+      "Nuevo Sur": 4,
+      "Cinépolis": 4,
+      "Alce": 3
+     },
+     "ejemplos": [
+      "N/A",
+      "N/A",
+      "N/A"
+     ]
+    },
+    "NOM_LOCAL": {
+     "tipo": "object",
+     "nulos_pct": 1.0,
+     "distintos": 452,
+     "mas_comunes": {
+      "N/A": 4753,
+      "-": 315,
+      "Grupo Financiero Banorte": 14,
+      "OXXO": 12,
+      "Seven Eleven": 8,
+      "Milenio": 6,
+      "Clínica Roma": 5,
+      "Cinemex": 4
+     },
+     "ejemplos": [
+      "N/A",
+      "La Michoacana",
+      "N/A"
+     ]
+    },
+    "NUM_EXT": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 0.0,
+     "max": 3544.0,
+     "distintos": 39,
+     "enteros": true
+    },
+    "A_ESTUDIO": {
+     "tipo": "object",
+     "nulos_pct": 0.9,
+     "distintos": 1,
+     "valores": {
+      "SI": 5607
+     }
+    },
+    "USO_GRAL": {
+     "tipo": "object",
+     "nulos_pct": 0.1,
+     "distintos": 11,
+     "valores": {
+      "Vivienda": 4733,
+      "Servicios": 265,
+      "Baldío": 178,
+      "Comercio": 149,
+      "Equipamiento": 90,
+      "Usos mixtos": 62,
+      "Estacionamiento": 61,
+      "Bodegas": 54,
+      "Áreas verdes": 29,
+      "En construcción": 22,
+      "Industria": 10
+     }
+    },
+    "US_EST_DEF": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 9,
+     "valores": {
+      "Habitacional unifamiliar": 3234,
+      "Habitacional multifamiliar": 1080,
+      "Bajo impacto": 672,
+      "Alto impacto": 235,
+      "Subcentro urbano": 200,
+      "Habitacional mixto medio": 173,
+      "Equipamientos y servicios": 30,
+      "Espacios abiertos": 29,
+      "Corredor De Bajo Impacto": 1
+     }
+    },
+    "DENSIDAD": {
+     "tipo": "object",
+     "nulos_pct": 64.2,
+     "distintos": 4,
+     "valores": {
+      "D5": 1548,
+      "D7": 274,
+      "D12": 121,
+      "D9": 84
+     }
+    },
+    "ZONIF_PDUM": {
+     "tipo": "object",
+     "nulos_pct": 0.1,
+     "distintos": 11,
+     "valores": {
+      "Habitacional multifamiliar": 2682,
+      "Habitacional unifamiliar": 1177,
+      "Bajo impacto": 606,
+      "Subcentro urbano": 270,
+      "Mediano impacto": 255,
+      "Habitacional mixto intenso": 230,
+      "Habitacional mixto ligero": 150,
+      "Alto impacto": 147,
+      "Zona industrial y de transicion": 62,
+      "Equipamientos y servicios": 44,
+      "Espacios abiertos": 30
+     }
+    },
+    "ID_POL": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 17.0,
+     "max": 34.0,
+     "distintos": 35,
+     "enteros": true
+    },
+    "USO_DESAGR": {
+     "tipo": "object",
+     "nulos_pct": 0.1,
+     "distintos": 26,
+     "mas_comunes": {
+      "Residencia unifamiliar": 3487,
+      "Residencia con unidades en renta": 729,
+      "Residencia multifamiliar": 269,
+      "Servicios": 234,
+      "Comercio": 163,
+      "Residencia con servicios": 142,
+      "Vacío urbano": 134,
+      "Residencia con comercio": 111
+     },
+     "ejemplos": [
+      "Comercio",
+      "Residencia unifamiliar",
+      "Residencia unifamiliar"
+     ]
+    },
+    "POL_ORD": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 5,
+     "valores": {
+      "Conservación": 3216,
+      "Mejoramiento Tipo A": 1089,
+      "Mejoramiento Tipo C": 700,
+      "Consolidación": 442,
+      "Mejoramiento Tipo B": 208
+     }
+    },
+    "ALTURA": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 5,
+     "valores": {
+      "3 pisos": 3008,
+      "5 pisos": 1445,
+      "7 pisos": 676,
+      "10 pisos": 290,
+      "25 pisos": 235
+     }
+    },
+    "CORREDOR_D": {
+     "tipo": "float64",
+     "nulos_pct": 87.9,
+     "min": 0.0,
+     "mediana": 0.0,
+     "max": 0.0,
+     "distintos": 1,
+     "enteros": true,
+     "valores": {
+      "0.0": 683
+     }
+    },
+    "CORR_BAJO_": {
+     "tipo": "float64",
+     "nulos_pct": 87.9,
+     "min": 0.0,
+     "mediana": 0.0,
+     "max": 0.0,
+     "distintos": 1,
+     "enteros": true,
+     "valores": {
+      "0.0": 683
+     }
+    },
+    "CORR_BAJO1": {
+     "tipo": "object",
+     "nulos_pct": 87.9,
+     "distintos": 11,
+     "valores": {
+      "JUNCO DE LA VEGA": 106,
+      "RÍO PÁNUCO": 91,
+      "LUIS ELIZONDO": 89,
+      "RICARDO COVARRUBIAS": 87,
+      "JOSÉ ALVARADO": 78,
+      "AV. DEL ESTADO": 59,
+      "PARICUTÍN": 45,
+      "PALESTINA": 39,
+      "DOVER": 35,
+      "RÍO AGUANAVAL": 31,
+      "2 DE ABRIL": 22
+     }
+    },
+    "ZonifSec": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 7,
+     "valores": {
+      "Habitacional unifamiliar": 3185,
+      "Mejoramiento Tipo A": 1082,
+      "Mejoramiento Tipo C": 689,
+      "Consolidación": 441,
+      "Mejoramiento Tipo B": 207,
+      "Espacios abiertos": 31,
+      "Equipamientos y servicios": 20
+     }
+    }
+   }
+  },
+  {
+   "archivo": "02_zonificacion.gpkg",
+   "capa": "DENS_CONS",
+   "en_excel": true,
+   "categoria_excel": "02",
+   "geometria_excel": "poligono",
+   "objetos": 6,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiPolygon": 6
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.2996,
+    25.64066,
+    -100.27528,
+    25.66202
+   ],
+   "objetos_en_distritotec": 6,
+   "area_m2_mediana": 212279.3,
+   "tamano_mb_aprox": 0.02,
+   "campos": {
+    "id": {
+     "tipo": "int64",
+     "nulos_pct": 0.0,
+     "min": 1.0,
+     "mediana": 3.5,
+     "max": 6.0,
+     "distintos": 6,
+     "enteros": true,
+     "valores": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1
+     }
+    },
+    "Densidad": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "D3": 6
+     }
+    }
+   }
+  },
+  {
+   "archivo": "02_zonificacion.gpkg",
+   "capa": "VIA_ESTRATEGIA",
+   "en_excel": true,
+   "categoria_excel": "02",
+   "geometria_excel": "linea",
+   "objetos": 38,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiLineString": 38
+   },
+   "vacias": 0,
+   "invalidas": 3,
+   "con_z": false,
+   "bbox_4326": [
+    -Infinity,
+    -Infinity,
+    Infinity,
+    Infinity
+   ],
+   "objetos_en_distritotec": 35,
+   "longitud_total_km": 26.21,
+   "tamano_mb_aprox": 0.05,
+   "campos": {
+    "Id": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 0.0,
+     "max": 0.0,
+     "distintos": 1,
+     "enteros": true,
+     "valores": {
+      "0": 38
+     }
+    },
+    "NOM_VIAL": {
+     "tipo": "object",
+     "nulos_pct": 57.9,
+     "distintos": 14,
+     "valores": {
+      "JUNCO DE LA VEGA": 3,
+      "RÍO PÁNUCO": 1,
+      "PALESTINA": 1,
+      "PIRINEOS": 1,
+      "AV. DEL ESTADO": 1,
+      "2 DE ABRIL": 1,
+      "LUIS ELIZONDO": 1,
+      "EUGENIO GARZA SADA": 1,
+      "JOSÉ ALVARADO": 1,
+      "JESÚS CANTÚ LEAL": 1,
+      "REVOLUCIÓN": 1,
+      "CLAVELES": 1,
+      "FERNANDO GARCÍA ROEL": 1,
+      "RICARDO COVARRUBIAS": 1
+     }
+    },
+    "ESTRATEGIA": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 6,
+     "valores": {
+      "Solución peatonal": 13,
+      "Calle completa": 10,
+      "Calle de trafico calmado": 7,
+      "Solución vial - peatonal": 4,
+      "Avenida principal": 2,
+      "Ampliación de puente": 2
+     }
+    },
+    "LONG": {
+     "tipo": "float64",
+     "nulos_pct": 7.9,
+     "min": 0.0,
+     "mediana": 0.56663756048,
+     "max": 2.90687410765,
+     "distintos": 34,
+     "enteros": false
+    }
+   }
+  },
+  {
+   "archivo": "03_POB_VIV.gpkg",
+   "capa": "MZA_CENSO_2020_POB_VIV_POLIGONO_DT",
+   "en_excel": false,
+   "categoria_excel": null,
+   "geometria_excel": null,
+   "objetos": 300,
+   "crs": "PROJCS[\"MEXICO_ITRF_2008_LCC\",GEOGCS[\"ITRF2008\",DATUM[\"International_Terrestrial_Reference_Frame_2008\",SPHEROID[\"GRS 1980\",6378137,298.257222101],AUTHORITY[\"EPSG\",\"1061\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433],AUTHORITY[\"EPSG\",\"8999\"]],PROJECTION[\"Lambert_Conformal_Conic_2SP\"],PARAMETER[\"latitude_of_origin\",12],PARAMETER[\"central_meridian\",-102],PARAMETER[\"standard_parallel_1\",17.5],PARAMETER[\"standard_parallel_2\",29.5],PARAMETER[\"false_easting\",2500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+   "tipos_geometria": {
+    "MultiPolygon": 300
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.29993,
+    25.64071,
+    -100.269,
+    25.66257
+   ],
+   "objetos_en_distritotec": 300,
+   "area_m2_mediana": 6316.9,
+   "tamano_mb_aprox": 0.82,
+   "campos": {
+    "CVEGEO": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 300,
+     "mas_comunes": {
+      "190390001192A019": 1,
+      "190390001178A032": 1,
+      "1903900012082042": 1,
+      "1903900012006009": 1,
+      "1903900012025018": 1,
+      "1903900012025006": 1,
+      "1903900014661015": 1,
+      "190390001445A008": 1
+     },
+     "ejemplos": [
+      "1903900011934010",
+      "1903900011934038",
+      "1903900014661004"
+     ]
+    },
+    "CVE_ENT": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "19": 300
+     },
+     "parece_numero": true
+    },
+    "NOM_ENT": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "Nuevo León": 300
+     }
+    },
+    "CVE_MUN": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "039": 300
+     },
+     "parece_numero": true
+    },
+    "NOM_MUN": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "Monterrey": 300
+     }
+    },
+    "CVE_LOC": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "0001": 300
+     },
+     "parece_numero": true
+    },
+    "NOM_LOC": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "Monterrey": 300
+     }
+    },
+    "CVE_AGEB": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 14,
+     "valores": {
+      "2025": 56,
+      "4661": 44,
+      "2097": 32,
+      "1934": 31,
+      "2006": 30,
+      "210A": 30,
+      "2082": 29,
+      "192A": 22,
+      "445A": 13,
+      "2010": 9,
+      "178A": 1,
+      "4731": 1,
+      "1760": 1,
+      "1915": 1
+     }
+    },
+    "CVE_MZA": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 68,
+     "mas_comunes": {
+      "002": 10,
+      "005": 10,
+      "006": 10,
+      "009": 9,
+      "007": 9,
+      "003": 9,
+      "011": 9,
+      "008": 9
+     },
+     "ejemplos": [
+      "010",
+      "038",
+      "004"
+     ],
+     "parece_numero": true
+    },
+    "AMBITO": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "Urbana": 300
+     }
+    },
+    "TIPOMZA": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": 1.0,
+     "mediana": 4.0,
+     "max": 4.0,
+     "distintos": 3,
+     "enteros": true,
+     "valores": {
+      "1": 1,
+      "3": 20,
+      "4": 279
+     }
+    },
+    "POBTOT": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 148,
+     "mas_comunes": {
+      "0": 40,
+      "52": 7,
+      "42": 5,
+      "46": 5,
+      "29": 4,
+      "62": 4,
+      "86": 4,
+      "56": 4
+     },
+     "ejemplos": [
+      "4",
+      "64",
+      "56"
+     ],
+     "parece_numero": true
+    },
+    "POBFEM": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 99,
+     "mas_comunes": {
+      "0": 40,
+      "24": 8,
+      "25": 8,
+      "35": 7,
+      "27": 7,
+      "17": 7,
+      "22": 7,
+      "40": 6
+     },
+     "ejemplos": [
+      "3",
+      "32",
+      "24"
+     ],
+     "parece_numero": true
+    },
+    "PPOBFEM": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 202,
+     "mas_comunes": {
+      "0.00": 40,
+      "50": 14,
+      "55.56": 7,
+      "*": 5,
+      "47.37": 4,
+      "47.83": 3,
+      "46.15": 3,
+      "44.44": 3
+     },
+     "ejemplos": [
+      "75",
+      "50",
+      "42.86"
+     ],
+     "parece_numero": true
+    },
+    "POBMAS": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 102,
+     "mas_comunes": {
+      "0": 40,
+      "20": 12,
+      "19": 10,
+      "30": 8,
+      "24": 7,
+      "22": 7,
+      "53": 7,
+      "*": 6
+     },
+     "ejemplos": [
+      "*",
+      "32",
+      "32"
+     ],
+     "parece_numero": true
+    },
+    "PPOMAS": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 202,
+     "mas_comunes": {
+      "0.00": 40,
+      "50": 14,
+      "44.44": 7,
+      "*": 5,
+      "52.63": 4,
+      "52.17": 3,
+      "53.85": 3,
+      "55.56": 3
+     },
+     "ejemplos": [
+      "25",
+      "50",
+      "57.14"
+     ],
+     "parece_numero": true
+    },
+    "POB0_14": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 29,
+     "mas_comunes": {
+      "0": 58,
+      "*": 45,
+      "5": 27,
+      "6": 20,
+      "4": 18,
+      "3": 17,
+      "9": 13,
+      "7": 13
+     },
+     "ejemplos": [
+      "0",
+      "8",
+      "5"
+     ]
+    },
+    "POB0_14_P": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 173,
+     "mas_comunes": {
+      "0.00": 58,
+      "*": 12,
+      "9.09": 5,
+      "11.11": 5,
+      "10": 5,
+      "7.41": 4,
+      "7.14": 4,
+      "11.9": 3
+     },
+     "ejemplos": [
+      "0.00",
+      "12.5",
+      "8.93"
+     ],
+     "parece_numero": true
+    },
+    "P15A29A": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 76,
+     "mas_comunes": {
+      "0": 42,
+      "*": 14,
+      "16": 11,
+      "11": 10,
+      "19": 10,
+      "15": 9,
+      "17": 9,
+      "8": 9
+     },
+     "ejemplos": [
+      "*",
+      "19",
+      "23"
+     ],
+     "parece_numero": true
+    },
+    "P15A29A_P": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 215,
+     "mas_comunes": {
+      "0": 42,
+      "25": 5,
+      "*": 5,
+      "37.5": 4,
+      "22.22": 4,
+      "33.33": 4,
+      "16.67": 4,
+      "18.18": 3
+     },
+     "ejemplos": [
+      "50",
+      "29.69",
+      "41.07"
+     ],
+     "parece_numero": true
+    },
+    "P30A59A": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 75,
+     "mas_comunes": {
+      "0": 42,
+      "19": 12,
+      "14": 11,
+      "20": 11,
+      "21": 9,
+      "16": 9,
+      "23": 8,
+      "*": 8
+     },
+     "ejemplos": [
+      "0",
+      "22",
+      "18"
+     ],
+     "parece_numero": true
+    },
+    "P30A59A_P": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 209,
+     "mas_comunes": {
+      "0.00": 42,
+      "33.33": 8,
+      "*": 5,
+      "50": 4,
+      "41.18": 3,
+      "46.67": 3,
+      "36.36": 3,
+      "40": 3
+     },
+     "ejemplos": [
+      "0.00",
+      "34.38",
+      "32.14"
+     ],
+     "parece_numero": true
+    },
+    "P_60YMAS": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 61,
+     "mas_comunes": {
+      "0": 42,
+      "*": 15,
+      "6": 11,
+      "7": 11,
+      "11": 10,
+      "9": 10,
+      "13": 10,
+      "20": 9
+     },
+     "ejemplos": [
+      "*",
+      "15",
+      "10"
+     ]
+    },
+    "P_60YMAS_P": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 218,
+     "mas_comunes": {
+      "0.00": 42,
+      "*": 6,
+      "23.08": 5,
+      "20": 3,
+      "28.57": 3,
+      "26.67": 3,
+      "16.67": 3,
+      "33.33": 3
+     },
+     "ejemplos": [
+      "50",
+      "23.44",
+      "17.86"
+     ],
+     "parece_numero": true
+    },
+    "P_CD_T": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 24,
+     "valores": {
+      "*": 83,
+      "0": 68,
+      "3": 29,
+      "4": 28,
+      "5": 26,
+      "6": 14,
+      "7": 9,
+      "9": 7,
+      "8": 7,
+      "11": 6,
+      "10": 4,
+      "12": 3,
+      "14": 3,
+      "16": 2,
+      "17": 2,
+      "28": 1,
+      "26": 1,
+      "25": 1,
+      "21": 1,
+      "15": 1,
+      "19": 1,
+      "13": 1,
+      "75": 1,
+      "30": 1
+     }
+    },
+    "P_CD_P": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 157,
+     "mas_comunes": {
+      "0.00": 68,
+      "*": 26,
+      "8.33": 4,
+      "4.88": 4,
+      "4": 3,
+      "6.52": 3,
+      "4.84": 3,
+      "3.53": 3
+     },
+     "ejemplos": [
+      "0.00",
+      "0.00",
+      "5.36"
+     ]
+    },
+    "GRAPROES": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 191,
+     "mas_comunes": {
+      "0.00": 40,
+      "*": 5,
+      "14.42": 3,
+      "14.98": 3,
+      "14.85": 3,
+      "15.4": 3,
+      "13.46": 3,
+      "15.6": 3
+     },
+     "ejemplos": [
+      "13.75",
+      "13.27",
+      "11.78"
+     ],
+     "parece_numero": true
+    },
+    "GRAPROES_F": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 195,
+     "mas_comunes": {
+      "0.00": 40,
+      "14": 5,
+      "*": 5,
+      "15": 4,
+      "14.82": 4,
+      "13.63": 3,
+      "13.5": 3,
+      "13.92": 3
+     },
+     "ejemplos": [
+      "14.67",
+      "12.96",
+      "12.68"
+     ],
+     "parece_numero": true
+    },
+    "GRAPROES_M": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 189,
+     "mas_comunes": {
+      "0.00": 40,
+      "15.44": 5,
+      "*": 5,
+      "14.95": 4,
+      "14.58": 4,
+      "14.88": 3,
+      "15.02": 3,
+      "14.32": 3
+     },
+     "ejemplos": [
+      "11",
+      "13.53",
+      "11.1"
+     ],
+     "parece_numero": true
+    },
+    "VIVTOT": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 90,
+     "mas_comunes": {
+      "0": 40,
+      "21": 13,
+      "24": 11,
+      "19": 9,
+      "18": 9,
+      "31": 9,
+      "16": 8,
+      "15": 7
+     },
+     "ejemplos": [
+      "4",
+      "19",
+      "26"
+     ],
+     "parece_numero": true
+    },
+    "VIVPAR": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 89,
+     "mas_comunes": {
+      "0": 40,
+      "21": 12,
+      "24": 11,
+      "15": 8,
+      "31": 8,
+      "19": 8,
+      "18": 8,
+      "16": 7
+     },
+     "ejemplos": [
+      "4",
+      "19",
+      "26"
+     ],
+     "parece_numero": true
+    },
+    "VIVPAR_P": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 18,
+     "valores": {
+      "100": 239,
+      "0": 40,
+      "*": 5,
+      "94.44": 2,
+      "96.77": 1,
+      "95.24": 1,
+      "94.74": 1,
+      "99.52": 1,
+      "97.06": 1,
+      "98.51": 1,
+      "97.62": 1,
+      "93.75": 1,
+      "98": 1,
+      "99.24": 1,
+      "88.89": 1,
+      "97.3": 1,
+      "98.8": 1,
+      "98.33": 1
+     },
+     "parece_numero": true
+    },
+    "TVIPAHAB": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 84,
+     "mas_comunes": {
+      "0": 40,
+      "16": 11,
+      "18": 11,
+      "23": 10,
+      "17": 9,
+      "24": 9,
+      "27": 8,
+      "31": 8
+     },
+     "ejemplos": [
+      "3",
+      "18",
+      "24"
+     ],
+     "parece_numero": true
+    },
+    "TVIPAHAB_P": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 130,
+     "mas_comunes": {
+      "100": 56,
+      "0.00": 40,
+      "75": 8,
+      "93.33": 8,
+      "85.71": 6,
+      "92.86": 6,
+      "*": 5,
+      "94.12": 5
+     },
+     "ejemplos": [
+      "75",
+      "94.74",
+      "92.31"
+     ],
+     "parece_numero": true
+    },
+    "VIVNOHAB": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 23,
+     "valores": {
+      "*": 103,
+      "0": 96,
+      "3": 32,
+      "4": 13,
+      "5": 10,
+      "7": 9,
+      "9": 7,
+      "12": 4,
+      "6": 4,
+      "8": 3,
+      "11": 3,
+      "21": 3,
+      "10": 2,
+      "15": 2,
+      "22": 1,
+      "66": 1,
+      "33": 1,
+      "26": 1,
+      "28": 1,
+      "18": 1,
+      "35": 1,
+      "13": 1,
+      "23": 1
+     }
+    },
+    "VIVNOHAB_P": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 125,
+     "mas_comunes": {
+      "0.00": 96,
+      "*": 10,
+      "25": 8,
+      "6.67": 8,
+      "14.29": 6,
+      "7.14": 6,
+      "5.88": 5,
+      "5.26": 5
+     },
+     "ejemplos": [
+      "25",
+      "5.26",
+      "7.69"
+     ],
+     "parece_numero": true
+    },
+    "PROM_OCUP": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 137,
+     "mas_comunes": {
+      "0.00": 40,
+      "3": 8,
+      "2.5": 8,
+      "2.53": 6,
+      "*": 5,
+      "2.63": 5,
+      "2.81": 5,
+      "2": 5
+     },
+     "ejemplos": [
+      "1.33",
+      "3.56",
+      "2.33"
+     ],
+     "parece_numero": true
+    },
+    "PRO_OCUP_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 59,
+     "mas_comunes": {
+      "0.00": 40,
+      "0.61": 15,
+      "0.59": 14,
+      "0.52": 13,
+      "0.57": 12,
+      "0.58": 11,
+      "0.6": 11,
+      "0.51": 10
+     },
+     "ejemplos": [
+      "0.57",
+      "0.7",
+      "0.65"
+     ],
+     "parece_numero": true
+    },
+    "V3MASOCU": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "0": 275,
+      "*": 23,
+      "5": 1,
+      "3": 1
+     }
+    },
+    "V3MASOCU_P": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 16,
+     "valores": {
+      "0.00": 275,
+      "*": 10,
+      "8.33": 2,
+      "5.26": 1,
+      "2.67": 1,
+      "3.08": 1,
+      "0.81": 1,
+      "2.33": 1,
+      "2.86": 1,
+      "2.44": 1,
+      "0.65": 1,
+      "6.67": 1,
+      "0.55": 1,
+      "0.93": 1,
+      "0.27": 1,
+      "0.46": 1
+     },
+     "parece_numero": true
+    },
+    "VPH_PIDT": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 86,
+     "mas_comunes": {
+      "0": 40,
+      "16": 12,
+      "18": 11,
+      "23": 10,
+      "24": 9,
+      "17": 8,
+      "27": 8,
+      "31": 7
+     },
+     "ejemplos": [
+      "3",
+      "18",
+      "24"
+     ],
+     "parece_numero": true
+    },
+    "VPH_PIDT_P": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 18,
+     "valores": {
+      "100": 239,
+      "0.00": 40,
+      "*": 5,
+      "98.78": 2,
+      "99.47": 1,
+      "90": 1,
+      "88.89": 1,
+      "93.33": 1,
+      "92.86": 1,
+      "99.53": 1,
+      "98.11": 1,
+      "96.08": 1,
+      "97.22": 1,
+      "96.77": 1,
+      "97.56": 1,
+      "94.12": 1,
+      "99.87": 1,
+      "99.79": 1
+     },
+     "parece_numero": true
+    },
+    "VPH_C_EL": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 85,
+     "mas_comunes": {
+      "0": 40,
+      "16": 11,
+      "18": 11,
+      "23": 10,
+      "24": 9,
+      "17": 9,
+      "31": 8,
+      "27": 8
+     },
+     "ejemplos": [
+      "3",
+      "18",
+      "24"
+     ],
+     "parece_numero": true
+    },
+    "VPH_C_EL_P": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "100": 255,
+      "0.00": 40,
+      "*": 5
+     },
+     "parece_numero": true
+    },
+    "VPH_EXSA": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 85,
+     "mas_comunes": {
+      "0": 40,
+      "16": 11,
+      "18": 11,
+      "23": 10,
+      "24": 9,
+      "17": 9,
+      "31": 8,
+      "27": 8
+     },
+     "ejemplos": [
+      "3",
+      "18",
+      "24"
+     ],
+     "parece_numero": true
+    },
+    "VPH_EXSA_P": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 5,
+     "valores": {
+      "100": 253,
+      "0.00": 40,
+      "*": 5,
+      "98.41": 1,
+      "99.6": 1
+     },
+     "parece_numero": true
+    },
+    "VPH_DREN": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 85,
+     "mas_comunes": {
+      "0": 40,
+      "16": 11,
+      "18": 11,
+      "23": 10,
+      "24": 9,
+      "17": 9,
+      "31": 8,
+      "27": 8
+     },
+     "ejemplos": [
+      "3",
+      "18",
+      "24"
+     ],
+     "parece_numero": true
+    },
+    "VPH_DREN_P": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "100": 254,
+      "0.00": 40,
+      "*": 5,
+      "97.56": 1
+     },
+     "parece_numero": true
+    },
+    "RECUCALL_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "1": 279,
+      "7": 13,
+      "2": 8
+     },
+     "parece_numero": true
+    },
+    "RAMPAS_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "3": 232,
+      "2": 50,
+      "7": 13,
+      "1": 5
+     },
+     "parece_numero": true
+    },
+    "PASOPEAT_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "3": 135,
+      "2": 106,
+      "1": 46,
+      "7": 13
+     },
+     "parece_numero": true
+    },
+    "BANQUETA_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "1": 244,
+      "2": 42,
+      "7": 13,
+      "3": 1
+     },
+     "parece_numero": true
+    },
+    "GUARNICI_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "1": 242,
+      "2": 42,
+      "7": 13,
+      "3": 3
+     },
+     "parece_numero": true
+    },
+    "CICLOVIA_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "3": 286,
+      "7": 13,
+      "2": 1
+     },
+     "parece_numero": true
+    },
+    "CICLOCAR_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "3": 272,
+      "2": 15,
+      "7": 13
+     },
+     "parece_numero": true
+    },
+    "ALUMPUB_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "2": 225,
+      "1": 42,
+      "3": 20,
+      "7": 13
+     },
+     "parece_numero": true
+    },
+    "LETRERO_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "2": 194,
+      "3": 60,
+      "1": 33,
+      "7": 13
+     },
+     "parece_numero": true
+    },
+    "TELPUB_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "3": 255,
+      "2": 32,
+      "7": 13
+     },
+     "parece_numero": true
+    },
+    "ARBOLES_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "2": 150,
+      "1": 126,
+      "7": 13,
+      "3": 11
+     },
+     "parece_numero": true
+    },
+    "SEMAPEAT_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "3": 259,
+      "2": 27,
+      "7": 13,
+      "1": 1
+     },
+     "parece_numero": true
+    },
+    "SEMAAUDI_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "3": 285,
+      "7": 13,
+      "2": 2
+     },
+     "parece_numero": true
+    },
+    "PARATRAN_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "3": 257,
+      "2": 30,
+      "7": 13
+     },
+     "parece_numero": true
+    },
+    "ESTABICI_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "3": 281,
+      "7": 13,
+      "2": 6
+     },
+     "parece_numero": true
+    },
+    "DRENAJEP_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "3": 266,
+      "2": 19,
+      "7": 13,
+      "1": 2
+     },
+     "parece_numero": true
+    },
+    "TRANSCOL_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "3": 193,
+      "2": 93,
+      "7": 13,
+      "1": 1
+     },
+     "parece_numero": true
+    },
+    "ACESOPER_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "3": 273,
+      "7": 13,
+      "2": 11,
+      "1": 3
+     },
+     "parece_numero": true
+    },
+    "ACESOAUT_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "3": 265,
+      "2": 19,
+      "7": 13,
+      "1": 3
+     },
+     "parece_numero": true
+    },
+    "PUESSEMI_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "3": 271,
+      "2": 15,
+      "7": 13,
+      "1": 1
+     },
+     "parece_numero": true
+    },
+    "PUESAMBU_C": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "3": 271,
+      "2": 16,
+      "7": 13
+     },
+     "parece_numero": true
+    },
+    "RECUCALL_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "Todas las vialidades": 279,
+      "Conjunto habitacional": 13,
+      "Alguna vialidad": 8
+     }
+    },
+    "RAMPAS_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "Ninguna vialidad": 232,
+      "Alguna vialidad": 50,
+      "Conjunto habitacional": 13,
+      "Todas las vialidades": 5
+     }
+    },
+    "PASOPEAT_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "Ninguna vialidad": 135,
+      "Alguna vialidad": 106,
+      "Todas las vialidades": 46,
+      "Conjunto habitacional": 13
+     }
+    },
+    "BANQUETA_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "Todas las vialidades": 244,
+      "Alguna vialidad": 42,
+      "Conjunto habitacional": 13,
+      "Ninguna vialidad": 1
+     }
+    },
+    "GUARNICI_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "Todas las vialidades": 242,
+      "Alguna vialidad": 42,
+      "Conjunto habitacional": 13,
+      "Ninguna vialidad": 3
+     }
+    },
+    "CICLOVIA_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "Ninguna vialidad": 286,
+      "Conjunto habitacional": 13,
+      "Alguna vialidad": 1
+     }
+    },
+    "CICLOCAR_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "Ninguna vialidad": 272,
+      "Alguna vialidad": 15,
+      "Conjunto habitacional": 13
+     }
+    },
+    "ALUMPUB_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "Alguna vialidad": 225,
+      "Todas las vialidades": 42,
+      "Ninguna vialidad": 20,
+      "Conjunto habitacional": 13
+     }
+    },
+    "LETRERO_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "Alguna vialidad": 194,
+      "Ninguna vialidad": 60,
+      "Todas las vialidades": 33,
+      "Conjunto habitacional": 13
+     }
+    },
+    "TELPUB_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "Ninguna vialidad": 255,
+      "Alguna vialidad": 32,
+      "Conjunto habitacional": 13
+     }
+    },
+    "ARBOLES_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "Alguna vialidad": 150,
+      "Todas las vialidades": 126,
+      "Conjunto habitacional": 13,
+      "Ninguna vialidad": 11
+     }
+    },
+    "SEMAPEAT_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "Ninguna vialidad": 259,
+      "Alguna vialidad": 27,
+      "Conjunto habitacional": 13,
+      "Todas las vialidades": 1
+     }
+    },
+    "SEMAAUDI_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "Ninguna vialidad": 285,
+      "Conjunto habitacional": 13,
+      "Alguna vialidad": 2
+     }
+    },
+    "PARATRAN_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "Ninguna vialidad": 257,
+      "Alguna vialidad": 30,
+      "Conjunto habitacional": 13
+     }
+    },
+    "ESTABICI_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "Ninguna vialidad": 281,
+      "Conjunto habitacional": 13,
+      "Alguna vialidad": 6
+     }
+    },
+    "DRENAJEP_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "Ninguna vialidad": 266,
+      "Alguna vialidad": 19,
+      "Conjunto habitacional": 13,
+      "Todas las vialidades": 2
+     }
+    },
+    "TRANSCOL_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "Ninguna vialidad": 193,
+      "Alguna vialidad": 93,
+      "Conjunto habitacional": 13,
+      "Todas las vialidades": 1
+     }
+    },
+    "ACESOPER_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "Restricción en ninguna vialidad": 273,
+      "Conjunto habitacional": 13,
+      "Restricción en alguna vialidad": 11,
+      "Restricción en todas las vialidade": 3
+     }
+    },
+    "ACESOAUT_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "Restricción en ninguna vialidad": 265,
+      "Restricción en alguna vialidad": 19,
+      "Conjunto habitacional": 13,
+      "Restricción en todas las vialidade": 3
+     }
+    },
+    "PUESSEMI_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "Ninguna vialidad": 271,
+      "Alguna vialidad": 15,
+      "Conjunto habitacional": 13,
+      "Todas las vialidades": 1
+     }
+    },
+    "PUESAMBU_D": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "Ninguna vialidad": 271,
+      "Alguna vialidad": 16,
+      "Conjunto habitacional": 13
+     }
+    },
+    "FECHA_POLI": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "2020": 300
+     },
+     "parece_numero": true
+    },
+    "FECHA_INF": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "2020": 300
+     },
+     "parece_numero": true
+    },
+    "FECHA_CEU": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "2020": 300
+     },
+     "parece_numero": true
+    }
+   }
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "CALLES_AMM",
+   "en_excel": true,
+   "categoria_excel": "04",
+   "geometria_excel": "linea",
+   "objetos": 170838,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiLineString": 170838
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.63874,
+    23.41553,
+    -99.16937,
+    27.25854
+   ],
+   "objetos_en_distritotec": 2821,
+   "longitud_total_km": 15194.8,
+   "tamano_mb_aprox": 68.28,
+   "campos": {
+    "LAYER": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "Unknown Line Type": 170838
+     }
+    },
+    "GEOGRAFICO": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "VIALIDAD": 170838
+     }
+    },
+    "DESTINO": {
+     "tipo": "object",
+     "nulos_pct": 17.5,
+     "distintos": 167,
+     "mas_comunes": {
+      "NO APLICA": 130107,
+      "N/A": 7879,
+      "SAN ROQUE": 155,
+      "CIUDAD DE ALLENDE": 135,
+      "MONTEMORELOS": 117,
+      "MONTERREY": 97,
+      "GARCIA": 97,
+      "DULCES NOMBRES": 67
+     },
+     "ejemplos": [
+      "NO APLICA",
+      "NO APLICA",
+      "NO APLICA"
+     ]
+    },
+    "NOMVIAL": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 19125,
+     "mas_comunes": {
+      "NINGUNO": 12458,
+      "BENITO JUÁREZ": 934,
+      "5 DE MAYO": 609,
+      "FRANCISCO I. MADERO": 557,
+      "VICENTE GUERRERO": 516,
+      "MIGUEL HIDALGO Y COSTILLA": 484,
+      "HIDALGO": 461,
+      "EMILIANO ZAPATA": 447
+     },
+     "ejemplos": [
+      "PUERTO DE GUAYMAS",
+      "DE LOS GRANDES LAGOS",
+      "GUADALUPE"
+     ]
+    },
+    "SENTIDO": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "DOS SENTIDOS": 157788,
+      "UN SENTIDO": 13047,
+      "NO APLICA": 3
+     }
+    },
+    "TIPOVIAL": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 18,
+     "valores": {
+      "CALLE": 141775,
+      "AVENIDA": 14802,
+      "PRIVADA": 8803,
+      "ANDADOR": 2433,
+      "OTRO": 629,
+      "BOULEVARD": 557,
+      "PROLONGACIÓN": 376,
+      "CIRCUITO": 310,
+      "CERRADA": 287,
+      "PEATONAL": 278,
+      "CALZADA": 246,
+      "CALLEJÓN": 171,
+      "NO APLICA COMO VIALIDAD": 145,
+      "PERIFÉRICO": 13,
+      "RETORNO": 8,
+      "AMPLIACIÓN": 3,
+      "CORREDOR": 1,
+      "PASAJE": 1
+     }
+    },
+    "OID": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": 1.0,
+     "mediana": 85419.5,
+     "max": 170838.0,
+     "distintos": 170838,
+     "enteros": true
+    },
+    "Distancia": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.159150959,
+     "mediana": 66.04950381,
+     "max": 4137.961183,
+     "distintos": 170560,
+     "enteros": false
+    }
+   }
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "ESTACIONAMIENTOS",
+   "en_excel": false,
+   "categoria_excel": null,
+   "geometria_excel": null,
+   "objetos": 27,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiPolygon": 27
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.29744,
+    25.64299,
+    -100.28429,
+    25.65812
+   ],
+   "objetos_en_distritotec": 27,
+   "area_m2_mediana": 1333.0,
+   "tamano_mb_aprox": 0.03,
+   "campos": {
+    "LAYER": {
+     "tipo": "object",
+     "nulos_pct": 63.0,
+     "distintos": 1,
+     "valores": {
+      "Unknown Area Type": 10
+     }
+    },
+    "AREA": {
+     "tipo": "float64",
+     "nulos_pct": 59.3,
+     "min": 274.46724,
+     "mediana": 726.48775,
+     "max": 12169.61376,
+     "distintos": 11,
+     "enteros": false,
+     "valores": {
+      "274.46724": 1,
+      "318.98426": 1,
+      "423.67537": 1,
+      "461.73567": 1,
+      "566.67508": 1,
+      "726.48775": 1,
+      "896.76865": 1,
+      "2003.42833": 1,
+      "2016.07642": 1,
+      "10641.7367": 1,
+      "12169.61376": 1
+     }
+    },
+    "PERIMETER": {
+     "tipo": "float64",
+     "nulos_pct": 59.3,
+     "min": 70.93581,
+     "mediana": 108.48009,
+     "max": 624.42497,
+     "distintos": 11,
+     "enteros": false,
+     "valores": {
+      "70.93581": 1,
+      "72.99507": 1,
+      "84.08705": 1,
+      "97.43493": 1,
+      "105.73984": 1,
+      "108.48009": 1,
+      "126.56487": 1,
+      "185.51964": 1,
+      "219.08751": 1,
+      "485.953": 1,
+      "624.42497": 1
+     }
+    },
+    "COLONIA": {
+     "tipo": "object",
+     "nulos_pct": 59.3,
+     "distintos": 6,
+     "valores": {
+      "Tecnologico": 4,
+      "Roma": 2,
+      "SIN NOMBRE COLONIA 34": 2,
+      "TECNOLÓGICO": 1,
+      "México": 1,
+      "Sin Nombre de Colonia 34": 1
+     }
+    },
+    "D_TENENCIA": {
+     "tipo": "object",
+     "nulos_pct": 66.7,
+     "distintos": 2,
+     "valores": {
+      "Propiedad Privada": 8,
+      "Gobierno Municipal": 1
+     }
+    },
+    "CLAVE_LOTE": {
+     "tipo": "object",
+     "nulos_pct": 63.0,
+     "distintos": 10,
+     "valores": {
+      "7031390015": 1,
+      "7031393016": 1,
+      "7031012005": 1,
+      "7031012012": 1,
+      "7031012007": 1,
+      "7031012002": 1,
+      "7031197001": 1,
+      "7015104001": 1,
+      "7043077001": 1,
+      "7031437018": 1
+     },
+     "parece_numero": true
+    },
+    "USOS_ALUMT": {
+     "tipo": "object",
+     "nulos_pct": 63.0,
+     "distintos": 5,
+     "valores": {
+      "Estacionamiento": 5,
+      "Vacíos urbanos": 2,
+      "Residencial unifamiliar": 1,
+      "En construcción": 1,
+      "Servicios": 1
+     }
+    },
+    "CALLE": {
+     "tipo": "object",
+     "nulos_pct": 63.0,
+     "distintos": 8,
+     "valores": {
+      "Físicos": 2,
+      "Eugenio Garza Sada": 2,
+      "2 de Abril": 1,
+      "Río Sena": 1,
+      "Filósofos": 1,
+      "Río Aguanaval": 1,
+      "Alejandro Magno": 1,
+      "Junco de la Vega": 1
+     }
+    },
+    "USO_SUELO": {
+     "tipo": "object",
+     "nulos_pct": 59.3,
+     "distintos": 6,
+     "valores": {
+      "Vacío urbano": 5,
+      "Estacionamiento": 2,
+      "Habitacional unifamiliar": 1,
+      "Comercio y servicios": 1,
+      "Educativo": 1,
+      "Educación": 1
+     }
+    },
+    "DESCR": {
+     "tipo": "object",
+     "nulos_pct": 63.0,
+     "distintos": 2,
+     "valores": {
+      "N/A": 9,
+      "Oficinas administrativas": 1
+     }
+    },
+    "NOMBRE": {
+     "tipo": "object",
+     "nulos_pct": 63.0,
+     "distintos": 3,
+     "valores": {
+      "N/A": 7,
+      "Instituto Tecnológico y de Estudios Superiores de Monterrey": 2,
+      "Plaza Belén": 1
+     }
+    },
+    "NOM_LOCAL": {
+     "tipo": "object",
+     "nulos_pct": 63.0,
+     "distintos": 2,
+     "valores": {
+      "N/A": 9,
+      "CEDES": 1
+     }
+    },
+    "NUM_EXT": {
+     "tipo": "float64",
+     "nulos_pct": 59.3,
+     "min": 0.0,
+     "mediana": 0.0,
+     "max": 0.0,
+     "distintos": 1,
+     "enteros": true,
+     "valores": {
+      "0.0": 11
+     }
+    },
+    "A_ESTUDIO": {
+     "tipo": "object",
+     "nulos_pct": 63.0,
+     "distintos": 1,
+     "valores": {
+      "SI": 10
+     }
+    },
+    "USO_GRAL": {
+     "tipo": "object",
+     "nulos_pct": 59.3,
+     "distintos": 3,
+     "valores": {
+      "Baldío": 6,
+      "Estacionamiento": 4,
+      "Equipamiento": 1
+     }
+    },
+    "area_2": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 167.66766357421875,
+     "mediana": 1332.9782104492188,
+     "max": 19403.978393554688,
+     "distintos": 27,
+     "enteros": false
+    },
+    "perimeter_": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 54.453223643748885,
+     "mediana": 176.81269698451308,
+     "max": 855.2727320069762,
+     "distintos": 27,
+     "enteros": false
+    }
+   }
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "PA_TRANS_MAS",
+   "en_excel": true,
+   "categoria_excel": "04",
+   "geometria_excel": "punto",
+   "objetos": 117,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "Point": 117
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.40758,
+    25.58762,
+    -100.15836,
+    25.77647
+   ],
+   "objetos_en_distritotec": 4,
+   "tamano_mb_aprox": 0.03,
+   "campos": {
+    "ID": {
+     "tipo": "float64",
+     "nulos_pct": 33.3,
+     "min": 1.0,
+     "mediana": 39.5,
+     "max": 78.0,
+     "distintos": 78,
+     "enteros": true
+    },
+    "NOMBRE_EST": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 108,
+     "mas_comunes": {
+      "CUAUHTEMOC": 3,
+      "FUNDADORES": 2,
+      "ALFONSO REYES": 2,
+      "AZTLAN": 2,
+      "Y GRIEGA": 2,
+      "SAN BERNABE": 2,
+      "UNIDAD MODELO": 2,
+      "PARQUE FUNDIDORA": 2
+     },
+     "ejemplos": [
+      "SAN MIGUEL",
+      "UNIVERSIDAD",
+      "ECOVIA BELLA VISTA"
+     ]
+    },
+    "LINEA": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 7,
+     "valores": {
+      "1": 34,
+      "7": 30,
+      "6": 17,
+      "2": 13,
+      "5": 12,
+      "4": 10,
+      "3": 1
+     },
+     "parece_numero": true
+    },
+    "ESTACIONES": {
+     "tipo": "object",
+     "nulos_pct": 54.7,
+     "distintos": 13,
+     "valores": {
+      "SAN BERNABE - EXPOSICION": 20,
+      "ECOVIA": 14,
+      "GRAL. ANAYA - ZARAGOZA": 4,
+      "EXPOSICION-TERMINAL PABLO LIVAS": 3,
+      "UNIVERSIDAD- ZARAGOZA": 3,
+      "SAN BERNABE- EXPOSICION": 2,
+      "EXPOSICI�N - TERMINAL PABLO LIVAS": 1,
+      "EXPOSICION-PABLO LIVAS": 1,
+      "EXPO - PABLO LIVAS": 1,
+      "EXPOSICION - TERMINAL PABLO LIVAS": 1,
+      "TAPIA-SENDERO": 1,
+      "EXPOSISION- TERMINAL PALO LIVAS": 1,
+      "ZARAGOZA-HOSPITAL METROPOLITANO": 1
+     }
+    },
+    "CONTROL": {
+     "tipo": "float64",
+     "nulos_pct": 33.3,
+     "min": 1.0,
+     "mediana": 47.5,
+     "max": 86.0,
+     "distintos": 78,
+     "enteros": true
+    },
+    "Geometry1_": {
+     "tipo": "object",
+     "nulos_pct": 33.3,
+     "distintos": 78,
+     "mas_comunes": {
+      "1=X+H9UU8Emp": 1,
+      "1=X+h]*<i7if": 1,
+      "1=X+h])=86l-": 1,
+      "1=X+h\\7_4ji>": 1,
+      "1=X+h,LRle8>": 1,
+      "1=X+h,MrrA]-": 1,
+      "1=X+h\\.@o8*f": 1,
+      "1=X+h\\.RUzyf": 1
+     },
+     "ejemplos": [
+      "1=X+h.UBj<Of",
+      "1=X+h,tjlP=-",
+      "1=X+H9uO,Qtf"
+     ]
+    },
+    "GMRotation": {
+     "tipo": "float64",
+     "nulos_pct": 33.3,
+     "min": -0.00016,
+     "mediana": 0.0,
+     "max": 0.01604,
+     "distintos": 8,
+     "enteros": false,
+     "valores": {
+      "-0.00016": 1,
+      "-1e-05": 21,
+      "0.0": 46,
+      "0.00864": 3,
+      "0.01145": 1,
+      "0.01234": 1,
+      "0.01541": 4,
+      "0.01604": 1
+     }
+    }
+   }
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "PA_TRANS_PUB_DT",
+   "en_excel": true,
+   "categoria_excel": "04",
+   "geometria_excel": "punto",
+   "objetos": 73,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiPoint": 73
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.29984,
+    25.64182,
+    -100.2716,
+    25.66235
+   ],
+   "objetos_en_distritotec": 72,
+   "tamano_mb_aprox": 0.01,
+   "campos": {
+    "id": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 6.0,
+     "mediana": 1027.0,
+     "max": 2203.0,
+     "distintos": 73,
+     "enteros": true
+    },
+    "municipio": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "Monterrey": 73
+     }
+    },
+    "simbologia": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "Parada Sin Señal": 33,
+      "Parabus": 28,
+      "Parada Con Señal": 12
+     }
+    }
+   }
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "PA_TRANS_PUB_MTY",
+   "en_excel": true,
+   "categoria_excel": "04",
+   "geometria_excel": "punto",
+   "objetos": 2230,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "Point": 2230
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.42351,
+    25.57852,
+    -100.23769,
+    25.79549
+   ],
+   "objetos_en_distritotec": 162,
+   "tamano_mb_aprox": 0.43,
+   "campos": {
+    "id": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 1.0,
+     "mediana": 1115.5,
+     "max": 2230.0,
+     "distintos": 2230,
+     "enteros": true
+    },
+    "municipio": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "Monterrey": 2230
+     }
+    },
+    "simbologia": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "Parada Sin Señal": 1108,
+      "Parabus": 668,
+      "Parada Con Señal": 454
+     }
+    }
+   }
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "RUTAS_TRANS_PUB",
+   "en_excel": false,
+   "categoria_excel": null,
+   "geometria_excel": null,
+   "objetos": 4044,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiLineString": 4044
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.42221,
+    25.53503,
+    -100.20634,
+    25.7961
+   ],
+   "objetos_en_distritotec": 110,
+   "longitud_total_km": 1612.81,
+   "tamano_mb_aprox": 3.47,
+   "campos": {
+    "id sistema": {
+     "tipo": "int64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 178.0,
+     "max": 241.0,
+     "distintos": 121,
+     "enteros": true
+    },
+    "id ruta": {
+     "tipo": "int64",
+     "nulos_pct": 0.0,
+     "min": 1.0,
+     "mediana": 156.0,
+     "max": 264.0,
+     "distintos": 120,
+     "enteros": true
+    },
+    "nombre": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 120,
+     "mas_comunes": {
+      "25V": 83,
+      "70V": 82,
+      "69": 78,
+      "17A": 72,
+      "6": 71,
+      "46": 70,
+      "17PX": 67,
+      "39N": 65
+     },
+     "ejemplos": [
+      "134T",
+      "108C",
+      "201"
+     ]
+    },
+    "nombre com": {
+     "tipo": "object",
+     "nulos_pct": 20.6,
+     "distintos": 89,
+     "mas_comunes": {
+      "25 Villa Mitras": 83,
+      "70 Vivienda Popular": 82,
+      "69 Centro": 78,
+      "17 Auditorio": 72,
+      "6 Larga": 71,
+      "46 Ladrillera": 70,
+      "17 Pio X": 67,
+      "27 Valle Verde": 65
+     },
+     "ejemplos": [
+      "117 Mercado De Abastos",
+      "17 Pio X",
+      "55  Joyas - Ayala"
+     ]
+    },
+    "grupo": {
+     "tipo": "object",
+     "nulos_pct": 20.6,
+     "distintos": 15,
+     "valores": {
+      "Ctm Feat": 703,
+      "Transregio": 662,
+      "Martinez Garcia": 434,
+      "Lazcano": 382,
+      "Ctm Gpe": 242,
+      "Ctm Snat": 214,
+      "Martinez Garza": 181,
+      "Croc": 113,
+      "Ruta 201": 101,
+      "Urban": 70,
+      "Ctm - Feat": 47,
+      "Ctm Gpe.": 30,
+      "Ctm - Snat": 20,
+      "Tierra Y Libertada": 10,
+      "Ctm- Feat": 1
+     }
+    },
+    "modalidad": {
+     "tipo": "object",
+     "nulos_pct": 22.1,
+     "distintos": 8,
+     "valores": {
+      "Radial": 1652,
+      "Complementaria": 768,
+      "Periferica": 236,
+      "Microbus": 213,
+      "Alimentadora": 156,
+      "Metrobus": 84,
+      "Midibus Panoramico": 38,
+      "Intramunicipal": 2
+     }
+    },
+    "subsistema": {
+     "tipo": "object",
+     "nulos_pct": 31.8,
+     "distintos": 7,
+     "valores": {
+      "LRC": 893,
+      "OTE": 568,
+      "ZN": 534,
+      "SUR": 309,
+      "NO": 241,
+      "PTE": 116,
+      "NP": 97
+     }
+    },
+    "tipo unida": {
+     "tipo": "object",
+     "nulos_pct": 28.6,
+     "distintos": 5,
+     "valores": {
+      "Panoramica": 2552,
+      "Midibus": 149,
+      "Midibus Panoramico": 113,
+      "Panoramico": 73,
+      "Van Climatizada": 2
+     }
+    },
+    "longitud": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 25.32,
+     "max": 74.53,
+     "distintos": 81,
+     "enteros": false
+    },
+    "zona": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "Limite Municipal": 4044
+     }
+    }
+   }
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "RUTAS_TRANS_PUB_DT",
+   "en_excel": false,
+   "categoria_excel": null,
+   "geometria_excel": null,
+   "objetos": 43,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiLineString": 43
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.3761,
+    25.60315,
+    -100.26691,
+    25.77149
+   ],
+   "objetos_en_distritotec": 43,
+   "longitud_total_km": 144.36,
+   "tamano_mb_aprox": 0.21,
+   "campos": {
+    "id sistema": {
+     "tipo": "int64",
+     "nulos_pct": 0.0,
+     "min": 66.0,
+     "mediana": 193.0,
+     "max": 234.0,
+     "distintos": 14,
+     "enteros": true,
+     "valores": {
+      "66": 4,
+      "151": 2,
+      "152": 3,
+      "153": 1,
+      "176": 1,
+      "189": 4,
+      "191": 3,
+      "192": 3,
+      "193": 3,
+      "205": 2,
+      "217": 4,
+      "220": 4,
+      "229": 4,
+      "234": 5
+     }
+    },
+    "id ruta": {
+     "tipo": "int64",
+     "nulos_pct": 0.0,
+     "min": 24.0,
+     "mediana": 155.0,
+     "max": 232.0,
+     "distintos": 14,
+     "enteros": true,
+     "valores": {
+      "24": 2,
+      "25": 3,
+      "26": 1,
+      "41": 2,
+      "91": 4,
+      "117": 3,
+      "118": 3,
+      "155": 4,
+      "158": 4,
+      "160": 1,
+      "171": 3,
+      "196": 4,
+      "200": 4,
+      "232": 5
+     }
+    },
+    "nombre": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 14,
+     "valores": {
+      "50": 5,
+      "209B": 4,
+      "69": 4,
+      "46": 4,
+      "42": 4,
+      "206": 4,
+      "214S": 3,
+      "214": 3,
+      "211SM": 3,
+      "25V": 3,
+      "25A": 2,
+      "18I": 2,
+      "301": 1,
+      "27V": 1
+     }
+    },
+    "nombre com": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 14,
+     "valores": {
+      "50 Mas Palomas": 5,
+      "209 Sur": 4,
+      "69 Centro": 4,
+      "46 Ladrillera": 4,
+      "42 Realito": 4,
+      "206 San Bernabe - Punta De La Loma": 4,
+      "214 Guadalupe San Pedro - Sauces": 3,
+      "214 Guadalupe San Pedro": 3,
+      "211 San Miguel": 3,
+      "25 Villa Mitras": 3,
+      "25 Alvaro Obrego": 2,
+      "18 Independencia": 2,
+      "301 Revolucion": 1,
+      "27 Valle Verde": 1
+     }
+    },
+    "grupo": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 8,
+     "valores": {
+      "Ctm Feat": 12,
+      "Lazcano": 8,
+      "Transregio": 6,
+      "Ctm - Feat": 4,
+      "Martinez Garcia": 4,
+      "Croc": 4,
+      "Urban": 4,
+      "Ctm Gpe": 1
+     }
+    },
+    "modalidad": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 5,
+     "valores": {
+      "Radial": 19,
+      "Periferica": 13,
+      "Complementaria": 6,
+      "Alimentadora": 4,
+      "Microbus": 1
+     }
+    },
+    "subsistema": {
+     "tipo": "object",
+     "nulos_pct": 18.6,
+     "distintos": 6,
+     "valores": {
+      "SUR": 10,
+      "ZN": 6,
+      "LRC": 6,
+      "OTE": 6,
+      "NP": 4,
+      "NO": 3
+     }
+    },
+    "tipo unida": {
+     "tipo": "object",
+     "nulos_pct": 9.3,
+     "distintos": 2,
+     "valores": {
+      "Panoramica": 38,
+      "Midibus": 1
+     }
+    },
+    "longitud": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 30.73,
+     "max": 69.82,
+     "distintos": 14,
+     "enteros": false,
+     "valores": {
+      "0.0": 4,
+      "18.79": 5,
+      "19.84": 4,
+      "21.16": 1,
+      "23.67": 2,
+      "26.52": 4,
+      "30.73": 4,
+      "37.78": 3,
+      "40.16": 2,
+      "46.71": 1,
+      "52.48": 3,
+      "56.03": 4,
+      "67.31": 3,
+      "69.82": 3
+     }
+    },
+    "zona": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "Limite Municipal": 43
+     }
+    }
+   }
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "TRANS_MAS",
+   "en_excel": true,
+   "categoria_excel": "04",
+   "geometria_excel": "linea",
+   "objetos": 21,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiLineString": 21
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.40758,
+    25.58734,
+    -100.1579,
+    25.80044
+   ],
+   "objetos_en_distritotec": 1,
+   "longitud_total_km": 211.39,
+   "tamano_mb_aprox": 0.03,
+   "campos": {
+    "id": {
+     "tipo": "object",
+     "nulos_pct": 100.0
+    },
+    "NOMBRE": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 8,
+     "valores": {
+      "Transmetro": 14,
+      "ECOVIA": 1,
+      "Linea 2 - Metro": 1,
+      "Linea 1 - Metro": 1,
+      "Linea 3 - Metro": 1,
+      "Linea 4 - Propuesta": 1,
+      "Linea 5 - Propuesta": 1,
+      "Linea 6 - Propuesta": 1
+     }
+    }
+   }
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "VIA_ACTUALES_DT",
+   "en_excel": true,
+   "categoria_excel": "04",
+   "geometria_excel": "linea",
+   "objetos": 20,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiLineString": 20
+   },
+   "vacias": 1,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.3,
+    25.6425,
+    -100.27345,
+    25.66265
+   ],
+   "objetos_en_distritotec": 19,
+   "longitud_total_km": 19.25,
+   "tamano_mb_aprox": 0.01,
+   "campos": {
+    "NOMBRE": {
+     "tipo": "object",
+     "nulos_pct": 40.0,
+     "distintos": 12,
+     "valores": {
+      "AV. REVOLUCION": 1,
+      "AV. EUGENIO GARZA SADA": 1,
+      "LUIS ELIZONDO": 1,
+      "FERNANDO GARCÍA ROEL": 1,
+      "JUNCO DE LA VEGA": 1,
+      "PEDRO MARTÍNEZ": 1,
+      "JOSÉ ALVARADO": 1,
+      "PARICUTÍN": 1,
+      "RÍO AGUANAVAL": 1,
+      "RICARDO COVARRUBIAS": 1,
+      "RÍO PÁNUCO": 1,
+      "JESÚS CANTÚ LEAL": 1
+     }
+    },
+    "TIPO": {
+     "tipo": "int64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 0.0,
+     "max": 3.0,
+     "distintos": 4,
+     "enteros": true,
+     "valores": {
+      "0": 12,
+      "1": 2,
+      "2": 5,
+      "3": 1
+     }
+    },
+    "MUNICIPIO": {
+     "tipo": "object",
+     "nulos_pct": 85.0,
+     "distintos": 1,
+     "valores": {
+      "Monterrey": 3
+     }
+    },
+    "LIM_DIS": {
+     "tipo": "object",
+     "nulos_pct": 100.0
+    }
+   }
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "VIA_AMM",
+   "en_excel": true,
+   "categoria_excel": "04",
+   "geometria_excel": "linea",
+   "objetos": 157,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiLineString": 157
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.6682,
+    25.49966,
+    -99.88666,
+    26.02921
+   ],
+   "objetos_en_distritotec": 26,
+   "longitud_total_km": 982.42,
+   "tamano_mb_aprox": 0.13,
+   "campos": {
+    "NOMBRE": {
+     "tipo": "object",
+     "nulos_pct": 14.0,
+     "distintos": 131,
+     "mas_comunes": {
+      "AV. CUAUHTEMOC": 2,
+      "AV. VENUSTIANO CARRANZA": 2,
+      "AV. ALFONSO REYES": 2,
+      "CARR. A HUINALA": 2,
+      "AV. MEXICO": 1,
+      "AV. ELOY CAVAZOS": 1,
+      "AV. PABLO LIVAS": 1,
+      "AV. EUGENIO GARZA SADA": 1
+     },
+     "ejemplos": [
+      "CARR. A CD. MIGUEL ALEMAN",
+      "AV. LIC. RAUL RANGEL FRIAS",
+      "CARR. A SALTILLO"
+     ]
+    },
+    "TIPO": {
+     "tipo": "int64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 1.0,
+     "max": 3.0,
+     "distintos": 4,
+     "enteros": true,
+     "valores": {
+      "0": 48,
+      "1": 87,
+      "2": 19,
+      "3": 3
+     }
+    },
+    "MUNICIPIO": {
+     "tipo": "object",
+     "nulos_pct": 56.7,
+     "distintos": 7,
+     "valores": {
+      "Monterrey": 27,
+      "San Pedro": 13,
+      "SAN NICOLAS DE LOS GZA": 9,
+      "Guadalupe": 6,
+      "Santa Catarina": 5,
+      "APODACA": 5,
+      "MONTERREY": 3
+     }
+    },
+    "LIM_DIS": {
+     "tipo": "object",
+     "nulos_pct": 100.0
+    }
+   }
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "VIA_PRI_NOM_AMM",
+   "en_excel": false,
+   "categoria_excel": null,
+   "geometria_excel": null,
+   "objetos": 152,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiLineString": 152
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.71669,
+    25.49966,
+    -99.88666,
+    26.02921
+   ],
+   "objetos_en_distritotec": 8,
+   "longitud_total_km": 1062.11,
+   "tamano_mb_aprox": 0.13,
+   "campos": {
+    "NOMBRE": {
+     "tipo": "object",
+     "nulos_pct": 10.5,
+     "distintos": 132,
+     "mas_comunes": {
+      "CARR. A HUINALA": 2,
+      "AV. CUAUHTEMOC": 2,
+      "AV. VENUSTIANO CARRANZA": 2,
+      "AV. ALFONSO REYES": 2,
+      "AV. PRESIDENTE BENITO JUAREZ": 1,
+      "AV. MEXICO": 1,
+      "AV. PABLO LIVAS": 1,
+      "AV. ELOY CAVAZOS": 1
+     },
+     "ejemplos": [
+      "CARR. A CD. MIGUEL ALEMAN",
+      "AV. LIC. RAUL RANGEL FRIAS",
+      "CARR. A SALTILLO"
+     ]
+    },
+    "TIPO": {
+     "tipo": "int64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 1.0,
+     "max": 3.0,
+     "distintos": 4,
+     "enteros": true,
+     "valores": {
+      "0": 49,
+      "1": 91,
+      "2": 10,
+      "3": 2
+     }
+    },
+    "MUNICIPIO": {
+     "tipo": "object",
+     "nulos_pct": 50.0,
+     "distintos": 8,
+     "valores": {
+      "Monterrey": 27,
+      "San Pedro": 13,
+      "SAN NICOLAS DE LOS GZA": 9,
+      "GARCIA": 8,
+      "Guadalupe": 6,
+      "Santa Catarina": 5,
+      "APODACA": 5,
+      "MONTERREY": 3
+     }
+    }
+   }
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "VIA_PRI_NOM_DT",
+   "en_excel": true,
+   "categoria_excel": "04",
+   "geometria_excel": "linea",
+   "objetos": 21,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiLineString": 21
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.29915,
+    25.6425,
+    -100.2697,
+    25.6626
+   ],
+   "objetos_en_distritotec": 21,
+   "longitud_total_km": 21.73,
+   "tamano_mb_aprox": 0.01,
+   "campos": {
+    "Id": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 0.0,
+     "max": 0.0,
+     "distintos": 1,
+     "enteros": true,
+     "valores": {
+      "0": 21
+     }
+    },
+    "NOM_VIAL": {
+     "tipo": "object",
+     "nulos_pct": 19.0,
+     "distintos": 14,
+     "valores": {
+      "JUNCO DE LA VEGA": 3,
+      "AGUSTÍN LARA": 2,
+      "RÍO PÁNUCO": 1,
+      "RICARDO COVARRUBIAS": 1,
+      "PALESTINA": 1,
+      "PIRINEOS": 1,
+      "AV. DEL ESTADO": 1,
+      "2 DE ABRIL": 1,
+      "FERNANDO GARCÍA ROEL": 1,
+      "JESÚS CANTÚ LEAL": 1,
+      "LUIS ELIZONDO": 1,
+      "REVOLUCIÓN": 1,
+      "EUGENIO GARZA SADA": 1,
+      "JOSÉ ALVARADO": 1
+     }
+    },
+    "ESTRATEGIA": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "Calle completa": 10,
+      "Calle de trafico calmado": 9,
+      "Avenida principal": 2
+     }
+    }
+   }
+  },
+  {
+   "archivo": "05_Infraestructura.gpkg",
+   "capa": "DUCTOS",
+   "en_excel": true,
+   "categoria_excel": "05",
+   "geometria_excel": "linea",
+   "objetos": 3,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiLineString": 3
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.36453,
+    25.60108,
+    -100.26561,
+    25.752
+   ],
+   "objetos_en_distritotec": 3,
+   "longitud_total_km": 34.22,
+   "tamano_mb_aprox": 0.01,
+   "campos": {
+    "CONDICION": {
+     "tipo": "object",
+     "nulos_pct": 100.0
+    },
+    "RELA_SUELO": {
+     "tipo": "object",
+     "nulos_pct": 100.0
+    },
+    "E_LONG_MTS": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 0.0,
+     "max": 0.0,
+     "distintos": 1,
+     "enteros": true,
+     "valores": {
+      "0.0": 3
+     }
+    },
+    "DESCRIPCIO": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "CONDUCTO GAS NATURAL": 3
+     }
+    },
+    "LAYER": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "Ducto de gas natural": 3
+     }
+    },
+    "DIMENSIÓN": {
+     "tipo": "object",
+     "nulos_pct": 100.0
+    }
+   }
+  },
+  {
+   "archivo": "05_Infraestructura.gpkg",
+   "capa": "EST_DE_BOMBEO",
+   "en_excel": true,
+   "categoria_excel": "05",
+   "geometria_excel": "punto",
+   "objetos": 13,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "Point": 13
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.30943,
+    25.64505,
+    -100.30378,
+    25.64852
+   ],
+   "objetos_en_distritotec": 10,
+   "tamano_mb_aprox": 0.0,
+   "campos": {
+    "NOM_EB": {
+     "tipo": "object",
+     "nulos_pct": 76.9,
+     "distintos": 3,
+     "valores": {
+      "E.B. A. REYES III (SECO)": 1,
+      "E.B. ALFONSO REYES II (HUMEDO)": 1,
+      "E.B. ALTAMIRA I (C. HUMEDO)": 1
+     }
+    }
+   }
+  },
+  {
+   "archivo": "05_Infraestructura.gpkg",
+   "capa": "FUENTE_DE_ABASTO",
+   "en_excel": true,
+   "categoria_excel": "05",
+   "geometria_excel": "punto",
+   "objetos": 7,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "Point": 7
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.29663,
+    25.64992,
+    -100.27555,
+    25.66355
+   ],
+   "objetos_en_distritotec": 7,
+   "tamano_mb_aprox": 0.0,
+   "campos": {
+    "DESC_FA": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 6,
+     "valores": {
+      "LAMOSA": 2,
+      "M-25": 1,
+      "LA PRIMAVERA (P- 31)": 1,
+      "ROMA": 1,
+      "FLORIDA I (N-2 )": 1,
+      "N-12 JARDIN ESPAÑOL": 1
+     }
+    }
+   }
+  },
+  {
+   "archivo": "05_Infraestructura.gpkg",
+   "capa": "RED_AGUA",
+   "en_excel": true,
+   "categoria_excel": "05",
+   "geometria_excel": "linea",
+   "objetos": 449,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiLineString": 449
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.35292,
+    25.57995,
+    -100.24259,
+    25.67269
+   ],
+   "objetos_en_distritotec": 377,
+   "longitud_total_km": 79.04,
+   "tamano_mb_aprox": 0.18,
+   "campos": {
+    "DIAM_RA": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 10.0,
+     "mediana": 12.0,
+     "max": 84.0,
+     "distintos": 13,
+     "enteros": true,
+     "valores": {
+      "10.0": 40,
+      "12.0": 237,
+      "14.0": 4,
+      "18.0": 38,
+      "20.0": 17,
+      "24.0": 14,
+      "30.0": 32,
+      "36.0": 11,
+      "48.0": 33,
+      "54.0": 11,
+      "60.0": 2,
+      "72.0": 8,
+      "84.0": 2
+     }
+    },
+    "SHAPE_LEN": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.23856808664,
+     "mediana": 17.16159624559,
+     "max": 9305.04092430179,
+     "distintos": 443,
+     "enteros": false
+    }
+   }
+  },
+  {
+   "archivo": "05_Infraestructura.gpkg",
+   "capa": "RED_DREN_PLU",
+   "en_excel": true,
+   "categoria_excel": "05",
+   "geometria_excel": "linea",
+   "objetos": 30,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiLineString": 30
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.35274,
+    25.62748,
+    -100.27178,
+    25.67577
+   ],
+   "objetos_en_distritotec": 25,
+   "longitud_total_km": 27.2,
+   "tamano_mb_aprox": 0.03,
+   "campos": {
+    "FID_RED_PL": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": 27.0,
+     "mediana": 429.5,
+     "max": 1259.0,
+     "distintos": 30,
+     "enteros": true
+    },
+    "OBJECTID": {
+     "tipo": "int32",
+     "nulos_pct": 0.0,
+     "min": 192.0,
+     "mediana": 753.0,
+     "max": 2879.0,
+     "distintos": 30,
+     "enteros": true
+    },
+    "NOM_PLV": {
+     "tipo": "object",
+     "nulos_pct": 56.7,
+     "distintos": 4,
+     "valores": {
+      "ESTADIO": 8,
+      "5.-  ARROYO SECO": 3,
+      "SANTA CATARINA": 1,
+      "Garza Sada": 1
+     }
+    },
+    "TIP_RED": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 2,
+     "valores": {
+      "MUNIC": 20,
+      "SADM": 10
+     }
+    },
+    "EST_RP": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "11": 30
+     },
+     "parece_numero": true
+    },
+    "DIAM_RP": {
+     "tipo": "object",
+     "nulos_pct": 43.3,
+     "distintos": 6,
+     "valores": {
+      "48\"": 6,
+      "36\"": 5,
+      "60\"": 3,
+      "78\"": 1,
+      "100 \"": 1,
+      "33": 1
+     }
+    },
+    "DIMENSION": {
+     "tipo": "object",
+     "nulos_pct": 13.3,
+     "distintos": 13,
+     "valores": {
+      "1.22 m": 5,
+      "0.92 m": 5,
+      "3.10 x 2.60 m": 4,
+      "1.52 m": 3,
+      "4 X 2.10 m": 1,
+      "2.00 m": 1,
+      "2.54 m": 1,
+      "4 X 2.50 m": 1,
+      "3.70 X 3.30 m": 1,
+      "2.13 m": 1,
+      "2.20 x 4.40 m": 1,
+      "48\"": 1,
+      "21x15x3m": 1
+     }
+    },
+    "SHAPE_Leng": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.06157608614,
+     "mediana": 516.502333994,
+     "max": 5393.12634578,
+     "distintos": 30,
+     "enteros": false
+    }
+   }
+  },
+  {
+   "archivo": "05_Infraestructura.gpkg",
+   "capa": "RED_DREN_SAN",
+   "en_excel": true,
+   "categoria_excel": "05",
+   "geometria_excel": "linea",
+   "objetos": 553,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiLineString": 553
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.31139,
+    25.63861,
+    -100.26856,
+    25.66436
+   ],
+   "objetos_en_distritotec": 417,
+   "longitud_total_km": 37.7,
+   "tamano_mb_aprox": 0.14,
+   "campos": {
+    "DIAMETRO_R": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 10.0,
+     "mediana": 15.0,
+     "max": 60.0,
+     "distintos": 11,
+     "enteros": true,
+     "valores": {
+      "10.0": 130,
+      "12.0": 131,
+      "15.0": 30,
+      "18.0": 62,
+      "21.0": 33,
+      "24.0": 48,
+      "30.0": 11,
+      "36.0": 81,
+      "42.0": 8,
+      "48.0": 16,
+      "60.0": 3
+     }
+    },
+    "SHAPE_LEN": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 1.0665333697,
+     "mediana": 63.76370894232,
+     "max": 616.83859360539,
+     "distintos": 553,
+     "enteros": false
+    }
+   }
+  },
+  {
+   "archivo": "05_Infraestructura.gpkg",
+   "capa": "RED_GEN_CFE",
+   "en_excel": true,
+   "categoria_excel": "05",
+   "geometria_excel": "linea",
+   "objetos": 21,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiLineString": 21
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": true,
+   "bbox_4326": [
+    -100.31621,
+    25.62501,
+    -100.26856,
+    25.68222
+   ],
+   "objetos_en_distritotec": 13,
+   "longitud_total_km": 35.41,
+   "tamano_mb_aprox": 0.04,
+   "campos": {
+    "LAYER": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "LINEAS DE 115KV": 21
+     }
+    }
+   }
+  },
+  {
+   "archivo": "05_Infraestructura.gpkg",
+   "capa": "SUBESTACION",
+   "en_excel": true,
+   "categoria_excel": "05",
+   "geometria_excel": "punto",
+   "objetos": 3,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "Point": 3
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.3103,
+    25.64726,
+    -100.28944,
+    25.65448
+   ],
+   "objetos_en_distritotec": 2,
+   "tamano_mb_aprox": 0.0,
+   "campos": {
+    "ENTIDAD": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "Subestación eléctrica": 3
+     }
+    },
+    "CONDICION": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "En operación": 3
+     }
+    },
+    "E_COORD_X": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 368479.846621,
+     "mediana": 369036.162021,
+     "max": 370572.902321,
+     "distintos": 3,
+     "enteros": false,
+     "valores": {
+      "368479.846621": 1,
+      "369036.162021": 1,
+      "370572.902321": 1
+     }
+    },
+    "E_COORD_Y": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 2837266.6482,
+     "mediana": 2837942.1647,
+     "max": 2838071.6192,
+     "distintos": 3,
+     "enteros": false,
+     "valores": {
+      "2837266.6482": 1,
+      "2837942.1647": 1,
+      "2838071.6192": 1
+     }
+    }
+   }
+  },
+  {
+   "archivo": "05_Infraestructura.gpkg",
+   "capa": "TANQ_ALM",
+   "en_excel": true,
+   "categoria_excel": "05",
+   "geometria_excel": "punto",
+   "objetos": 5,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "Point": 5
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.31023,
+    25.64491,
+    -100.30358,
+    25.64738
+   ],
+   "objetos_en_distritotec": 2,
+   "tamano_mb_aprox": 0.0,
+   "campos": {
+    "NOM_TANQUE": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 5,
+     "valores": {
+      "MELENDEZ": 1,
+      "ALFONSO REYES II": 1,
+      "ALTAMIRA II": 1,
+      "ALTAMIRA I": 1,
+      "BOMBA I": 1
+     }
+    },
+    "CAP_TQ": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 15.0,
+     "max": 78000.0,
+     "distintos": 5,
+     "enteros": true,
+     "valores": {
+      "0.0": 1,
+      "5.0": 1,
+      "15.0": 1,
+      "55000.0": 1,
+      "78000.0": 1
+     }
+    }
+   }
+  },
+  {
+   "archivo": "06_Entorno_Natural.gpkg",
+   "capa": "ANP",
+   "en_excel": true,
+   "categoria_excel": "06",
+   "geometria_excel": "poligono",
+   "objetos": 8,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiPolygon": 8
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.44196,
+    25.47968,
+    -100.18324,
+    25.79364
+   ],
+   "objetos_en_distritotec": 0,
+   "area_m2_mediana": 5043267.8,
+   "tamano_mb_aprox": 0.07,
+   "campos": {
+    "nombre": {
+     "tipo": "object",
+     "nulos_pct": 100.0
+    },
+    "area_km": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.01,
+     "mediana": 5.045,
+     "max": 81.74,
+     "distintos": 8,
+     "enteros": false,
+     "valores": {
+      "0.01": 1,
+      "0.03": 1,
+      "0.18": 1,
+      "1.98": 1,
+      "8.11": 1,
+      "14.37": 1,
+      "16.58": 1,
+      "81.74": 1
+     }
+    },
+    "area_ha": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.83,
+     "mediana": 504.505,
+     "max": 8173.59,
+     "distintos": 8,
+     "enteros": false,
+     "valores": {
+      "0.83": 1,
+      "2.72": 1,
+      "18.39": 1,
+      "198.12": 1,
+      "810.89": 1,
+      "1437.28": 1,
+      "1658.12": 1,
+      "8173.59": 1
+     }
+    },
+    "fuente": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "Secretaría de Desarrollo Urbano y Ecología": 8
+     }
+    }
+   }
+  },
+  {
+   "archivo": "06_Entorno_Natural.gpkg",
+   "capa": "ARBOLES_DT_2013",
+   "en_excel": true,
+   "categoria_excel": "06",
+   "geometria_excel": "punto",
+   "objetos": 7885,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "Point": 7885
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.30036,
+    25.64029,
+    -100.2774,
+    25.66263
+   ],
+   "objetos_en_distritotec": 7885,
+   "tamano_mb_aprox": 2.34,
+   "campos": {
+    "OBJECTID": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 4476.0,
+     "mediana": 8418.0,
+     "max": 12360.0,
+     "distintos": 7885,
+     "enteros": true
+    },
+    "X": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 0.0,
+     "max": 371135.95008,
+     "distintos": 1912,
+     "enteros": false
+    },
+    "Y": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 0.0,
+     "max": 2838650.2154099997,
+     "distintos": 1895,
+     "enteros": false
+    },
+    "NOMCIENT": {
+     "tipo": "object",
+     "nulos_pct": 75.0,
+     "distintos": 65,
+     "mas_comunes": {
+      "Fraxinus americana L.": 557,
+      "Quercus fusiformis Small": 366,
+      "Quercus polymorpha Chamisso &": 166,
+      "Fraxinus aff berlanderiana": 164,
+      "Cupressus sempervirens L.": 60,
+      "Sapium sebiferum (L.) Roxb.": 54,
+      "Quercus shumardii Buckl.": 50,
+      "Parkinsonia aculeata L.": 49
+     },
+     "ejemplos": [
+      "Ebenopsis ebano",
+      "Quercus fusiformis Small",
+      "Pithecellobium ebano"
+     ]
+    },
+    "NOMCOMUN": {
+     "tipo": "object",
+     "nulos_pct": 77.8,
+     "distintos": 36,
+     "mas_comunes": {
+      "Fresno": 723,
+      "Encino siempreverde": 347,
+      "Encino roble": 166,
+      "Encino rojo": 50,
+      "Retama": 49,
+      "Encino bravo": 47,
+      "Huizache": 46,
+      "Alamo": 41
+     },
+     "ejemplos": [
+      "Guamuchil",
+      "Fresno",
+      "Encino roble"
+     ]
+    },
+    "Altura": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 0.0,
+     "max": 104.0,
+     "distintos": 205,
+     "enteros": false
+    },
+    "DAP": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 0.0,
+     "max": 63.0,
+     "distintos": 677,
+     "enteros": false
+    },
+    "Diam_Copa1": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 0.0,
+     "max": 1055.0,
+     "distintos": 769,
+     "enteros": false
+    },
+    "Diam_Cop2": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 0.0,
+     "max": 220.0,
+     "distintos": 92,
+     "enteros": false
+    },
+    "Altura_Bas": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 0.0,
+     "max": 0.0,
+     "distintos": 1,
+     "enteros": true,
+     "valores": {
+      "0.0": 7885
+     }
+    }
+   }
+  },
+  {
+   "archivo": "06_Entorno_Natural.gpkg",
+   "capa": "ARBOLES_DT_2019",
+   "en_excel": true,
+   "categoria_excel": "06",
+   "geometria_excel": "punto",
+   "objetos": 3120,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "Point": 3120
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.29788,
+    25.55727,
+    -100.22578,
+    25.66205
+   ],
+   "objetos_en_distritotec": 3119,
+   "tamano_mb_aprox": 3.68,
+   "campos": {
+    "Arbol_id": {
+     "tipo": "int64",
+     "nulos_pct": 0.0,
+     "min": 2876.0,
+     "mediana": 144564.5,
+     "max": 181586.0,
+     "distintos": 3120,
+     "enteros": true
+    },
+    "Folio": {
+     "tipo": "int64",
+     "nulos_pct": 0.0,
+     "min": 0.0,
+     "mediana": 111.0,
+     "max": 10161.0,
+     "distintos": 1023,
+     "enteros": true
+    },
+    "Usuario_no": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 159,
+     "mas_comunes": {
+      "TECsemanai2016": 543,
+      "Registro Colectivo": 293,
+      "Darkflower00": 219,
+      "sheilaferniza": 168,
+      "yaressitg": 67,
+      "MEMN90": 55,
+      "Maritevz": 49,
+      "Patricio": 46
+     },
+     "ejemplos": [
+      "chrisadame",
+      "vidaurrim",
+      "rickLoz"
+     ]
+    },
+    "Fecha_plan": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 17,
+     "valores": {
+      "0000-00-00": 3038,
+      "42700": 31,
+      "42980": 20,
+      "43134": 7,
+      "42633": 4,
+      "2017-00-02": 4,
+      "42636": 3,
+      "41426": 2,
+      "2000-01-00": 2,
+      "42522": 2,
+      "2016-00-23": 1,
+      "2016-00-15": 1,
+      "42618": 1,
+      "39984": 1,
+      "2000-04-00": 1,
+      "42175": 1,
+      "41810": 1
+     }
+    },
+    "Especie": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 75,
+     "mas_comunes": {
+      "Fresno Americano": 826,
+      "PidiÃ³ ayuda para identificar la especie": 273,
+      "Encino Siempreverde": 271,
+      "Trueno": 148,
+      "CrespÃ³n": 141,
+      "Otra": 127,
+      "Ficus": 102,
+      "Fresno Mexicano": 75
+     },
+     "ejemplos": [
+      "Fresno Americano",
+      "Magnolia",
+      "Fresno Mexicano"
+     ]
+    },
+    "Nombre_Cie": {
+     "tipo": "object",
+     "nulos_pct": 4.1,
+     "distintos": 74,
+     "mas_comunes": {
+      "Fraxinus Uhdei": 826,
+      "PidiÃ³ ayuda para identificar la especie": 273,
+      "Quercus virginiana": 271,
+      "Ligustrum Japonicum": 148,
+      "Lagerstroemia Indica": 141,
+      "Ficus Benjamina": 102,
+      "Fraxinus velutina": 75,
+      "Triadica Sebifera": 71
+     },
+     "ejemplos": [
+      "Quercus canbyi",
+      "Pinus teocote",
+      "Ligustrum Japonicum"
+     ]
+    },
+    "Registarnt": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "DistritoTec": 3120
+     }
+    },
+    "Estado_sal": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 10,
+     "valores": {
+      "Regular": 1033,
+      "Bueno": 1007,
+      "Excelente": 288,
+      "Con obstaculos para crecer": 170,
+      "Poda excesiva o irregular": 156,
+      "Poda por cables": 133,
+      "Poda limitante": 130,
+      "-": 73,
+      "Mutilado con brotes nuevos": 66,
+      "Deteriorado o en riesgo": 64
+     }
+    },
+    "Altura": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 7,
+     "valores": {
+      "De 4 a 6 m": 913,
+      "De 2 a 4 m": 698,
+      "De 6 a 8 m": 470,
+      "De 1 a 2 m": 390,
+      "De 8 a 10 m": 336,
+      "De 10 a 15 m": 191,
+      "MÃ¡s de 15 m": 122
+     }
+    },
+    "Tipo_Tronc": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "Unitronco": 2010,
+      "Bifurcado o multitronco": 914,
+      "Tronco inclinado": 119,
+      "-": 77
+     }
+    },
+    "Circunfere": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 25,
+     "valores": {
+      "De 80 a 100 cm.": 340,
+      "De 30 a 40 cm.": 272,
+      "De 100 a 120 cm.": 266,
+      "De 40 a 50 cm.": 260,
+      "De 20 a 30 cm.": 256,
+      "De 60 a 70 cm.": 240,
+      "De 50 a 60 cm.": 239,
+      "De 70 a 80 cm.": 218,
+      "De 10 a 15 cm.": 184,
+      "De 15 a 20 cm.": 177,
+      "De 120 a 140 cm.": 166,
+      "De 5 a 10 cm.": 105,
+      "De 140 a 160 cm.": 90,
+      "0": 77,
+      "De 200 a 220 cm.": 73,
+      "De 160 a 180 cm.": 56,
+      "De 180 a 200 cm.": 39,
+      "De 2 a 5 cm.": 22,
+      "De 220 a 240 cm.": 13,
+      "De 260 a 280 cm.": 10,
+      "De 280 a 300 cm.": 6,
+      "De 240 a 260 cm.": 4,
+      "360 cm o mÃ¡s.": 3,
+      "De 340 a 360 cm.": 2,
+      "De 300 a 320 cm.": 2
+     }
+    },
+    "Tipo_acces": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 2,
+     "valores": {
+      "Espacio Publico": 3045,
+      "Espacio Privado": 75
+     }
+    },
+    "Accesibili": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 11,
+     "valores": {
+      "Banqueta": 1731,
+      "Parque": 1147,
+      "-": 77,
+      "Escuela": 47,
+      "Plaza": 32,
+      "JardÃ­n frente a calle": 28,
+      "Macetero o Jardinera": 26,
+      "Estacionamiento": 19,
+      "CamellÃ³n": 8,
+      "Azotea": 3,
+      "Jardin o patio": 2
+     }
+    },
+    "Condicione": {
+     "tipo": "object",
+     "nulos_pct": 44.2,
+     "distintos": 44,
+     "mas_comunes": {
+      "Regular": 609,
+      "Excelente estado": 304,
+      "Banqueta Quebrada": 195,
+      "Banqueta Levantada": 87,
+      "Arriate ahogando tronco": 85,
+      "Arriate Informal": 61,
+      "Arriate elevado": 58,
+      "Banqueta Quebrada, Banqueta Levantada": 42
+     },
+     "ejemplos": [
+      "Regular, Arriate elevado",
+      "Excelente estado",
+      "Regular, Arriate ahogando tronco"
+     ]
+    },
+    "Medida_Arr": {
+     "tipo": "object",
+     "nulos_pct": 43.9,
+     "distintos": 172,
+     "mas_comunes": {
+      "1": 141,
+      "3 x 3": 95,
+      "2 x 2": 81,
+      "0 x 0": 67,
+      "1 x 1": 63,
+      "2 x 3": 42,
+      "4 x 4": 41,
+      "7 x 7": 36
+     },
+     "ejemplos": [
+      "9 x 7",
+      "7 x 8",
+      "2 x 3"
+     ]
+    },
+    "Fecha_regi": {
+     "tipo": "datetime64[ms]",
+     "nulos_pct": 0.0,
+     "min": "2013-11-09 00:00:00",
+     "max": "2018-11-12 00:00:00"
+    },
+    "Adoptante": {
+     "tipo": "object",
+     "nulos_pct": 17.0,
+     "distintos": 202,
+     "mas_comunes": {
+      "Gobierno Municipal Monterrey": 470,
+      "vecino": 373,
+      "Vecino": 359,
+      "Vecinos": 227,
+      "A.V.C.R": 135,
+      "Particular": 112,
+      "ITESM": 109,
+      "particular": 99
+     },
+     "ejemplos": [
+      "Vecino",
+      "Gobierno Municipal Monterrey",
+      "Residencial florida"
+     ]
+    },
+    "CFE": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "No hay cables": 2090,
+      "Si hay cables": 953,
+      "-": 77
+     }
+    },
+    "Municipio": {
+     "tipo": "object",
+     "nulos_pct": 0.4,
+     "distintos": 2,
+     "valores": {
+      "Monterrey": 3104,
+      "Guadalupe": 3
+     }
+    },
+    "Archivo": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 2848,
+     "mas_comunes": {
+      "or foreach() in <b>/nfs/c05/h04/mnt/160011/domains/bosqueurb…": 117,
+      "or foreach() in <b>/nfs/c05/h01/mnt/160011/domains/bosqueurb…": 111,
+      "<br /><b>Warning</b>:  S3::putObject(): [0] Missing input pa…": 10,
+      "976_01_20160611_1000_1465664326861-1984537944.jpg": 3,
+      "1026_01_20160928_1317_WIN_20160928_15_17_00_Pro.jpg": 2,
+      "1026_01_20160929_0843_Unknown-1.jpeg": 2,
+      "1026_01_20160928_1029_Unknown-1.jpeg": 2
+     },
+     "ejemplos": [
+      "1269_01_20170918_1359_224.JPG",
+      "1000_01_20160827_0858_image.jpeg",
+      "1039_01_20161015_0929_1476548911392-1911052892.jpg"
+     ]
+    },
+    "Lat": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 25.5572706,
+     "mediana": 25.6529801298,
+     "max": 25.6620512644,
+     "distintos": 2706,
+     "enteros": false
+    },
+    "Lon": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": -100.2978762,
+     "mediana": -100.29117866600001,
+     "max": -100.225785,
+     "distintos": 2741,
+     "enteros": false
+    },
+    "Direccion": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1169,
+     "mas_comunes": {
+      "Habana, Alta Vista, 64840 Monterrey, N.L., MÃ©xico": 40,
+      "RÃ­o Amazonas 143, Roma, 64700 Monterrey, N.L., Mexico": 38,
+      "RÃ­o Balsas 150, Sin Nombre de Col 34, Roma, 64700 Monterrey…": 34,
+      "RÃ­o Balsas 318, Roma, 64700 Monterrey, N.L., MÃ©xico": 34,
+      "Av Fernando GarcÃ­a Roel, Sin Nombre de Col 34, TecnolÃ³gico…": 33,
+      "RÃ­o Balsas 140, Roma, 64700 Monterrey, N.L., MÃ©xico": 30,
+      "Vesubio 167-S CASETA SPE, Sin Nombre de Col 34, Roma, 64700 …": 28,
+      "Palestina 200, Roma, 64700 Monterrey, N.L., Mexico": 27
+     },
+     "ejemplos": [
+      "Av Fernando GarcÃ­a Roel, Sin Nombre de Col 34, TecnolÃ³gico…",
+      "Av. Luis Elizondo 540, TecnolÃ³gico, Monterrey, N.L., Mexico",
+      "Buenos Aires 230, Alta Vista, 64840 Monterrey, N.L., MÃ©xico"
+     ]
+    },
+    "OBJECTID": {
+     "tipo": "float64",
+     "nulos_pct": 56.0,
+     "min": 2.0,
+     "mediana": 1497.5,
+     "max": 3240.0,
+     "distintos": 1374,
+     "enteros": true
+    },
+    "field": {
+     "tipo": "object",
+     "nulos_pct": 100.0,
+     "distintos": 1,
+     "valores": {
+      "Cerro de La Silla": 1
+     }
+    },
+    "field_1": {
+     "tipo": "object",
+     "nulos_pct": 100.0,
+     "distintos": 1,
+     "valores": {
+      "64810 Monterrey": 1
+     }
+    },
+    "field_1_2": {
+     "tipo": "object",
+     "nulos_pct": 100.0,
+     "distintos": 1,
+     "valores": {
+      "N.L.": 1
+     }
+    },
+    "field_1__3": {
+     "tipo": "object",
+     "nulos_pct": 100.0,
+     "distintos": 1,
+     "valores": {
+      "MÃ©xico\"": 1
+     }
+    },
+    "Tip_N_o_I": {
+     "tipo": "object",
+     "nulos_pct": 100.0
+    },
+    "layer": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "Los_demas": 1458,
+      "Mapeo_BUM_19_01_08": 1374,
+      "Estado_Excelente": 288
+     }
+    },
+    "path": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "/vsizip//Users/paulinar/Desktop/SIG_VISORURBANO_DISTRITOTEC_…": 288
+     }
+    }
+   }
+  },
+  {
+   "archivo": "06_Entorno_Natural.gpkg",
+   "capa": "ARBOLES_TEC_2015",
+   "en_excel": true,
+   "categoria_excel": "06",
+   "geometria_excel": "punto",
+   "objetos": 2044,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "Point": 2044
+   },
+   "vacias": 1,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.29343,
+    25.64809,
+    -100.28408,
+    25.65828
+   ],
+   "objetos_en_distritotec": 2043,
+   "tamano_mb_aprox": 0.97,
+   "campos": {
+    "campus": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "Monterrey": 2044
+     }
+    },
+    "numero": {
+     "tipo": "int64",
+     "nulos_pct": 0.0,
+     "min": 1.0,
+     "mediana": 27.0,
+     "max": 120.0,
+     "distintos": 120,
+     "enteros": true
+    },
+    "codigo_nue": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 2044,
+     "mas_comunes": {
+      "NL-MYT-POLZO-41": 1,
+      "NL-MTY-CEDAR-1": 1,
+      "NL-MTY-CEDAR-2": 1,
+      "NL-MTY-CEDAR-3": 1,
+      "NL-MTY-CEDAR-4": 1,
+      "NL-MTY-CEDCC-1": 1,
+      "NL-MTY-CEDCC-10": 1,
+      "NL-MTY-CEDCC-100": 1
+     },
+     "ejemplos": [
+      "NL-MTY-POLA1-8",
+      "NL-MTY-POLA6-25",
+      "NL-MTY-ESCDB-3"
+     ]
+    },
+    "x_utm": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 370172.252,
+     "mediana": 370638.678,
+     "max": 371111.00000000006,
+     "distintos": 1980,
+     "enteros": false
+    },
+    "y_utm": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 2837343.635,
+     "mediana": 2837810.1399999997,
+     "max": 2838469.998,
+     "distintos": 1947,
+     "enteros": false
+    },
+    "familia": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 23,
+     "valores": {
+      "Fagaceae": 935,
+      "Oleaceae": 621,
+      "Cupressaceae": 131,
+      "Euphorbiaceae": 61,
+      "Fabaceae": 51,
+      "Arecaceae": 42,
+      "Juglandaceae": 33,
+      "Casuarinaceae": 29,
+      "Myrtaceae": 28,
+      "Platanaceae": 19,
+      "Pinaceae": 19,
+      "Sapindaceae": 15,
+      "Moraceae": 10,
+      "Meliaceae": 9,
+      "Lythraceae": 9,
+      "Rutaceae": 9,
+      "Lauraceae": 6,
+      "Cannabaceae": 5,
+      "Boraginaceae": 4,
+      "Salicaceae": 3,
+      "Rosaceae": 2,
+      "Ulmaceae": 2,
+      "Malvaceae": 1
+     }
+    },
+    "genero": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 39,
+     "mas_comunes": {
+      "Quercus": 935,
+      "Fraxinus": 602,
+      "Cupressus": 84,
+      "Triadica": 61,
+      "Washingtonia": 35,
+      "Juglans": 33,
+      "Thuja": 32,
+      "Casuarina": 29
+     },
+     "ejemplos": [
+      "Quercus",
+      "Quercus",
+      "Fraxinus"
+     ]
+    },
+    "nombre_cie": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 50,
+     "mas_comunes": {
+      "Fraxinus americana": 602,
+      "Quercus fusiformis": 552,
+      "Quercus polymorpha": 253,
+      "Cupressus sempervirens": 79,
+      "Quercus shumardii": 63,
+      "Quercus vaseyana": 62,
+      "Triadica sebifera": 61,
+      "Washingtonia robusta": 35
+     },
+     "ejemplos": [
+      "Quercus polymorpha",
+      "Quercus fusiformis",
+      "Fraxinus americana"
+     ]
+    },
+    "n_comun_es": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 50,
+     "mas_comunes": {
+      "Fresno blanco americano": 602,
+      "Encino siempreverde, encino molino": 552,
+      "Encino roble, roble": 253,
+      "Ciprés mediterráneo, ciprés italiano, ciprés pincel": 79,
+      "Encino rojo": 63,
+      "Encino bravo, encino de Vasey": 62,
+      "Chinese, árbol del sebo": 61,
+      "Palma Washington, palmera abanico, palma blanca": 35
+     },
+     "ejemplos": [
+      "Encino roble, roble",
+      "Encino siempreverde, encino molino",
+      "Fresno blanco americano"
+     ]
+    },
+    "n_comun_ca": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 54,
+     "mas_comunes": {
+      "Fresno": 602,
+      "Encino siempreverde": 556,
+      "Roble, Encino roble": 252,
+      "Cipres": 69,
+      "Encino rojo": 63,
+      "Chinese, Árbol de Sebo": 61,
+      "Encino bravo": 59,
+      "Palma Washingtonia": 35
+     },
+     "ejemplos": [
+      "Roble, Encino roble",
+      "Encino siempreverde",
+      "Fresno"
+     ]
+    },
+    "Nativa_exo": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 3,
+     "valores": {
+      "Nativa": 1544,
+      "Introducida": 489,
+      "Podría ser nativa": 11
+     }
+    },
+    "altura_m": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 1.6,
+     "mediana": 10.0,
+     "max": 108.0,
+     "distintos": 193,
+     "enteros": false
+    },
+    "dap_cm": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 1.6,
+     "mediana": 31.7,
+     "max": 120.0,
+     "distintos": 670,
+     "enteros": false
+    },
+    "CasoIncons": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 4,
+     "valores": {
+      "5": 1969,
+      "1 o 2": 47,
+      "4.5": 26,
+      "4": 2
+     },
+     "parece_numero": true
+    }
+   }
+  },
+  {
+   "archivo": "06_Entorno_Natural.gpkg",
+   "capa": "AV_AMM",
+   "en_excel": true,
+   "categoria_excel": "06",
+   "geometria_excel": "poligono",
+   "objetos": 15954,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiPolygon": 15954
+   },
+   "vacias": 1,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.63908,
+    25.33914,
+    -99.94667,
+    26.11833
+   ],
+   "objetos_en_distritotec": 205,
+   "area_m2_mediana": 526.2,
+   "tamano_mb_aprox": 37.91,
+   "campos": {
+    "FID_Munici": {
+     "tipo": "float64",
+     "nulos_pct": 0.3,
+     "min": 0.0,
+     "mediana": 4.0,
+     "max": 15.0,
+     "distintos": 15,
+     "enteros": true,
+     "valores": {
+      "0.0": 529,
+      "1.0": 1329,
+      "2.0": 4309,
+      "3.0": 1393,
+      "4.0": 888,
+      "5.0": 312,
+      "6.0": 420,
+      "7.0": 403,
+      "8.0": 886,
+      "9.0": 281,
+      "11.0": 1349,
+      "12.0": 204,
+      "13.0": 2017,
+      "14.0": 1314,
+      "15.0": 272
+     }
+    },
+    "CVE_ENT": {
+     "tipo": "object",
+     "nulos_pct": 0.3,
+     "distintos": 1,
+     "valores": {
+      "19": 15904
+     },
+     "parece_numero": true
+    },
+    "CVE_MUN": {
+     "tipo": "object",
+     "nulos_pct": 0.3,
+     "distintos": 15,
+     "valores": {
+      "039": 4309,
+      "006": 2017,
+      "018": 1393,
+      "031": 1349,
+      "021": 1327,
+      "026": 1314,
+      "048": 888,
+      "046": 886,
+      "019": 529,
+      "041": 420,
+      "009": 403,
+      "025": 312,
+      "010": 281,
+      "045": 272,
+      "049": 204
+     },
+     "parece_numero": true
+    },
+    "NOM_MUN": {
+     "tipo": "object",
+     "nulos_pct": 0.3,
+     "distintos": 15,
+     "valores": {
+      "Monterrey": 4309,
+      "Apodaca": 2017,
+      "García": 1393,
+      "Juárez": 1349,
+      "General Escobedo": 1327,
+      "Guadalupe": 1314,
+      "Santa Catarina": 888,
+      "San Nicolás de los Garza": 886,
+      "San Pedro Garza García": 529,
+      "Pesquería": 420,
+      "Cadereyta Jiménez": 403,
+      "General Zuazua": 312,
+      "El Carmen": 281,
+      "Salinas Victoria": 272,
+      "Santiago": 204
+     }
+    },
+    "Area": {
+     "tipo": "float64",
+     "nulos_pct": 0.3,
+     "min": 0.00100167003,
+     "mediana": 523.538786685,
+     "max": 2408032.25087,
+     "distintos": 15722,
+     "enteros": false
+    },
+    "NOM_ABREV": {
+     "tipo": "object",
+     "nulos_pct": 0.3,
+     "distintos": 15,
+     "valores": {
+      "Mty": 4309,
+      "Apodaca": 2017,
+      "García": 1393,
+      "Juárez": 1349,
+      "Escobedo": 1327,
+      "Guadalupe": 1314,
+      "Sta Catarina": 888,
+      "SNG": 886,
+      "SPGG": 529,
+      "Pesquería": 420,
+      "Cadereyta": 403,
+      "Zuazua": 312,
+      "Carmen": 281,
+      "Sal.Victoria": 272,
+      "Santiago": 204
+     }
+    },
+    "FID_AreasV": {
+     "tipo": "float64",
+     "nulos_pct": 0.3,
+     "min": 1.0,
+     "mediana": 7681.5,
+     "max": 15522.0,
+     "distintos": 15508,
+     "enteros": true
+    },
+    "Uso2019": {
+     "tipo": "object",
+     "nulos_pct": 0.3,
+     "distintos": 7,
+     "valores": {
+      "Camellón": 11165,
+      "Parque": 3040,
+      "Área verde urbana y espacios públicos": 971,
+      "Jardin": 506,
+      "Glorieta": 202,
+      "Plaza": 12,
+      "Área Natural Protegida": 8
+     }
+    },
+    "Nombre": {
+     "tipo": "object",
+     "nulos_pct": 0.5,
+     "distintos": 79,
+     "mas_comunes": {
+      "Nulo": 14848,
+      "Parque Fundidora, Jardinera": 160,
+      "Parque Fundidora, Parque": 157,
+      "Parque Fundidora, Jardin": 135,
+      "Macroplaza, Jardin": 130,
+      "Parque Fundidora, Banqueta": 92,
+      "Macroplaza, Banqueta": 69,
+      "Parque Fundidora, Andador": 58
+     },
+     "ejemplos": [
+      "Nulo",
+      "Nulo",
+      "Nulo"
+     ]
+    },
+    "ParqueCat": {
+     "tipo": "float64",
+     "nulos_pct": 0.3,
+     "min": 1.0,
+     "mediana": 9.0,
+     "max": 99.0,
+     "distintos": 12,
+     "enteros": true,
+     "valores": {
+      "1.0": 96,
+      "2.0": 2774,
+      "3.0": 561,
+      "4.0": 106,
+      "5.0": 9,
+      "6.0": 948,
+      "7.0": 1,
+      "8.0": 8,
+      "9.0": 11165,
+      "10.0": 202,
+      "11.0": 12,
+      "99.0": 22
+     }
+    },
+    "ParqueID": {
+     "tipo": "object",
+     "nulos_pct": 0.3,
+     "distintos": 15510,
+     "mas_comunes": {
+      "Ca-06102": 15,
+      "PVMe0492": 8,
+      "PV0063": 8,
+      "PVMe0499": 7,
+      "Ca-08493": 6,
+      "PVMe0484": 5,
+      "PV0069": 5,
+      "PVMi2007": 5
+     },
+     "ejemplos": [
+      "PV0063",
+      "Ca-00523",
+      "PVMi0480"
+     ]
+    },
+    "Shape_Leng": {
+     "tipo": "float64",
+     "nulos_pct": 0.3,
+     "min": 0.25109873132,
+     "mediana": 175.42555357499998,
+     "max": 36927.6068293,
+     "distintos": 15720,
+     "enteros": false
+    },
+    "Shape_Area": {
+     "tipo": "float64",
+     "nulos_pct": 0.3,
+     "min": 0.00100167003,
+     "mediana": 523.538786685,
+     "max": 2408032.25087,
+     "distintos": 15722,
+     "enteros": false
+    }
+   }
+  },
+  {
+   "archivo": "06_Entorno_Natural.gpkg",
+   "capa": "AV_DT",
+   "en_excel": true,
+   "categoria_excel": "06",
+   "geometria_excel": "poligono",
+   "objetos": 94,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiPolygon": 94
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.29781,
+    25.64082,
+    -100.26898,
+    25.66261
+   ],
+   "objetos_en_distritotec": 89,
+   "area_m2_mediana": 510.9,
+   "tamano_mb_aprox": 0.09,
+   "campos": {
+    "FID_Munici": {
+     "tipo": "float64",
+     "nulos_pct": 1.1,
+     "min": 2.0,
+     "mediana": 2.0,
+     "max": 14.0,
+     "distintos": 2,
+     "enteros": true,
+     "valores": {
+      "2.0": 91,
+      "14.0": 2
+     }
+    },
+    "CVE_ENT": {
+     "tipo": "object",
+     "nulos_pct": 1.1,
+     "distintos": 1,
+     "valores": {
+      "19": 93
+     },
+     "parece_numero": true
+    },
+    "CVE_MUN": {
+     "tipo": "object",
+     "nulos_pct": 1.1,
+     "distintos": 3,
+     "valores": {
+      "039": 83,
+      "036": 8,
+      "026": 2
+     },
+     "parece_numero": true
+    },
+    "NOM_MUN": {
+     "tipo": "object",
+     "nulos_pct": 1.1,
+     "distintos": 2,
+     "valores": {
+      "Monterrey": 91,
+      "Guadalupe": 2
+     }
+    },
+    "Area": {
+     "tipo": "float64",
+     "nulos_pct": 1.1,
+     "min": 1.59560235141,
+     "mediana": 680.140773326,
+     "max": 1437545.5832499997,
+     "distintos": 91,
+     "enteros": false
+    },
+    "NOM_ABREV": {
+     "tipo": "object",
+     "nulos_pct": 1.1,
+     "distintos": 2,
+     "valores": {
+      "Mty": 91,
+      "Guadalupe": 2
+     }
+    },
+    "FID_AreasV": {
+     "tipo": "float64",
+     "nulos_pct": 9.6,
+     "min": 1871.0,
+     "mediana": 9844.0,
+     "max": 15519.0,
+     "distintos": 80,
+     "enteros": true
+    },
+    "Uso2019": {
+     "tipo": "object",
+     "nulos_pct": 1.1,
+     "distintos": 4,
+     "valores": {
+      "Camellón": 57,
+      "Parque": 33,
+      "Área Natural Protegida": 2,
+      "Jardin": 1
+     }
+    },
+    "Nombre": {
+     "tipo": "object",
+     "nulos_pct": 1.1,
+     "distintos": 25,
+     "valores": {
+      "Nulo": 64,
+      "Parque Fraccionamiento Florida 1er Sector\n": 3,
+      "Parque Altavista\n": 2,
+      "Nuevo Parque Ecológico La Pastora": 2,
+      "Parque Ancón del Huajuco\n": 2,
+      "Parque Estadio 2do Sector\n": 1,
+      "Parque Estadio 1er Sector\n": 1,
+      "Parque Punta del Este\n": 1,
+      "Parque LTH\n": 1,
+      "Parque \"Tecnológico\"": 1,
+      "Parque de Residencial Florida\n": 1,
+      "Parque calle América del Sur\n": 1,
+      "Parque Roma\n": 1,
+      "Parque Roma": 1,
+      "Parque la Primavera": 1,
+      "Parque Valle Primavera\n": 1,
+      "Rotonda de Altavista\n": 1,
+      "Parque Central": 1,
+      "Parque Residencial Florida\n": 1,
+      "Parque México\n": 1,
+      "Parque Narvarte": 1,
+      "Parque de bolsillo Luis Elizondo\n": 1,
+      "Parque Bolsillo CDT": 1,
+      "Parque de bolsillo Junco de la Vega\n": 1,
+      "Parque Villa Florida": 1
+     }
+    },
+    "ParqueCat": {
+     "tipo": "float64",
+     "nulos_pct": 9.6,
+     "min": 2.0,
+     "mediana": 9.0,
+     "max": 9.0,
+     "distintos": 5,
+     "enteros": true,
+     "valores": {
+      "2.0": 15,
+      "3.0": 10,
+      "4.0": 1,
+      "8.0": 2,
+      "9.0": 57
+     }
+    },
+    "ParqueID": {
+     "tipo": "object",
+     "nulos_pct": 9.6,
+     "distintos": 80,
+     "mas_comunes": {
+      "PVMe0265": 2,
+      "ANP-0006": 2,
+      "PVMe0487": 2,
+      "PVMe0299": 2,
+      "Ca-10864": 2,
+      "PVMi1427": 1,
+      "PVMi1429": 1,
+      "PVMi1476": 1
+     },
+     "ejemplos": [
+      "Ca-06333",
+      "Ca-06955",
+      "Ca-03373"
+     ]
+    },
+    "area_2": {
+     "tipo": "float64",
+     "nulos_pct": 1.1,
+     "min": 0.8587646484375,
+     "mediana": 508.078857421875,
+     "max": 32469.205749511715,
+     "distintos": 91,
+     "enteros": false
+    },
+    "perimeter": {
+     "tipo": "float64",
+     "nulos_pct": 1.1,
+     "min": 5.80048408442813,
+     "mediana": 174.9375748178223,
+     "max": 901.5311911308203,
+     "distintos": 91,
+     "enteros": false
+    },
+    "área_m2": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 0.86,
+     "mediana": 511.105,
+     "max": 32481.82,
+     "distintos": 91,
+     "enteros": false
+    }
+   }
+  },
+  {
+   "archivo": "06_Entorno_Natural.gpkg",
+   "capa": "CUERPOS_AGUA",
+   "en_excel": true,
+   "categoria_excel": "06",
+   "geometria_excel": "linea",
+   "objetos": 1383,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiLineString": 1383
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.87722,
+    25.24012,
+    -99.85818,
+    26.10377
+   ],
+   "objetos_en_distritotec": 2,
+   "longitud_total_km": 1922.98,
+   "tamano_mb_aprox": 1.99,
+   "campos": {
+    "osm_id": {
+     "tipo": "object",
+     "nulos_pct": 0.1,
+     "distintos": 1382,
+     "mas_comunes": {
+      "1022040601": 1,
+      "31007751": 1,
+      "92158484": 1,
+      "92158508": 1,
+      "98234181": 1,
+      "98234185": 1,
+      "1010360576": 1,
+      "994259472": 1
+     },
+     "ejemplos": [
+      "817425368",
+      "820009940",
+      "830012451"
+     ],
+     "parece_numero": true
+    },
+    "code": {
+     "tipo": "float64",
+     "nulos_pct": 0.1,
+     "min": 8101.0,
+     "mediana": 8102.0,
+     "max": 8104.0,
+     "distintos": 4,
+     "enteros": true,
+     "valores": {
+      "8101.0": 93,
+      "8102.0": 832,
+      "8103.0": 323,
+      "8104.0": 134
+     }
+    },
+    "fclass": {
+     "tipo": "object",
+     "nulos_pct": 0.1,
+     "distintos": 4,
+     "valores": {
+      "stream": 832,
+      "canal": 323,
+      "drain": 134,
+      "river": 93
+     }
+    },
+    "width": {
+     "tipo": "float64",
+     "nulos_pct": 0.1,
+     "min": 0.0,
+     "mediana": 0.0,
+     "max": 200.0,
+     "distintos": 15,
+     "enteros": true,
+     "valores": {
+      "0.0": 1289,
+      "1.0": 16,
+      "2.0": 16,
+      "3.0": 6,
+      "4.0": 10,
+      "5.0": 9,
+      "6.0": 6,
+      "7.0": 2,
+      "8.0": 2,
+      "9.0": 3,
+      "10.0": 14,
+      "15.0": 2,
+      "20.0": 5,
+      "170.0": 1,
+      "200.0": 1
+     }
+    },
+    "name": {
+     "tipo": "object",
+     "nulos_pct": 78.3,
+     "distintos": 108,
+     "mas_comunes": {
+      "Arroyo": 21,
+      "Arroyo las Lajitas del Durazno": 21,
+      "Arroyo San Miguel": 18,
+      "Arroyo Lomas La Espía": 16,
+      "Arroyo La Carbonera": 11,
+      "Arroyo El Piojo": 9,
+      "Arroyo Topo Chico": 9,
+      "Arroyo Talaverna": 8
+     },
+     "ejemplos": [
+      "Arroyo San Miguel",
+      "Arroyo Chupadero",
+      "Arroyo San Miguel"
+     ]
+    }
+   }
+  },
+  {
+   "archivo": "06_Entorno_Natural.gpkg",
+   "capa": "CURVAS_NIVEL",
+   "en_excel": true,
+   "categoria_excel": "06",
+   "geometria_excel": "linea",
+   "objetos": 1862,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiLineString": 1862
+   },
+   "vacias": 0,
+   "invalidas": 0,
+   "con_z": false,
+   "bbox_4326": [
+    -100.33333,
+    25.5,
+    -100.0,
+    25.75
+   ],
+   "objetos_en_distritotec": 28,
+   "longitud_total_km": 15307.39,
+   "tamano_mb_aprox": 28.15,
+   "campos": {
+    "geografico": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "CURVA DE NIVEL": 1862
+     }
+    },
+    "elevacion": {
+     "tipo": "int64",
+     "nulos_pct": 0.0,
+     "min": 310.0,
+     "mediana": 1100.0,
+     "max": 2540.0,
+     "distintos": 224,
+     "enteros": true
+    },
+    "tipo": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "OTRO": 1862
+     }
+    },
+    "codigo": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "3302": 1862
+     },
+     "parece_numero": true
+    },
+    "cali_repr": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "DEFINIDA": 1862
+     }
+    },
+    "carta": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1,
+     "valores": {
+      "G14C26": 1862
+     }
+    },
+    "identifica": {
+     "tipo": "object",
+     "nulos_pct": 0.0,
+     "distintos": 1862,
+     "mas_comunes": {
+      "418989541": 1,
+      "418952321": 1,
+      "418952341": 1,
+      "418952361": 1,
+      "418952381": 1,
+      "418952401": 1,
+      "418989221": 1,
+      "418989201": 1
+     },
+     "ejemplos": [
+      "418960321",
+      "418965601",
+      "418959341"
+     ],
+     "parece_numero": true
+    },
+    "objectid": {
+     "tipo": "int64",
+     "nulos_pct": 0.0,
+     "min": 1941203.0,
+     "mediana": 1942133.5,
+     "max": 1943064.0,
+     "distintos": 1862,
+     "enteros": true
+    },
+    "st_length_": {
+     "tipo": "float64",
+     "nulos_pct": 0.0,
+     "min": 8.871155e-05,
+     "mediana": 0.014910986135,
+     "max": 1.08352458796,
+     "distintos": 1862,
+     "enteros": false
+    }
+   }
+  },
+  {
+   "archivo": "07_ATLAS_RIESGO.gpkg",
+   "capa": "INUNDACIONES",
+   "en_excel": true,
+   "categoria_excel": "07",
+   "geometria_excel": "poligono",
+   "objetos": 31,
+   "crs": "EPSG:32614",
+   "tipos_geometria": {
+    "MultiPolygon": 31
+   },
+   "vacias": 0,
+   "invalidas": 4,
+   "con_z": false,
+   "bbox_4326": [
+    -100.65825,
+    25.49007,
+    -99.99598,
+    25.99446
+   ],
+   "objetos_en_distritotec": 9,
+   "area_m2_mediana": 50199.5,
+   "tamano_mb_aprox": 50.83,
+   "campos": {
+    "Per_Retorn": {
+     "tipo": "object",
+     "nulos_pct": 83.9,
+     "distintos": 5,
+     "valores": {
+      "10 años": 1,
+      "100 años": 1,
+      "1000 años": 1,
+      "25 años": 1,
+      "500 años": 1
+     }
+    }
+   }
+  }
+ ],
+ "estilos_qgis": [
+  {
+   "archivo": "01_mapa_base.gpkg",
+   "capa": "AV_DT",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "01_mapa_base.gpkg",
+   "capa": "COL_DT_2023",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "01_mapa_base.gpkg",
+   "capa": "eje_vial",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "01_mapa_base.gpkg",
+   "capa": "manzanas_DT",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "01_mapa_base.gpkg",
+   "capa": "MZA_AMM",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "01_mapa_base.gpkg",
+   "capa": "parques de bolsillo_dt",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "01_mapa_base.gpkg",
+   "capa": "poligono_dt",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "01_mapa_base.gpkg",
+   "capa": "Ríos",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "02_zonificacion.gpkg",
+   "capa": "ALT_MAX",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "02_zonificacion.gpkg",
+   "capa": "DENS_CONS",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "02_zonificacion.gpkg",
+   "capa": "VIA_ESTRATEGIA",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "03_POB_VIV.gpkg",
+   "capa": "MZA_CENSO_2020_POB_VIV_POLIGONO_DT",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "CALLES_AMM",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "ESTACIONAMIENTOS",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "PA_TRANS_MAS",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "PA_TRANS_PUB_DT",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "PA_TRANS_PUB_MTY",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "RUTAS_TRANS_PUB",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "RUTAS_TRANS_PUB_DT",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "TRANS_MAS",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "VIA_ACTUALES_DT",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "VIA_AMM",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "VIA_PRI_NOM_AMM",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "04_movilidad.gpkg",
+   "capa": "VIA_PRI_NOM_DT",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "05_Infraestructura.gpkg",
+   "capa": "DUCTOS",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "05_Infraestructura.gpkg",
+   "capa": "EST_DE_BOMBEO",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "05_Infraestructura.gpkg",
+   "capa": "FUENTE_DE_ABASTO",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "05_Infraestructura.gpkg",
+   "capa": "RED_AGUA",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "05_Infraestructura.gpkg",
+   "capa": "RED_DREN_PLU",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "05_Infraestructura.gpkg",
+   "capa": "RED_DREN_SAN",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "05_Infraestructura.gpkg",
+   "capa": "RED_GEN_CFE",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "05_Infraestructura.gpkg",
+   "capa": "SUBESTACION",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "05_Infraestructura.gpkg",
+   "capa": "TANQ_ALM",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "06_Entorno_Natural.gpkg",
+   "capa": "ANP",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "06_Entorno_Natural.gpkg",
+   "capa": "ARBOLES_DT_2013",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "06_Entorno_Natural.gpkg",
+   "capa": "ARBOLES_DT_2019",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "06_Entorno_Natural.gpkg",
+   "capa": "ARBOLES_TEC_2015",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "06_Entorno_Natural.gpkg",
+   "capa": "AV_AMM",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "06_Entorno_Natural.gpkg",
+   "capa": "AV_DT",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "06_Entorno_Natural.gpkg",
+   "capa": "CUERPOS_AGUA",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "06_Entorno_Natural.gpkg",
+   "capa": "CURVAS_NIVEL",
+   "estilo": null,
+   "predeterminado": false
+  },
+  {
+   "archivo": "07_ATLAS_RIESGO.gpkg",
+   "capa": "INUNDACIONES",
+   "estilo": null,
+   "predeterminado": false
+  }
+ ],
+ "faltan_del_excel": [
+  "MEDIDAS_PREDIOS",
+  "MUN_NL",
+  "MZA_DT",
+  "MZA_POB_VIV_2020_DT",
+  "PREDIOS_DT",
+  "SUBCENTRO_DT",
+  "TRANS_PUB",
+  "TRANS_PUB_DT",
+  "VIA_DT",
+  "VIA__PRI_NOM_AMM",
+  "ZON_DT"
+ ],
+ "no_estan_en_excel": [
+  "ESTACIONAMIENTOS",
+  "MZA_CENSO_2020_POB_VIV_POLIGONO_DT",
+  "RUTAS_TRANS_PUB",
+  "RUTAS_TRANS_PUB_DT",
+  "Ríos",
+  "VIA_PRI_NOM_AMM",
+  "eje_vial",
+  "manzanas_DT",
+  "parques de bolsillo_dt",
+  "poligono_dt"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+"type": "FeatureCollection",
+"name": "EST_DE_BOMBEO",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{ "type": "Feature", "properties": { "NOM_EB": "E.B. ALFONSO REYES II (HUMEDO)" }, "geometry": { "type": "Point", "coordinates": [ -100.307396, 25.646245 ] } },
+{ "type": "Feature", "properties": { "NOM_EB": null }, "geometry": { "type": "Point", "coordinates": [ -100.307392, 25.646261 ] } },
+{ "type": "Feature", "properties": { "NOM_EB": null }, "geometry": { "type": "Point", "coordinates": [ -100.30722, 25.646296 ] } },
+{ "type": "Feature", "properties": { "NOM_EB": "E.B. ALTAMIRA I (C. HUMEDO)" }, "geometry": { "type": "Point", "coordinates": [ -100.304057, 25.647281 ] } },
+{ "type": "Feature", "properties": { "NOM_EB": null }, "geometry": { "type": "Point", "coordinates": [ -100.304013, 25.647303 ] } },
+{ "type": "Feature", "properties": { "NOM_EB": null }, "geometry": { "type": "Point", "coordinates": [ -100.303965, 25.64733 ] } },
+{ "type": "Feature", "properties": { "NOM_EB": null }, "geometry": { "type": "Point", "coordinates": [ -100.303922, 25.647353 ] } },
+{ "type": "Feature", "properties": { "NOM_EB": null }, "geometry": { "type": "Point", "coordinates": [ -100.303871, 25.647379 ] } },
+{ "type": "Feature", "properties": { "NOM_EB": null }, "geometry": { "type": "Point", "coordinates": [ -100.303824, 25.647401 ] } },
+{ "type": "Feature", "properties": { "NOM_EB": null }, "geometry": { "type": "Point", "coordinates": [ -100.303781, 25.647422 ] } }
+]
+}

@@ -1,34 +1,14 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Datos Urbanos — Mapa</title>
-<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-<div id="map"></div>
-
-<aside id="panel">
-  <header id="panel-header">
-    <span class="mark"></span>
-    <h1>Datos Urbanos</h1>
-  </header>
-
-  <div id="layer-list" aria-live="polite">
-    <p class="hint">Cargando capas…</p>
-  </div>
-
-  <footer id="panel-footer">
-    <span id="status-text">—</span>
-  </footer>
-</aside>
-
-<button id="panel-toggle" aria-label="Mostrar u ocultar panel de capas">☰</button>
-
-<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
-<script src="app.js"></script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Visor Urbano 3D · distritotec</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
