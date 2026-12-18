@@ -1,807 +1,1307 @@
 {
+ "version": 2,
  "titulo": "Visor Urbano · distritotec",
  "centro": [
   -100.2895,
   25.6515
  ],
+ "zoom": 14.3,
  "radio_m": 1400,
- "nota": "Capas de INFO_CAPAS_VISORURBANO2023 (sin DENUE). Los datos incluidos son de EJEMPLO hasta que conviertas los shapefiles reales.",
+ "limite": "data/LIMITE_DT.geojson",
+ "nulos": [
+  "N/A",
+  "NA",
+  "-",
+  "Nulo",
+  "nada",
+  "Sin nombre",
+  "0000-00-00",
+  ""
+ ],
  "activas_inicio": [
-  "02_1",
-  "04_6",
-  "04_7",
-  "6_2",
-  "6_3"
+  "zon_sec",
+  "trans_mas",
+  "av_dt"
  ],
  "categorias": [
   {
    "id": "01",
    "nombre": "Base",
+   "icono": "mapa",
    "capas": [
     {
-     "id": "01_1",
-     "nombre": "MZA_AMM",
-     "archivo": "data/MZA_AMM.geojson",
+     "id": "limite",
+     "titulo": "Límite de distritotec",
+     "nombre": "LIMITE_DT",
+     "origen": "poligono_dt",
+     "archivo": "data/LIMITE_DT.geojson",
      "geometria": "poligono",
-     "descripcion": "Delimitacion de manzanas del Área Metropolitana de Monterrey",
-     "anio": 2020,
-     "fuente": "INEGI",
-     "objetos": 1401,
-     "color": "#9aa7b8",
-     "recorte_amm": true,
-     "ejemplo": false
+     "color": "#22D3EE",
+     "ejemplo": true,
+     "contorno": true,
+     "nuevo": true,
+     "descripcion": "Polígono de distritotec (452 ha). Se usa también para enmarcar el mapa."
     },
     {
-     "id": "01_2",
-     "nombre": "MUN_NL",
-     "archivo": "data/MUN_NL.geojson",
-     "geometria": "poligono",
-     "descripcion": "Delimitacion de municipios del estado de Nuevo León",
-     "anio": 2020,
-     "fuente": "INEGI",
-     "objetos": 53,
-     "color": "#9aa7b8",
-     "estilo": {
-      "tipo": "categorias",
-      "campo": "NOMGEO"
-     },
-     "recorte_amm": true,
-     "ejemplo": true
-    },
-    {
-     "id": "01_3",
-     "nombre": "MZA_DT",
-     "archivo": "data/MZA_DT.geojson",
-     "geometria": "poligono",
-     "descripcion": "Delimitación de manzanas de Distrito Tec con información de la población",
-     "anio": 2023,
-     "fuente": "INEGI",
-     "objetos": 291,
-     "color": "#9aa7b8",
-     "estilo": {
-      "tipo": "graduado",
-      "campo": "POB1",
-      "rampa": [
-       "#f5f3ff",
-       "#c4b5fd",
-       "#8b5cf6",
-       "#6d28d9",
-       "#3b0764"
-      ]
-     },
-     "ejemplo": true
-    },
-    {
-     "id": "01_4",
-     "nombre": "PREDIOS_DT",
-     "archivo": "data/PREDIOS_DT.geojson",
-     "geometria": "poligono",
-     "descripcion": "Delimitación de los predios dentro del Distrito Tec",
-     "anio": "s/f",
-     "fuente": "DT",
-     "objetos": 5656,
-     "color": "#9aa7b8",
-     "ejemplo": true
-    },
-    {
-     "id": "01_5",
-     "nombre": "AV_AMM",
-     "archivo": "data/AV_AMM.geojson",
-     "geometria": "poligono",
-     "descripcion": "Delimitación de las áreas verdes dentro del Área Metropolitana de Monterrey",
-     "anio": 2020,
-     "fuente": "INEGI",
-     "objetos": 276,
-     "color": "#9aa7b8",
-     "recorte_amm": true,
-     "ejemplo": false
-    },
-    {
-     "id": "01_6",
-     "nombre": "AV_DT",
-     "archivo": "data/AV_DT.geojson",
-     "geometria": "poligono",
-     "descripcion": "Delimitación de las áreas verdes que se encuentran dentro del Distrito Tec",
-     "anio": 2023,
-     "fuente": "PROPIA",
-     "objetos": 90,
-     "color": "#9aa7b8",
-     "ejemplo": false
-    },
-    {
-     "id": "01_7",
-     "nombre": "CUERPOS_AGUA",
-     "archivo": "data/CUERPOS_AGUA.geojson",
-     "geometria": "linea",
-     "descripcion": "Lineas que representan los cuerpos de agua del Área Metropolitana de Monterrey. Se incluyen, ríos,arroyos, corrientes, escurrimientos, etc.",
-     "anio": 2020,
-     "fuente": "OSM",
-     "objetos": 13,
-     "color": "#9aa7b8",
-     "estilo": {
-      "tipo": "categorias",
-      "campo": "fclass",
-      "colores": {
-       "river": "#2f7fb8",
-       "stream": "#4aa3df",
-       "canal": "#7cc4f0",
-       "drain": "#93c5fd"
-      }
-     },
-     "ejemplo": false
-    },
-    {
-     "id": "01_8",
+     "id": "colonias",
+     "titulo": "Colonias",
      "nombre": "COL_DT_2023",
+     "origen": "COL_DT_2023",
      "archivo": "data/COL_DT_2023.geojson",
      "geometria": "poligono",
+     "color": "#CBD5E1",
      "descripcion": "Delimitación de las colonias que se encuentran dentro de Distrito Tec",
      "anio": 2023,
      "fuente": "Actualizado a julio 2023, con información de juntas vecinales y distrito tec a través del PPDU 2021",
-     "objetos": 25,
-     "color": "#9aa7b8",
-     "estilo": {
-      "tipo": "categorias",
-      "campo": "NOMBRE"
+     "ejemplo": false,
+     "contorno": true,
+     "campos": {
+      "NOMBRE": "Colonia",
+      "CP": "Código postal",
+      "AREA M2": "Área (m²)"
      },
-     "ejemplo": false
+     "numericos": [
+      "CP",
+      "AREA M2"
+     ],
+     "tope": {
+      "CP": 99999
+     },
+     "titular": [
+      "NOMBRE"
+     ],
+     "etiquetas": "NOMBRE",
+     "objetos": 25
     },
     {
-     "id": "01_9",
-     "nombre": "VIA_DT",
-     "archivo": "data/VIA_DT.geojson",
-     "geometria": "linea",
-     "descripcion": "Lineas que representan las vialidades primarias, secundarias y terciarias que pasan sobre Distrito Tec",
-     "anio": 2021,
-     "fuente": "PPDU DT 2021",
-     "objetos": 157,
-     "color": "#9aa7b8",
-     "estilo": {
-      "tipo": "categorias",
-      "campo": "TIPO",
-      "colores": {
-       "Primaria": "#fbbf24",
-       "Secundaria": "#f97316",
-       "Terciaria": "#9aa7b8"
-      }
-     },
-     "ejemplo": true
+     "id": "mza_amm",
+     "titulo": "Manzanas del área metropolitana",
+     "nombre": "MZA_AMM",
+     "origen": "MZA_AMM",
+     "archivo": "data/MZA_AMM.geojson",
+     "geometria": "poligono",
+     "color": "#94A3B8",
+     "descripcion": "Delimitacion de manzanas del Área Metropolitana de Monterrey",
+     "anio": 2020,
+     "fuente": "INEGI",
+     "ejemplo": false,
+     "contorno": true,
+     "campos": {},
+     "objetos": 1401
     }
    ]
   },
   {
    "id": "02",
    "nombre": "Zonificación",
+   "icono": "capas",
    "capas": [
     {
-     "id": "02_1",
+     "id": "zon_sec",
+     "titulo": "Zonificación secundaria",
      "nombre": "ZON_DT",
-     "archivo": "data/ZON_DT.geojson",
+     "origen": "ALT_MAX",
+     "archivo": "data/PREDIOS_DT.geojson",
      "geometria": "poligono",
+     "color": "#F2C14E",
      "descripcion": "Manzanas clasificadas para mostrar la zonificación secundaria establecida por el PPDU de Distrito Tec",
      "anio": 2022,
      "fuente": "PPDU DT 2021",
-     "objetos": 5651,
-     "color": "#F08A4B",
+     "ejemplo": true,
+     "campos": {
+      "COLONIA": "Colonia",
+      "CALLE": "Calle",
+      "CLAVE_LOTE": "Clave catastral",
+      "US_EST_DEF": "Zonificación secundaria",
+      "ALTURA": "Altura máxima permitida",
+      "DENSIDAD": "Densidad",
+      "USO_GRAL": "Uso actual",
+      "USOS_ALUMT": "Uso actual (detalle)",
+      "POL_ORD": "Política de ordenamiento",
+      "D_TENENCIA": "Tenencia",
+      "NOMBRE": "Nombre",
+      "NOM_LOCAL": "Negocio",
+      "DESCR": "Giro"
+     },
+     "derivados": {
+      "PISOS": "pisos_de:ALTURA"
+     },
      "estilo": {
       "tipo": "categorias",
       "campo": "US_EST_DEF",
       "colores": {
-       "Habitacional unifamiliar": "#F2C14E",
-       "Habitacional multifamiliar": "#E0A43A",
-       "Mixto": "#F08A4B",
-       "Comercio y servicios": "#E5484D",
-       "Equipamiento": "#4C9AFF",
-       "Espacio abierto": "#3FB27F"
+       "Habitacional unifamiliar": "#F7E07B",
+       "Habitacional multifamiliar": "#E9B44C",
+       "Habitacional mixto medio": "#E58C3A",
+       "Bajo impacto": "#F4A6A0",
+       "Corredor De Bajo Impacto": "#F06292",
+       "Alto impacto": "#D64550",
+       "Subcentro urbano": "#9B59B6",
+       "Equipamientos y servicios": "#4C9AFF",
+       "Espacios abiertos": "#3FB27F"
       }
-     },
-     "ejemplo": true
+     }
     },
     {
-     "id": "02_2",
-     "nombre": "SUBCENTRO_DT",
-     "archivo": "data/SUBCENTRO_DT.geojson",
-     "geometria": "poligono",
-     "descripcion": "Delimitación del subcentro urbano de Distrito Tec, establecido dentro de la zonificación actual de Distrito Tec",
-     "anio": 2023,
-     "fuente": "DT 2023",
-     "objetos": 2,
-     "color": "#F08A4B",
-     "ejemplo": true
-    },
-    {
-     "id": "02_3",
-     "nombre": "DENS_CONS",
-     "archivo": "data/DENS_CONS.geojson",
-     "geometria": "poligono",
-     "descripcion": "Delimitación de las zonas que conservan cierta densidad  dentro de los lineamientos urbanos establecidos por el PPDU 2021 de Distrito Tec",
-     "anio": 2021,
-     "fuente": "PPDU DT 2021",
-     "objetos": 6,
-     "color": "#F08A4B",
-     "ejemplo": false
-    },
-    {
-     "id": "02_4",
+     "id": "alt_max",
+     "titulo": "Altura máxima permitida",
      "nombre": "ALT_MAX",
-     "archivo": "data/ALT_MAX.geojson",
+     "origen": "ALT_MAX",
+     "archivo": "data/PREDIOS_DT.geojson",
      "geometria": "poligono",
+     "color": "#F28F3B",
      "descripcion": "Manzanas clasificadas para mostrar la altura máxima permitida dentro de los lineamientos urbanos establecidos por el PPDU de Distrito Tec",
      "anio": 2023,
      "fuente": "Alturas delimitadas en el PPDU 2021 de Distrito tec",
-     "objetos": 5654,
-     "color": "#F08A4B",
-     "estilo": {
-      "tipo": "graduado",
-      "campo": "ALTURA",
-      "rampa": [
-       "#fef3c7",
-       "#fbbf24",
-       "#f97316",
-       "#dc2626",
-       "#7f1d1d"
-      ]
+     "ejemplo": false,
+     "campos": {
+      "COLONIA": "Colonia",
+      "CALLE": "Calle",
+      "CLAVE_LOTE": "Clave catastral",
+      "US_EST_DEF": "Zonificación secundaria",
+      "ALTURA": "Altura máxima permitida",
+      "DENSIDAD": "Densidad",
+      "USO_GRAL": "Uso actual",
+      "USOS_ALUMT": "Uso actual (detalle)",
+      "POL_ORD": "Política de ordenamiento",
+      "D_TENENCIA": "Tenencia",
+      "NOMBRE": "Nombre",
+      "NOM_LOCAL": "Negocio",
+      "DESCR": "Giro"
      },
-     "ejemplo": false
-    },
-    {
-     "id": "02_5",
-     "nombre": "VIA_ESTRATEGIA",
-     "archivo": "data/VIA_ESTRATEGIA.geojson",
-     "geometria": "linea",
-     "descripcion": "Lineas que muestran las estrategias viales del Distrito Tec establecidas en el Plan Parcial actual del Distrito",
-     "anio": 2022,
-     "fuente": "",
-     "objetos": 35,
-     "color": "#F08A4B",
+     "derivados": {
+      "PISOS": "pisos_de:ALTURA"
+     },
      "estilo": {
       "tipo": "categorias",
-      "campo": "ESTRATEGIA"
+      "campo": "ALTURA",
+      "orden": [
+       "3 pisos",
+       "5 pisos",
+       "7 pisos",
+       "10 pisos",
+       "25 pisos"
+      ],
+      "colores": {
+       "3 pisos": "#FFF3B0",
+       "5 pisos": "#FFC857",
+       "7 pisos": "#F28F3B",
+       "10 pisos": "#C8553D",
+       "25 pisos": "#7B2D5C"
+      }
      },
-     "ejemplo": false
+     "extrusion": {
+      "campo": "PISOS",
+      "factor": 3.0,
+      "etiqueta": "altura permitida (3 m por piso)"
+     },
+     "objetos": 5654
     },
     {
-     "id": "02_6",
-     "nombre": "MEDIDAS_PREDIOS",
-     "archivo": "data/MEDIDAS_PREDIOS.geojson",
+     "id": "uso_actual",
+     "titulo": "Uso de suelo actual",
+     "nombre": "USO_ACTUAL",
+     "origen": "ALT_MAX",
+     "archivo": "data/PREDIOS_DT.geojson",
      "geometria": "poligono",
-     "descripcion": "Delimitación de los predios dentro del Distrito Tec con medidas",
-     "anio": 2023,
-     "fuente": "Propia bajo un análisis en SIG",
-     "objetos": 5656,
-     "color": "#F08A4B",
-     "estilo": {
-      "tipo": "graduado",
-      "campo": "area_2",
-      "rampa": [
-       "#e0f2fe",
-       "#7dd3fc",
-       "#0ea5e9",
-       "#0369a1",
-       "#0c4a6e"
-      ]
+     "color": "#5DADE2",
+     "ejemplo": true,
+     "nuevo": true,
+     "campos": {
+      "COLONIA": "Colonia",
+      "CALLE": "Calle",
+      "CLAVE_LOTE": "Clave catastral",
+      "US_EST_DEF": "Zonificación secundaria",
+      "ALTURA": "Altura máxima permitida",
+      "DENSIDAD": "Densidad",
+      "USO_GRAL": "Uso actual",
+      "USOS_ALUMT": "Uso actual (detalle)",
+      "POL_ORD": "Política de ordenamiento",
+      "D_TENENCIA": "Tenencia",
+      "NOMBRE": "Nombre",
+      "NOM_LOCAL": "Negocio",
+      "DESCR": "Giro"
      },
-     "ejemplo": true
+     "derivados": {
+      "PISOS": "pisos_de:ALTURA"
+     },
+     "descripcion": "Uso observado en cada predio (levantamiento del PPDU distritotec).",
+     "estilo": {
+      "tipo": "categorias",
+      "campo": "USO_GRAL",
+      "colores": {
+       "Vivienda": "#F2D16B",
+       "Servicios": "#5DADE2",
+       "Comercio": "#E74C3C",
+       "Usos mixtos": "#E67E22",
+       "Equipamiento": "#8E7CC3",
+       "Estacionamiento": "#95A5A6",
+       "Bodegas": "#A1887F",
+       "Industria": "#6D4C41",
+       "Baldío": "#D5DBDB",
+       "En construcción": "#F5B7B1",
+       "Áreas verdes": "#3FB27F"
+      }
+     }
+    },
+    {
+     "id": "pol_ord",
+     "titulo": "Política de ordenamiento",
+     "nombre": "POL_ORD",
+     "origen": "ALT_MAX",
+     "archivo": "data/PREDIOS_DT.geojson",
+     "geometria": "poligono",
+     "color": "#2E86AB",
+     "ejemplo": true,
+     "nuevo": true,
+     "campos": {
+      "COLONIA": "Colonia",
+      "CALLE": "Calle",
+      "CLAVE_LOTE": "Clave catastral",
+      "US_EST_DEF": "Zonificación secundaria",
+      "ALTURA": "Altura máxima permitida",
+      "DENSIDAD": "Densidad",
+      "USO_GRAL": "Uso actual",
+      "USOS_ALUMT": "Uso actual (detalle)",
+      "POL_ORD": "Política de ordenamiento",
+      "D_TENENCIA": "Tenencia",
+      "NOMBRE": "Nombre",
+      "NOM_LOCAL": "Negocio",
+      "DESCR": "Giro"
+     },
+     "derivados": {
+      "PISOS": "pisos_de:ALTURA"
+     },
+     "descripcion": "Política urbana asignada a cada predio por el PPDU distritotec.",
+     "estilo": {
+      "tipo": "categorias",
+      "campo": "POL_ORD",
+      "orden": [
+       "Conservación",
+       "Mejoramiento Tipo A",
+       "Mejoramiento Tipo B",
+       "Mejoramiento Tipo C",
+       "Consolidación"
+      ],
+      "colores": {
+       "Conservación": "#2E86AB",
+       "Mejoramiento Tipo A": "#F6C85F",
+       "Mejoramiento Tipo B": "#F29E4C",
+       "Mejoramiento Tipo C": "#E4572E",
+       "Consolidación": "#8E44AD"
+      }
+     }
+    },
+    {
+     "id": "dens_cons",
+     "titulo": "Densidad de construcción",
+     "nombre": "DENS_CONS",
+     "origen": "DENS_CONS",
+     "archivo": "data/DENS_CONS.geojson",
+     "geometria": "poligono",
+     "color": "#F472B6",
+     "descripcion": "Delimitación de las zonas que conservan cierta densidad  dentro de los lineamientos urbanos establecidos por el PPDU 2021 de Distrito Tec",
+     "anio": 2021,
+     "fuente": "PPDU DT 2021",
+     "ejemplo": false,
+     "campos": {
+      "Densidad": "Densidad"
+     },
+     "objetos": 6
+    },
+    {
+     "id": "via_estrategia",
+     "titulo": "Estrategia vial",
+     "nombre": "VIA_ESTRATEGIA",
+     "origen": "VIA_ESTRATEGIA",
+     "archivo": "data/VIA_ESTRATEGIA.geojson",
+     "geometria": "linea",
+     "color": "#22C55E",
+     "descripcion": "Lineas que muestran las estrategias viales del Distrito Tec establecidas en el Plan Parcial actual del Distrito",
+     "anio": 2022,
+     "ejemplo": false,
+     "campos": {
+      "NOM_VIAL": "Vialidad",
+      "ESTRATEGIA": "Estrategia",
+      "LONG": "Longitud (km)"
+     },
+     "numericos": [
+      "LONG"
+     ],
+     "estilo": {
+      "tipo": "categorias",
+      "campo": "ESTRATEGIA",
+      "colores": {
+       "Solución peatonal": "#2DD4BF",
+       "Calle completa": "#22C55E",
+       "Calle de trafico calmado": "#A3E635",
+       "Solución vial - peatonal": "#38BDF8",
+       "Avenida principal": "#F59E0B",
+       "Ampliación de puente": "#F43F5E"
+      }
+     },
+     "objetos": 35
     }
    ]
   },
   {
    "id": "03",
    "nombre": "Población y vivienda",
+   "icono": "personas",
    "capas": [
     {
-     "id": "3_1",
+     "id": "censo",
+     "titulo": "Censo 2020 por manzana",
      "nombre": "MZA_POB_VIV_2020_DT",
+     "origen": "MZA_CENSO_2020_POB_VIV_POLIGONO_DT",
      "archivo": "data/MZA_POB_VIV_2020_DT.geojson",
      "geometria": "poligono",
+     "color": "#A78BFA",
      "descripcion": "Manzanas dentro de Distrito Tec que muestran información sobre la población, vivienda y entorno urbano",
      "anio": 2020,
      "fuente": "INEGI 2020",
-     "objetos": 303,
-     "color": "#C084FC",
+     "ejemplo": true,
+     "campos": {
+      "CVEGEO": "Clave de manzana",
+      "POBTOT": "Población total",
+      "POBFEM": "Mujeres",
+      "POBMAS": "Hombres",
+      "POB0_14_P": "% de 0 a 14 años",
+      "P15A29A_P": "% de 15 a 29 años",
+      "P30A59A_P": "% de 30 a 59 años",
+      "P_60YMAS_P": "% de 60 años y más",
+      "P_CD_P": "% con discapacidad",
+      "GRAPROES": "Grado promedio de escolaridad",
+      "VIVTOT": "Viviendas totales",
+      "TVIPAHAB": "Viviendas habitadas",
+      "VIVNOHAB_P": "% de viviendas no habitadas",
+      "PROM_OCUP": "Ocupantes por vivienda",
+      "BANQUETA_D": "Banqueta",
+      "RAMPAS_D": "Rampas",
+      "ARBOLES_D": "Árboles en la calle",
+      "ALUMPUB_D": "Alumbrado público",
+      "CICLOVIA_D": "Ciclovía"
+     },
+     "numericos": [
+      "POBTOT",
+      "POBFEM",
+      "POBMAS",
+      "POB0_14_P",
+      "P15A29A_P",
+      "P30A59A_P",
+      "P_60YMAS_P",
+      "P_CD_P",
+      "GRAPROES",
+      "VIVTOT",
+      "TVIPAHAB",
+      "VIVNOHAB_P",
+      "PROM_OCUP"
+     ],
+     "confidencial": "*",
      "estilo": {
       "tipo": "graduado",
       "campo": "POBTOT",
       "rampa": [
-       "#f5f3ff",
-       "#c4b5fd",
-       "#8b5cf6",
-       "#6d28d9",
-       "#3b0764"
+       "#EDE9FE",
+       "#C4B5FD",
+       "#8B5CF6",
+       "#6D28D9",
+       "#3B0764"
+      ],
+      "opciones": [
+       "POBTOT",
+       "VIVTOT",
+       "P_60YMAS_P",
+       "POB0_14_P",
+       "P15A29A_P",
+       "GRAPROES",
+       "PROM_OCUP",
+       "VIVNOHAB_P",
+       "P_CD_P"
       ]
      },
-     "ejemplo": true
+     "extrusion": {
+      "campo": "POBTOT",
+      "factor": 0.35,
+      "etiqueta": "población total (0.35 m por habitante)"
+     },
+     "nota": "\"*\" en el censo es un dato confidencial de INEGI; se muestra como sin dato."
     }
    ]
   },
   {
    "id": "04",
    "nombre": "Movilidad",
+   "icono": "bus",
    "capas": [
     {
-     "id": "04_1",
-     "nombre": "CALLES_AMM",
-     "archivo": "data/CALLES_AMM.geojson",
-     "geometria": "linea",
-     "descripcion": "Lineas que representan las calles del Área Metropolitana de Monterrey",
-     "anio": 2020,
-     "fuente": "Capas proporcionadas por Distrito Tec",
-     "objetos": 3755,
-     "color": "#22D3EE",
-     "recorte_amm": true,
-     "ejemplo": false
-    },
-    {
-     "id": "04_2",
-     "nombre": "VIA_AMM",
-     "archivo": "data/VIA_AMM.geojson",
-     "geometria": "linea",
-     "descripcion": "Lineas que representan las vialidades primarias, secundarias y terciarias del Área Metropolitana de Monterrey",
-     "anio": 2020,
-     "fuente": "Capas proporcionadas por Distrito Tec",
-     "objetos": 31,
-     "color": "#22D3EE",
-     "estilo": {
-      "tipo": "categorias",
-      "campo": "TIPO",
-      "colores": {
-       "Primaria": "#fbbf24",
-       "Secundaria": "#f97316",
-       "Terciaria": "#9aa7b8"
-      }
-     },
-     "recorte_amm": true,
-     "ejemplo": false
-    },
-    {
-     "id": "04_3",
-     "nombre": "VIA__PRI_NOM_AMM",
-     "archivo": "data/VIA__PRI_NOM_AMM.geojson",
-     "geometria": "linea",
-     "descripcion": "Nombres de las vialidades primarias  del Área Metropolitana de Monterrey",
-     "anio": 2020,
-     "fuente": "Capas proporcionadas por Distrito Tec",
-     "objetos": 152,
-     "color": "#22D3EE",
-     "recorte_amm": true,
-     "ejemplo": true
-    },
-    {
-     "id": "04_4",
-     "nombre": "VIA_ACTUALES_DT",
-     "archivo": "data/VIA_ACTUALES_DT.geojson",
-     "geometria": "linea",
-     "descripcion": "Lineas que representan las vialidades primarias, secundarias y terciarias que se encuentran dentro de Distrito Tec",
-     "anio": 2020,
-     "fuente": "Capas proporcionadas por Distrito Tec",
-     "objetos": 19,
-     "color": "#22D3EE",
-     "estilo": {
-      "tipo": "categorias",
-      "campo": "TIPO",
-      "colores": {
-       "Primaria": "#fbbf24",
-       "Secundaria": "#f97316",
-       "Terciaria": "#9aa7b8"
-      }
-     },
-     "ejemplo": false
-    },
-    {
-     "id": "04_5",
-     "nombre": "VIA_PRI_NOM_DT",
-     "archivo": "data/VIA_PRI_NOM_DT.geojson",
-     "geometria": "linea",
-     "descripcion": "Nombre de las vialidades principales de Distrito Tec",
-     "anio": 2020,
-     "fuente": "Capas proporcionadas por Distrito Tec",
-     "objetos": 21,
-     "color": "#22D3EE",
-     "ejemplo": false
-    },
-    {
-     "id": "04_6",
+     "id": "trans_mas",
+     "titulo": "Metro y transporte masivo",
      "nombre": "TRANS_MAS",
+     "origen": "TRANS_MAS",
      "archivo": "data/TRANS_MAS.geojson",
      "geometria": "linea",
+     "color": "#FFD200",
      "descripcion": "Lineas que representan la red de transporte masivo de la ciudad de Monterrey. Actuales y  propuestas.",
      "anio": 2023,
      "fuente": "Propia con base a los informes del Gobierno del Estado 2023",
-     "objetos": 4,
-     "color": "#22D3EE",
+     "ejemplo": false,
+     "campos": {
+      "NOMBRE": "Línea"
+     },
      "estilo": {
       "tipo": "categorias",
       "campo": "NOMBRE",
       "colores": {
-       "Metro Línea 1": "#facc15",
-       "Metro Línea 2": "#22c55e",
-       "Metro Línea 3": "#f97316",
-       "Metro Línea 6 (propuesta)": "#a855f7",
-       "Ecovía": "#ef4444",
-       "Transmetro": "#22D3EE"
+       "Linea 1 - Metro": "#FFD200",
+       "Linea 2 - Metro": "#00A651",
+       "Linea 3 - Metro": "#F7941D",
+       "ECOVIA": "#C1272D",
+       "Transmetro": "#00AEEF",
+       "Linea 4 - Propuesta": "#9CA3AF",
+       "Linea 5 - Propuesta": "#9CA3AF",
+       "Linea 6 - Propuesta": "#9CA3AF"
       }
      },
-     "ejemplo": false
+     "objetos": 4
     },
     {
-     "id": "04_7",
+     "id": "pa_trans_mas",
+     "titulo": "Estaciones de transporte masivo",
      "nombre": "PA_TRANS_MAS",
+     "origen": "PA_TRANS_MAS",
      "archivo": "data/PA_TRANS_MAS.geojson",
      "geometria": "punto",
+     "color": "#FFD200",
      "descripcion": "Puntos que marcan la ubicación de las distintas paradas actuales del transporte másivo (metro, transmetro y ecovia) de la ciudad de Monterrey.",
      "anio": 2023,
      "fuente": "Propia con base a los informes del Gobierno del Estado 2023",
-     "objetos": 6,
-     "color": "#22D3EE",
+     "ejemplo": false,
+     "campos": {
+      "NOMBRE_EST": "Estación",
+      "LINEA": "Línea",
+      "ESTACIONES": "Tramo"
+     },
      "estilo": {
       "tipo": "categorias",
       "campo": "LINEA",
       "colores": {
-       "Metro Línea 1": "#facc15",
-       "Metro Línea 2": "#22c55e",
-       "Metro Línea 3": "#f97316",
-       "Ecovía": "#ef4444",
-       "Transmetro": "#22D3EE"
+       "1": "#FFD200",
+       "2": "#00A651",
+       "3": "#F7941D"
       }
      },
-     "ejemplo": false
+     "objetos": 6
     },
     {
-     "id": "04_8",
-     "nombre": "TRANS_PUB",
-     "archivo": "data/TRANS_PUB.geojson",
-     "geometria": "linea",
-     "descripcion": "Red de transporte público (camión) de la ciudad de Monterrey",
-     "anio": 2023,
-     "fuente": "Datos Abiertos del Gobierno de Monterrey",
-     "objetos": 4044,
-     "color": "#22D3EE",
-     "recorte_amm": true,
-     "ejemplo": true
-    },
-    {
-     "id": "04_9",
+     "id": "rutas_dt",
+     "titulo": "Rutas de transporte público en distritotec",
      "nombre": "TRANS_PUB_DT",
+     "origen": "RUTAS_TRANS_PUB_DT",
      "archivo": "data/TRANS_PUB_DT.geojson",
      "geometria": "linea",
+     "color": "#38BDF8",
      "descripcion": "Rutas de transporte público que pasan sobre distrito tec",
      "anio": 2023,
      "fuente": "Datos Abiertos del Gobierno de Monterrey",
-     "objetos": null,
-     "color": "#22D3EE",
+     "ejemplo": true,
+     "campos": {
+      "nombre com": "Ruta",
+      "nombre": "Clave",
+      "modalidad": "Modalidad",
+      "grupo": "Empresa",
+      "tipo unida": "Unidad",
+      "longitud": "Longitud (km)"
+     },
+     "numericos": [
+      "longitud"
+     ],
      "estilo": {
       "tipo": "categorias",
       "campo": "nombre com"
-     },
-     "ejemplo": true
+     }
     },
     {
-     "id": "04_10",
-     "nombre": "PA_TRANS_PUB_MTY",
-     "archivo": "data/PA_TRANS_PUB_MTY.geojson",
-     "geometria": "punto",
-     "descripcion": "Paradas de transporte público del municipio de Monterrey.",
+     "id": "rutas_amm",
+     "titulo": "Rutas de transporte público (Monterrey)",
+     "nombre": "TRANS_PUB",
+     "origen": "RUTAS_TRANS_PUB",
+     "archivo": "data/TRANS_PUB.geojson",
+     "geometria": "linea",
+     "color": "#7DD3FC",
+     "descripcion": "Red de transporte público (camión) de la ciudad de Monterrey",
      "anio": 2023,
-     "fuente": "Fuente de Agencia Estatal del Transporte 2019. Actualizado por el IMPLANC en el 2023",
-     "objetos": 191,
-     "color": "#22D3EE",
-     "recorte_amm": true,
-     "ejemplo": false
+     "fuente": "Datos Abiertos del Gobierno de Monterrey",
+     "ejemplo": true,
+     "campos": {
+      "nombre com": "Ruta",
+      "nombre": "Clave",
+      "modalidad": "Modalidad",
+      "grupo": "Empresa"
+     },
+     "estilo": {
+      "tipo": "categorias",
+      "campo": "modalidad"
+     }
     },
     {
-     "id": "04_11",
+     "id": "paradas_dt",
+     "titulo": "Paradas de transporte público en distritotec",
      "nombre": "PA_TRANS_PUB_DT",
+     "origen": "PA_TRANS_PUB_DT",
      "archivo": "data/PA_TRANS_PUB_DT.geojson",
      "geometria": "punto",
+     "color": "#22D3EE",
      "descripcion": "Paradas de transporte público dentro de Distrito Tec. Se consideran parabus, parada con o sin señaletica.",
      "anio": 2023,
      "fuente": "Fuente de Agencia Estatal del Transporte 2019. Actualizado por el IMPLANC en el 2023",
-     "objetos": 73,
-     "color": "#22D3EE",
+     "ejemplo": false,
+     "campos": {
+      "simbologia": "Tipo de parada"
+     },
      "estilo": {
       "tipo": "categorias",
       "campo": "simbologia",
       "colores": {
-       "Parabús": "#22D3EE",
-       "Parada con señalética": "#38bdf8",
-       "Parada sin señalética": "#94a3b8"
+       "Parabus": "#22D3EE",
+       "Parada Con Señal": "#38BDF8",
+       "Parada Sin Señal": "#94A3B8"
       }
      },
-     "ejemplo": false
+     "objetos": 73
+    },
+    {
+     "id": "paradas_mty",
+     "titulo": "Paradas de transporte público (Monterrey)",
+     "nombre": "PA_TRANS_PUB_MTY",
+     "origen": "PA_TRANS_PUB_MTY",
+     "archivo": "data/PA_TRANS_PUB_MTY.geojson",
+     "geometria": "punto",
+     "color": "#22D3EE",
+     "descripcion": "Paradas de transporte público del municipio de Monterrey.",
+     "anio": 2023,
+     "fuente": "Fuente de Agencia Estatal del Transporte 2019. Actualizado por el IMPLANC en el 2023",
+     "ejemplo": false,
+     "campos": {
+      "simbologia": "Tipo de parada"
+     },
+     "estilo": {
+      "tipo": "categorias",
+      "campo": "simbologia",
+      "colores": {
+       "Parabus": "#22D3EE",
+       "Parada Con Señal": "#38BDF8",
+       "Parada Sin Señal": "#94A3B8"
+      }
+     },
+     "objetos": 191
+    },
+    {
+     "id": "via_pri_dt",
+     "titulo": "Vías primarias en distritotec",
+     "nombre": "VIA_PRI_NOM_DT",
+     "origen": "VIA_PRI_NOM_DT",
+     "archivo": "data/VIA_PRI_NOM_DT.geojson",
+     "geometria": "linea",
+     "color": "#F59E0B",
+     "descripcion": "Nombre de las vialidades principales de Distrito Tec",
+     "anio": 2020,
+     "fuente": "Capas proporcionadas por Distrito Tec",
+     "ejemplo": false,
+     "campos": {
+      "NOM_VIAL": "Vialidad",
+      "ESTRATEGIA": "Estrategia"
+     },
+     "estilo": {
+      "tipo": "categorias",
+      "campo": "ESTRATEGIA",
+      "colores": {
+       "Solución peatonal": "#2DD4BF",
+       "Calle completa": "#22C55E",
+       "Calle de trafico calmado": "#A3E635",
+       "Solución vial - peatonal": "#38BDF8",
+       "Avenida principal": "#F59E0B",
+       "Ampliación de puente": "#F43F5E"
+      }
+     },
+     "objetos": 21
+    },
+    {
+     "id": "via_actuales",
+     "titulo": "Vialidades actuales en distritotec",
+     "nombre": "VIA_ACTUALES_DT",
+     "origen": "VIA_ACTUALES_DT",
+     "archivo": "data/VIA_ACTUALES_DT.geojson",
+     "geometria": "linea",
+     "color": "#FBBF24",
+     "descripcion": "Lineas que representan las vialidades primarias, secundarias y terciarias que se encuentran dentro de Distrito Tec",
+     "anio": 2020,
+     "fuente": "Capas proporcionadas por Distrito Tec",
+     "ejemplo": false,
+     "campos": {
+      "NOMBRE": "Vialidad",
+      "TIPO": "Tipo"
+     },
+     "estilo": {
+      "tipo": "categorias",
+      "campo": "TIPO",
+      "colores": {
+       "0": "#FBBF24",
+       "1": "#F97316",
+       "2": "#FB7185",
+       "3": "#A78BFA"
+      },
+      "prefijo": "Tipo "
+     },
+     "objetos": 19
+    },
+    {
+     "id": "via_amm",
+     "titulo": "Vialidades del área metropolitana",
+     "nombre": "VIA_AMM",
+     "origen": "VIA_AMM",
+     "archivo": "data/VIA_AMM.geojson",
+     "geometria": "linea",
+     "color": "#FBBF24",
+     "descripcion": "Lineas que representan las vialidades primarias, secundarias y terciarias del Área Metropolitana de Monterrey",
+     "anio": 2020,
+     "fuente": "Capas proporcionadas por Distrito Tec",
+     "ejemplo": false,
+     "campos": {
+      "NOMBRE": "Vialidad",
+      "TIPO": "Tipo",
+      "MUNICIPIO": "Municipio"
+     },
+     "estilo": {
+      "tipo": "categorias",
+      "campo": "TIPO",
+      "colores": {
+       "0": "#FBBF24",
+       "1": "#F97316",
+       "2": "#FB7185",
+       "3": "#A78BFA"
+      },
+      "prefijo": "Tipo "
+     },
+     "objetos": 31
+    },
+    {
+     "id": "via_pri_amm",
+     "titulo": "Vías primarias del área metropolitana",
+     "nombre": "VIA__PRI_NOM_AMM",
+     "origen": "VIA_PRI_NOM_AMM",
+     "archivo": "data/VIA__PRI_NOM_AMM.geojson",
+     "geometria": "linea",
+     "color": "#FB923C",
+     "descripcion": "Nombres de las vialidades primarias  del Área Metropolitana de Monterrey",
+     "anio": 2020,
+     "fuente": "Capas proporcionadas por Distrito Tec",
+     "ejemplo": true,
+     "campos": {
+      "NOMBRE": "Vialidad",
+      "TIPO": "Tipo",
+      "MUNICIPIO": "Municipio"
+     }
+    },
+    {
+     "id": "calles",
+     "titulo": "Calles",
+     "nombre": "CALLES_AMM",
+     "origen": "CALLES_AMM",
+     "archivo": "data/CALLES_AMM.geojson",
+     "geometria": "linea",
+     "color": "#64748B",
+     "descripcion": "Lineas que representan las calles del Área Metropolitana de Monterrey",
+     "anio": 2020,
+     "fuente": "Capas proporcionadas por Distrito Tec",
+     "ejemplo": false,
+     "campos": {
+      "NOMVIAL": "Calle",
+      "TIPOVIAL": "Tipo",
+      "SENTIDO": "Sentido"
+     },
+     "titular": [
+      "NOMVIAL",
+      "TIPOVIAL",
+      "SENTIDO"
+     ],
+     "objetos": 3755
+    },
+    {
+     "id": "estacionamientos",
+     "titulo": "Estacionamientos",
+     "nombre": "ESTACIONAMIENTOS",
+     "origen": "ESTACIONAMIENTOS",
+     "archivo": "data/ESTACIONAMIENTOS.geojson",
+     "geometria": "poligono",
+     "color": "#94A3B8",
+     "ejemplo": false,
+     "nuevo": true,
+     "descripcion": "Polígonos de estacionamientos en distritotec.",
+     "campos": {
+      "NOMBRE": "Nombre",
+      "USO_GRAL": "Uso",
+      "CALLE": "Calle",
+      "COLONIA": "Colonia",
+      "area_2": "Área (m²)"
+     },
+     "numericos": [
+      "area_2"
+     ],
+     "objetos": 27
     }
    ]
   },
   {
    "id": "05",
    "nombre": "Infraestructura",
+   "icono": "tubo",
    "capas": [
     {
-     "id": "05_1_1",
+     "id": "bombeo",
+     "titulo": "Estaciones de bombeo",
      "nombre": "EST_DE_BOMBEO",
+     "origen": "EST_DE_BOMBEO",
      "archivo": "data/EST_DE_BOMBEO.geojson",
      "geometria": "punto",
+     "color": "#38BDF8",
      "descripcion": "Puntos que muestran la ubicación de las estaciones de bombeo de agua dentro de Distrito Tec",
      "anio": 2015,
      "fuente": "PPDU 2015",
-     "objetos": 10,
-     "color": "#60A5FA",
+     "ejemplo": false,
      "grupo": "Agua",
-     "ejemplo": false
+     "campos": {
+      "NOM_EB": "Nombre"
+     },
+     "objetos": 10
     },
     {
-     "id": "05_1_2",
+     "id": "abasto",
+     "titulo": "Fuentes de abasto",
      "nombre": "FUENTE_DE_ABASTO",
+     "origen": "FUENTE_DE_ABASTO",
      "archivo": "data/FUENTE_DE_ABASTO.geojson",
      "geometria": "punto",
+     "color": "#0EA5E9",
      "descripcion": "Puntos que muestran la ubicación de las fuentes de abasto de agua potable dentro de Distrito Tec",
      "anio": 2015,
      "fuente": "PPDU 2015",
-     "objetos": 7,
-     "color": "#60A5FA",
+     "ejemplo": false,
      "grupo": "Agua",
-     "ejemplo": false
-    },
-    {
-     "id": "05_1_3",
-     "nombre": "RED_AGUA",
-     "archivo": "data/RED_AGUA.geojson",
-     "geometria": "linea",
-     "descripcion": "Lineas que muestran la red de infraesructura de agua potable que pasan sobre Distrito Tec",
-     "anio": 2015,
-     "fuente": "PPDU 2015",
-     "objetos": 407,
-     "color": "#60A5FA",
-     "grupo": "Agua",
-     "estilo": {
-      "tipo": "categorias",
-      "campo": "DIAM_RA"
+     "campos": {
+      "DESC_FA": "Nombre"
      },
-     "ejemplo": false
+     "objetos": 7
     },
     {
-     "id": "05_1_4",
+     "id": "tanques",
+     "titulo": "Tanques de almacenamiento",
      "nombre": "TANQ_ALM",
+     "origen": "TANQ_ALM",
      "archivo": "data/TANQ_ALM.geojson",
      "geometria": "punto",
+     "color": "#0284C7",
      "descripcion": "Puntos que marcan la ubicación de los tanques de almacenamiento de agua dentro de  Distrito Tec",
      "anio": 2015,
      "fuente": "PPDU 2015",
-     "objetos": 3,
-     "color": "#60A5FA",
+     "ejemplo": false,
      "grupo": "Agua",
-     "ejemplo": false
+     "campos": {
+      "NOM_TANQUE": "Nombre",
+      "CAP_TQ": "Capacidad"
+     },
+     "numericos": [
+      "CAP_TQ"
+     ],
+     "objetos": 3
     },
     {
-     "id": "5_2_1",
-     "nombre": "RED_DREN_PLU",
-     "archivo": "data/RED_DREN_PLU.geojson",
+     "id": "red_agua",
+     "titulo": "Red de agua potable",
+     "nombre": "RED_AGUA",
+     "origen": "RED_AGUA",
+     "archivo": "data/RED_AGUA.geojson",
      "geometria": "linea",
-     "descripcion": "Lineas que muestran la red de drenaje pluvial del Distrito Tec",
+     "color": "#60A5FA",
+     "descripcion": "Lineas que muestran la red de infraesructura de agua potable que pasan sobre Distrito Tec",
      "anio": 2015,
      "fuente": "PPDU 2015",
-     "objetos": 29,
-     "color": "#60A5FA",
-     "grupo": "Drenaje",
-     "estilo": {
-      "tipo": "categorias",
-      "campo": "DIAM_RP"
+     "ejemplo": false,
+     "grupo": "Agua",
+     "campos": {
+      "DIAM_RA": "Diámetro (pulgadas)"
      },
-     "ejemplo": false
+     "numericos": [
+      "DIAM_RA"
+     ],
+     "estilo": {
+      "tipo": "graduado",
+      "campo": "DIAM_RA",
+      "rampa": [
+       "#BAE6FD",
+       "#7DD3FC",
+       "#38BDF8",
+       "#0284C7",
+       "#075985"
+      ]
+     },
+     "objetos": 407
     },
     {
-     "id": "5_2_2",
+     "id": "dren_san",
+     "titulo": "Drenaje sanitario",
      "nombre": "RED_DREN_SAN",
+     "origen": "RED_DREN_SAN",
      "archivo": "data/RED_DREN_SAN.geojson",
      "geometria": "linea",
+     "color": "#B45309",
      "descripcion": "Lineas que muesran la red de drenaje sanitario del Distrito Tec",
      "anio": 2015,
      "fuente": "PPDU 2015",
-     "objetos": 493,
-     "color": "#60A5FA",
+     "ejemplo": false,
      "grupo": "Drenaje",
-     "estilo": {
-      "tipo": "categorias",
-      "campo": "DIAMETRO_R"
+     "campos": {
+      "DIAMETRO_R": "Diámetro (pulgadas)"
      },
-     "ejemplo": false
+     "numericos": [
+      "DIAMETRO_R"
+     ],
+     "estilo": {
+      "tipo": "graduado",
+      "campo": "DIAMETRO_R",
+      "rampa": [
+       "#FDE68A",
+       "#FBBF24",
+       "#D97706",
+       "#B45309",
+       "#78350F"
+      ]
+     },
+     "objetos": 493
     },
     {
-     "id": "5_3_1",
+     "id": "dren_plu",
+     "titulo": "Drenaje pluvial",
+     "nombre": "RED_DREN_PLU",
+     "origen": "RED_DREN_PLU",
+     "archivo": "data/RED_DREN_PLU.geojson",
+     "geometria": "linea",
+     "color": "#2DD4BF",
+     "descripcion": "Lineas que muestran la red de drenaje pluvial del Distrito Tec",
+     "anio": 2015,
+     "fuente": "PPDU 2015",
+     "ejemplo": false,
+     "grupo": "Drenaje",
+     "campos": {
+      "NOM_PLV": "Nombre",
+      "TIP_RED": "Operador",
+      "DIAM_RP": "Diámetro",
+      "DIMENSION": "Dimensión"
+     },
+     "estilo": {
+      "tipo": "categorias",
+      "campo": "TIP_RED",
+      "colores": {
+       "MUNIC": "#2DD4BF",
+       "SADM": "#0D9488"
+      }
+     },
+     "objetos": 29
+    },
+    {
+     "id": "ductos",
+     "titulo": "Ductos de gas natural",
      "nombre": "DUCTOS",
+     "origen": "DUCTOS",
      "archivo": "data/DUCTOS.geojson",
      "geometria": "linea",
+     "color": "#F59E0B",
      "descripcion": "Lineas que muestran la red de ductos de gas que pasan sobre Distrito Tec",
      "anio": 2015,
      "fuente": "PPDU 2015",
-     "objetos": 3,
-     "color": "#60A5FA",
+     "ejemplo": false,
      "grupo": "Gas",
-     "ejemplo": false
+     "campos": {
+      "DESCRIPCIO": "Descripción"
+     },
+     "objetos": 3
     },
     {
-     "id": "5_4_1",
+     "id": "cfe",
+     "titulo": "Líneas de transmisión eléctrica",
      "nombre": "RED_GEN_CFE",
+     "origen": "RED_GEN_CFE",
      "archivo": "data/RED_GEN_CFE.geojson",
      "geometria": "linea",
+     "color": "#FACC15",
      "descripcion": "Lineas que muestran la red general de electricidad que pasa sobre Distrito tec",
      "anio": 2015,
      "fuente": "PPDU 2015",
-     "objetos": 14,
-     "color": "#60A5FA",
-     "grupo": "Energia",
-     "ejemplo": false
+     "ejemplo": false,
+     "grupo": "Energía",
+     "campos": {
+      "LAYER": "Tipo"
+     },
+     "objetos": 14
     },
     {
-     "id": "5_4_2",
+     "id": "subestacion",
+     "titulo": "Subestaciones eléctricas",
      "nombre": "SUBESTACION",
+     "origen": "SUBESTACION",
      "archivo": "data/SUBESTACION.geojson",
      "geometria": "punto",
+     "color": "#EAB308",
      "descripcion": "Puntos que muestran la ubicación de las subestaciones electricas dentro de Distrito Tec",
      "anio": 2015,
      "fuente": "PPDU 2015",
-     "objetos": 2,
-     "color": "#60A5FA",
-     "grupo": "Energia",
-     "ejemplo": false
+     "ejemplo": false,
+     "grupo": "Energía",
+     "campos": {
+      "ENTIDAD": "Tipo",
+      "CONDICION": "Condición"
+     },
+     "objetos": 2
     }
    ]
   },
   {
    "id": "06",
    "nombre": "Entorno natural",
+   "icono": "hoja",
    "capas": [
     {
-     "id": "6_1",
-     "nombre": "AV_AMM",
-     "archivo": "data/AV_AMM.geojson",
-     "geometria": "poligono",
-     "descripcion": "Delimitación de las áreas verdes dentro del Área Metropolitana de Monterrey",
-     "anio": 2020,
-     "fuente": "INEGI 2020",
-     "objetos": 15946,
-     "color": "#3FB27F",
-     "recorte_amm": true,
-     "ejemplo": false
-    },
-    {
-     "id": "6_2",
+     "id": "av_dt",
+     "titulo": "Áreas verdes en distritotec",
      "nombre": "AV_DT",
+     "origen": "AV_DT",
      "archivo": "data/AV_DT.geojson",
      "geometria": "poligono",
+     "color": "#3FB27F",
      "descripcion": "Delimitación de las áreas verdes dentro del distrito tec, incluyendo los nuevos parques de bolsillo y sus respectivos nombres",
      "anio": 2023,
      "fuente": "PROPIA con infromación de INEGI 2020 y infromación elaborada por Sergio Agüero para distrito Tec",
-     "objetos": 93,
-     "color": "#3FB27F",
-     "ejemplo": false
+     "ejemplo": false,
+     "campos": {
+      "Nombre": "Nombre",
+      "Uso2019": "Tipo",
+      "área_m2": "Área (m²)",
+      "area_2": "Área (m²)"
+     },
+     "numericos": [
+      "área_m2",
+      "area_2"
+     ],
+     "estilo": {
+      "tipo": "categorias",
+      "campo": "Uso2019",
+      "colores": {
+       "Parque": "#3FB27F",
+       "Camellón": "#84CC16",
+       "Jardin": "#A3E635",
+       "Área Natural Protegida": "#166534",
+       "Glorieta": "#65A30D",
+       "Plaza": "#BEF264",
+       "Área verde urbana y espacios públicos": "#4ADE80"
+      }
+     },
+     "objetos": 90
     },
     {
-     "id": "6_3",
+     "id": "parques_bolsillo",
+     "titulo": "Parques de bolsillo",
+     "nombre": "PARQUES_BOLSILLO",
+     "origen": "parques de bolsillo_dt",
+     "archivo": "data/PARQUES_BOLSILLO.geojson",
+     "geometria": "poligono",
+     "color": "#10B981",
+     "ejemplo": true,
+     "nuevo": true,
+     "descripcion": "Parques de bolsillo en distritotec.",
+     "campos": {
+      "Nombre": "Nombre",
+      "Area": "Área (m²)"
+     },
+     "numericos": [
+      "Area"
+     ]
+    },
+    {
+     "id": "av_amm",
+     "titulo": "Áreas verdes del área metropolitana",
+     "nombre": "AV_AMM",
+     "origen": "AV_AMM",
+     "archivo": "data/AV_AMM.geojson",
+     "geometria": "poligono",
+     "color": "#3FB27F",
+     "descripcion": "Delimitación de las áreas verdes dentro del Área Metropolitana de Monterrey",
+     "anio": 2020,
+     "fuente": "INEGI 2020",
+     "ejemplo": false,
+     "campos": {
+      "Nombre": "Nombre",
+      "Uso2019": "Tipo",
+      "NOM_MUN": "Municipio",
+      "Area": "Área (m²)"
+     },
+     "numericos": [
+      "Area"
+     ],
+     "estilo": {
+      "tipo": "categorias",
+      "campo": "Uso2019",
+      "colores": {
+       "Parque": "#3FB27F",
+       "Camellón": "#84CC16",
+       "Jardin": "#A3E635",
+       "Área Natural Protegida": "#166534",
+       "Glorieta": "#65A30D",
+       "Plaza": "#BEF264",
+       "Área verde urbana y espacios públicos": "#4ADE80"
+      }
+     },
+     "objetos": 276
+    },
+    {
+     "id": "arboles_2019",
+     "titulo": "Árboles 2019 (censo ciudadano)",
+     "nombre": "ARBOLES_DT_2019",
+     "origen": "ARBOLES_DT_2019",
+     "archivo": "data/ARBOLES_DT_2019.geojson",
+     "geometria": "punto",
+     "color": "#4ADE80",
+     "descripcion": "Puntos de los arboles que se encuentran dentro y fuera del Tec de Monterrey campus Monterrey. Información recopilada junto con caracteristicas físicas del arbolado.",
+     "anio": 2018,
+     "fuente": "Metodología de inventario de Bosque Urbano México por Oswaldo Zurita  durante las jornadas del programa de reforestación.",
+     "ejemplo": false,
+     "arboles": true,
+     "campos": {
+      "Especie": "Especie",
+      "Nombre_Cie": "Nombre científico",
+      "Estado_sal": "Estado de salud",
+      "Altura": "Altura",
+      "Circunfere": "Circunferencia",
+      "Tipo_Tronc": "Tronco",
+      "Accesibili": "Ubicación",
+      "Tipo_acces": "Espacio",
+      "CFE": "Cables cerca"
+     },
+     "estilo": {
+      "tipo": "categorias",
+      "campo": "Estado_sal",
+      "colores": {
+       "Excelente": "#15803D",
+       "Bueno": "#4ADE80",
+       "Regular": "#FACC15",
+       "Con obstaculos para crecer": "#FB923C",
+       "Poda excesiva o irregular": "#F97316",
+       "Poda por cables": "#EA580C",
+       "Poda limitante": "#FDBA74",
+       "Mutilado con brotes nuevos": "#EF4444",
+       "Deteriorado o en riesgo": "#B91C1C"
+      }
+     },
+     "nota": "Se omitieron usuarios, direcciones, adoptantes y archivos por privacidad.",
+     "objetos": 3119
+    },
+    {
+     "id": "arboles_tec",
+     "titulo": "Árboles del campus Tec 2015",
+     "nombre": "ARBOLES_TEC_2015",
+     "origen": "ARBOLES_TEC_2015",
+     "archivo": "data/ARBOLES_TEC_2015.geojson",
+     "geometria": "punto",
+     "color": "#22C55E",
+     "descripcion": "Puntos de los arboles que se encuentran dentro y fuera del Tec de Monterrey campus Monterrey.",
+     "anio": 2015,
+     "fuente": "Proyecto Nacional de Estimación de Biomasa e inventarios de reservas forestales y arbolado. Investigación por Martin Carlos Sanchez Gutiérrez",
+     "ejemplo": false,
+     "arboles": true,
+     "campos": {
+      "n_comun_ca": "Nombre común",
+      "nombre_cie": "Nombre científico",
+      "familia": "Familia",
+      "Nativa_exo": "Origen",
+      "altura_m": "Altura (m)",
+      "dap_cm": "Diámetro del tronco (cm)"
+     },
+     "numericos": [
+      "altura_m",
+      "dap_cm"
+     ],
+     "tope": {
+      "altura_m": 40
+     },
+     "estilo": {
+      "tipo": "categorias",
+      "campo": "Nativa_exo",
+      "colores": {
+       "Nativa": "#22C55E",
+       "Introducida": "#F97316",
+       "Podría ser nativa": "#A3E635"
+      }
+     },
+     "objetos": 2043
+    },
+    {
+     "id": "arboles_2013",
+     "titulo": "Árboles 2013",
+     "nombre": "ARBOLES_DT_2013",
+     "origen": "ARBOLES_DT_2013",
+     "archivo": "data/ARBOLES_DT_2013.geojson",
+     "geometria": "punto",
+     "color": "#86EFAC",
+     "descripcion": "Puntos de los arboles que se encuentran dentro de distrito tec. Datos recabados en 2013.",
+     "anio": 2013,
+     "fuente": "Información por Dr. Fabian Lozano bajo el proyecto LabSIG- Distrito Tec que buscaba hacer una análisis de la seguridad del distrito",
+     "ejemplo": false,
+     "arboles": true,
+     "campos": {
+      "NOMCOMUN": "Nombre común",
+      "NOMCIENT": "Nombre científico",
+      "Altura": "Altura (m)",
+      "DAP": "Diámetro del tronco (cm)"
+     },
+     "numericos": [
+      "Altura",
+      "DAP"
+     ],
+     "tope": {
+      "Altura": 40
+     },
+     "objetos": 7885
+    },
+    {
+     "id": "cuerpos_agua",
+     "titulo": "Ríos y arroyos",
      "nombre": "CUERPOS_AGUA",
+     "origen": "CUERPOS_AGUA",
      "archivo": "data/CUERPOS_AGUA.geojson",
      "geometria": "linea",
+     "color": "#3B82F6",
      "descripcion": "Lineas que representan los cuerpos de agua del Área Metropolitana de Monterrey. Se incluyen, ríos,arroyos, corrientes, escurrimientos, etc.",
      "anio": 2020,
      "fuente": "OSM 2020",
-     "objetos": 1383,
-     "color": "#3FB27F",
+     "ejemplo": false,
+     "campos": {
+      "name": "Nombre",
+      "fclass": "Tipo"
+     },
      "estilo": {
       "tipo": "categorias",
       "campo": "fclass",
       "colores": {
-       "river": "#2f7fb8",
-       "stream": "#4aa3df",
-       "canal": "#7cc4f0",
-       "drain": "#93c5fd"
+       "river": "#3B82F6",
+       "stream": "#60A5FA",
+       "canal": "#93C5FD",
+       "drain": "#1E40AF"
+      },
+      "etiquetas": {
+       "river": "Río",
+       "stream": "Arroyo",
+       "canal": "Canal",
+       "drain": "Dren"
       }
      },
-     "ejemplo": false
+     "objetos": 13
     },
     {
-     "id": "6_4",
+     "id": "curvas",
+     "titulo": "Curvas de nivel",
      "nombre": "CURVAS_NIVEL",
+     "origen": "CURVAS_NIVEL",
      "archivo": "data/CURVAS_NIVEL.geojson",
      "geometria": "linea",
+     "color": "#A8A29E",
      "descripcion": "Lineas a cada 10  m que representan los metros sobre el nivel del mar",
      "anio": 2022,
      "fuente": "INEGI 2022",
-     "objetos": 30,
-     "color": "#3FB27F",
+     "ejemplo": false,
+     "campos": {
+      "elevacion": "Elevación (m)"
+     },
+     "numericos": [
+      "elevacion"
+     ],
+     "etiquetas": "elevacion",
      "estilo": {
       "tipo": "graduado",
       "campo": "elevacion",
       "rampa": [
-       "#d9f99d",
-       "#a3e635",
-       "#ca8a04",
-       "#92400e",
-       "#451a03"
+       "#D9F99D",
+       "#BEF264",
+       "#CA8A04",
+       "#92400E",
+       "#451A03"
       ]
      },
-     "ejemplo": false
+     "objetos": 30
     },
     {
-     "id": "6_5",
+     "id": "anp",
+     "titulo": "Áreas naturales protegidas",
      "nombre": "ANP",
+     "origen": "ANP",
      "archivo": "data/ANP.geojson",
      "geometria": "poligono",
+     "color": "#15803D",
      "descripcion": "Poligonos que delimitan las Areas Naturales Proyegidas del municipio de Monterrey",
      "anio": 2023,
      "fuente": "Datos Abiertos del Gobierno de Monterrey por Secretaria de Desarrollo Urbano y Ecología",
-     "objetos": 1,
-     "color": "#3FB27F",
-     "ejemplo": false
-    },
-    {
-     "id": "6_6",
-     "nombre": "ARBOLES_DT_2013",
-     "archivo": "data/ARBOLES_DT_2013.geojson",
-     "geometria": "punto",
-     "descripcion": "Puntos de los arboles que se encuentran dentro de distrito tec. Datos recabados en 2013.",
-     "anio": 2013,
-     "fuente": "Información por Dr. Fabian Lozano bajo el proyecto LabSIG- Distrito Tec que buscaba hacer una análisis de la seguridad del distrito",
-     "objetos": 7885,
-     "color": "#3FB27F",
-     "arboles": true,
-     "ejemplo": false
-    },
-    {
-     "id": "6_7",
-     "nombre": "ARBOLES_TEC_2015",
-     "archivo": "data/ARBOLES_TEC_2015.geojson",
-     "geometria": "punto",
-     "descripcion": "Puntos de los arboles que se encuentran dentro y fuera del Tec de Monterrey campus Monterrey.",
-     "anio": 2015,
-     "fuente": "Proyecto Nacional de Estimación de Biomasa e inventarios de reservas forestales y arbolado. Investigación por Martin Carlos Sanchez Gutiérrez",
-     "objetos": 2043,
-     "color": "#3FB27F",
-     "arboles": true,
-     "ejemplo": false
-    },
-    {
-     "id": "6_8",
-     "nombre": "ARBOLES_DT_2019",
-     "archivo": "data/ARBOLES_DT_2019.geojson",
-     "geometria": "punto",
-     "descripcion": "Puntos de los arboles que se encuentran dentro y fuera del Tec de Monterrey campus Monterrey. Información recopilada junto con caracteristicas físicas del arbolado.",
-     "anio": 2018,
-     "fuente": "Metodología de inventario de Bosque Urbano México por Oswaldo Zurita  durante las jornadas del programa de reforestación.",
-     "objetos": 3119,
-     "color": "#3FB27F",
-     "arboles": true,
-     "ejemplo": false
+     "ejemplo": false,
+     "campos": {
+      "area_ha": "Área (ha)",
+      "fuente": "Fuente"
+     },
+     "numericos": [
+      "area_ha"
+     ],
+     "objetos": 1
     }
    ]
   },
   {
    "id": "07",
    "nombre": "Atlas de riesgo",
+   "icono": "alerta",
    "capas": [
     {
-     "id": "7_1",
+     "id": "inundaciones",
+     "titulo": "Zonas de inundación",
      "nombre": "INUNDACIONES",
+     "origen": "INUNDACIONES",
      "archivo": "data/INUNDACIONES.geojson",
      "geometria": "poligono",
+     "color": "#60A5FA",
      "descripcion": "Zonas suceptibles a inundaciones del Área Metropolitana de Monterrey",
      "anio": 2023,
      "fuente": "ATLAS NACIONAL DE RIESGOS",
-     "objetos": 11,
-     "color": "#F87171",
+     "ejemplo": false,
+     "campos": {
+      "Per_Retorn": "Periodo de retorno"
+     },
      "estilo": {
       "tipo": "categorias",
       "campo": "Per_Retorn",
+      "orden": [
+       "10 años",
+       "25 años",
+       "100 años",
+       "500 años",
+       "1000 años"
+      ],
       "colores": {
-       "10": "#1e3a8a",
-       "25": "#1d4ed8",
-       "100": "#3b82f6",
-       "500": "#93c5fd",
-       "1000": "#dbeafe"
-      }
+       "10 años": "#1E3A8A",
+       "25 años": "#1D4ED8",
+       "100 años": "#3B82F6",
+       "500 años": "#93C5FD",
+       "1000 años": "#DBEAFE"
+      },
+      "sin_dato": "Sin periodo"
      },
-     "ejemplo": false
+     "objetos": 11
     }
    ]
   }
- ],
- "zoom": 14.2
+ ]
 }
