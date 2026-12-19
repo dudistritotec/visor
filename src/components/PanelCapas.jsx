@@ -82,8 +82,7 @@ export default function PanelCapas({ cfg, activas, cargando, datos, onAlternar, 
                             {c.extrusion && <><dt>En 3D</dt><dd>{c.extrusion.etiqueta}</dd></>}
                           </dl>
                           {c.nota && <p className="nota">{c.nota}</p>}
-                          {vacia && <p className="nota">No tiene objetos dentro de distritotec.</p>}
-                          {c.ejemplo && <p className="ejemplo">Datos de ejemplo: reemplázalos con convertir_capas.py</p>}
+                          {vacia && <p className="nota">No tiene objetos dentro de distritotec.</p>}                          
                         </div>
                       )}
                     </div>
